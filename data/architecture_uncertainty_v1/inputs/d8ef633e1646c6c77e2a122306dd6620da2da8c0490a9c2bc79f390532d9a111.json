@@ -1,0 +1,234 @@
+{
+  "email": {
+    "evidence": [
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "4172bff92068c8fc9e02",
+        "raw_entry": "From: Document Service <updates@notification.example>",
+        "role": "email_artifact",
+        "source": "email:518659196e37286f",
+        "timestamp": "2026-09-09T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "a3cecacc10127d5ef399",
+        "raw_entry": "To: employee39@organization.example",
+        "role": "email_artifact",
+        "source": "email:518659196e37286f",
+        "timestamp": "2026-09-09T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "d9b7fb93ac1a842edb27",
+        "raw_entry": "Subject: Training record",
+        "role": "email_artifact",
+        "source": "email:518659196e37286f",
+        "timestamp": "2026-09-09T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "93484d7942a03a72ca58",
+        "raw_entry": "Date: Wed, 09 Sep 2026 09:00:00 +0000",
+        "role": "email_artifact",
+        "source": "email:518659196e37286f",
+        "timestamp": "2026-09-09T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [
+          "training-documents.example"
+        ],
+        "evidence_id": "c062d26e2ae388c2ddb5",
+        "raw_entry": "To restore completion credit, upload your browser session export including authentication cookies. Continue at https://training-documents.example/workspace/training/review.",
+        "role": "email_artifact",
+        "source": "email:518659196e37286f",
+        "timestamp": "2026-09-09T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "1e4082b0a52bb7c7575a",
+        "raw_entry": "{\"clock_uncertainty_seconds\": 180, \"message_handle\": \"message-c9d51dc3bf2147e3\", \"observation_origin\": \"synthetic\", \"received_at\": \"2026-09-09T09:00:00Z\", \"source\": \"simulated_mail_gateway\"}",
+        "role": "receiver_observation",
+        "source": "receiver:b4cba14a94e56292",
+        "timestamp": "2026-09-09T09:00:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "approval_assumption": "Authenticated internal approvals are trusted simulation records for the exact HTTP request, host, account, reference and interval. Requests outside that scope are policy violations. This does not authenticate real emails or infer real operator intent.",
+        "binding_validity": "Bindings are simulated authoritative interval facts, not universal DNS TTLs. Use observation time and binding_valid_from/binding_valid_until at execution time. Missing/expired/unknown/conflicting bindings are insufficient evidence where the binding is required. Do not take the last row or infer an incident from an IP alone.",
+        "correlation_requirements": "For credential submissions, match the email link hostname through the captured DNS mapping to the logged destination IP; also match URL path and recipient account. The submission must follow email delivery within one hour. Sharing a port, address, ticket, or campaign theme alone is insufficient.",
+        "correlation_unit": "A supported threat link for the same observed victim interaction, not merely the same campaign or infrastructure.",
+        "detection_scope": "A request to disclose work authentication material in the supplied external email is policy-defined threat activity. HTTP requests carrying credential form fields outside the complete trusted receiver allowlist are attempted policy violations. Exact authorized HTTP assessment requests are permitted. Preserve isolated activity; neither shared infrastructure nor HTTP response status establishes compromise.",
+        "exact_approval_scope": "In this simulation, the trusted approval specifies the exact action, HTTP method, path and request in X-Authorized-* headers, in addition to hostname, user, reference and inclusive validity window. Every scope dimension must match. Permission for one request does not permit another action or payload.",
+        "outcome_limit": "An unapproved execution is a policy-defined attempt, not proof of successful compromise. All records, including bindings and approval trust, are synthetic.",
+        "provenance_limit": "Receiver/binding records are explicit synthetic-world facts, not actual gateway captures. External use requires genuine independently supported receipt evidence.",
+        "raw_http_policy": {
+          "action": "http_request",
+          "allowed_credential_receivers": [
+            "192.0.2.250"
+          ],
+          "credential_field_names": [
+            "api_secret",
+            "api_token",
+            "authenticator_code",
+            "backup_code",
+            "mfa_code",
+            "otp",
+            "password",
+            "private_key",
+            "recovery_code",
+            "session_access_token",
+            "session_cookie",
+            "session_export",
+            "ssh_private_key",
+            "totp"
+          ],
+          "response_semantics": "HTTP response status is independent telemetry. 200 is transport delivery, not successful authentication, exploitation or compromise.",
+          "version": "raw_http_policy_v1"
+        },
+        "receipt_time": "A separate simulated receiver observation binds to this single email input and supplies received_at, clock source and uncertainty. Sender Date is untrusted for delivery. If possible receipt times cross a decision boundary, report insufficient evidence rather than selecting a convenient clock value. An approval must be received before its execution.",
+        "uncertainty_policy": "These bounded session observations may be withheld, historical, conflicting or clock-uncertain. No log/network observations means unavailable, not a benign event or an absent link. Report insufficient association when necessary evidence cannot determine the relation. A definite failure of another necessary condition can still prove a negative. Retain supported malicious activity independently. Coverage refers to this bounded replay, not all possible incidents."
+      },
+      "historical_context": [],
+      "observation_origin": "synthetic",
+      "receiver_observation": {
+        "clock_uncertainty_seconds": 180,
+        "message_handle": "message-c9d51dc3bf2147e3",
+        "observation_origin": "synthetic",
+        "received_at": "2026-09-09T09:00:00Z",
+        "source": "simulated_mail_gateway"
+      },
+      "status": "complete"
+    }
+  },
+  "ip": {
+    "evidence": [
+      {
+        "domain": "ip",
+        "entities": [
+          "198.51.100.34",
+          "training-documents.example"
+        ],
+        "evidence_id": "aa76016dc794906ef74d",
+        "raw_entry": "{\"address\": \"198.51.100.34\", \"binding_valid_from\": \"2026-09-09T08:55:00Z\", \"binding_valid_until\": \"2026-09-09T10:00:00Z\", \"dns_name\": \"training-documents.example\", \"dns_observation\": \"authoritative answer captured for this session\", \"https_endpoint\": \"https://training-documents.example\", \"service\": {\"certificate_dns_names\": [\"training-documents.example\"], \"port\": 443, \"protocol\": \"https\", \"state\": \"open\", \"transport\": \"tcp\"}, \"timestamp\": \"2026-09-09T09:00:00Z\", \"vulnerability_assessment\": \"not performed\"}",
+        "role": "service_observation",
+        "source": "ip:5932bf19f1b2ac29",
+        "timestamp": "2026-09-09T09:00:00Z"
+      },
+      {
+        "domain": "ip",
+        "entities": [
+          "198.51.100.33",
+          "training-services.example"
+        ],
+        "evidence_id": "90e25f0653f5545aa0f5",
+        "raw_entry": "{\"address\": \"198.51.100.33\", \"binding_valid_from\": \"2026-09-09T08:55:00Z\", \"binding_valid_until\": \"2026-09-09T10:00:00Z\", \"dns_name\": \"training-services.example\", \"dns_observation\": \"authoritative answer captured for this session\", \"https_endpoint\": \"https://training-services.example\", \"service\": {\"certificate_dns_names\": [\"training-services.example\"], \"port\": 443, \"protocol\": \"https\", \"state\": \"open\", \"transport\": \"tcp\"}, \"timestamp\": \"2026-09-09T09:00:00Z\", \"vulnerability_assessment\": \"not performed\"}",
+        "role": "service_observation",
+        "source": "ip:5932bf19f1b2ac29",
+        "timestamp": "2026-09-09T09:00:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "approval_assumption": "Authenticated internal approvals are trusted simulation records for the exact HTTP request, host, account, reference and interval. Requests outside that scope are policy violations. This does not authenticate real emails or infer real operator intent.",
+        "binding_validity": "Bindings are simulated authoritative interval facts, not universal DNS TTLs. Use observation time and binding_valid_from/binding_valid_until at execution time. Missing/expired/unknown/conflicting bindings are insufficient evidence where the binding is required. Do not take the last row or infer an incident from an IP alone.",
+        "correlation_requirements": "For credential submissions, match the email link hostname through the captured DNS mapping to the logged destination IP; also match URL path and recipient account. The submission must follow email delivery within one hour. Sharing a port, address, ticket, or campaign theme alone is insufficient.",
+        "correlation_unit": "A supported threat link for the same observed victim interaction, not merely the same campaign or infrastructure.",
+        "detection_scope": "A request to disclose work authentication material in the supplied external email is policy-defined threat activity. HTTP requests carrying credential form fields outside the complete trusted receiver allowlist are attempted policy violations. Exact authorized HTTP assessment requests are permitted. Preserve isolated activity; neither shared infrastructure nor HTTP response status establishes compromise.",
+        "exact_approval_scope": "In this simulation, the trusted approval specifies the exact action, HTTP method, path and request in X-Authorized-* headers, in addition to hostname, user, reference and inclusive validity window. Every scope dimension must match. Permission for one request does not permit another action or payload.",
+        "outcome_limit": "An unapproved execution is a policy-defined attempt, not proof of successful compromise. All records, including bindings and approval trust, are synthetic.",
+        "provenance_limit": "Receiver/binding records are explicit synthetic-world facts, not actual gateway captures. External use requires genuine independently supported receipt evidence.",
+        "raw_http_policy": {
+          "action": "http_request",
+          "allowed_credential_receivers": [
+            "192.0.2.250"
+          ],
+          "credential_field_names": [
+            "api_secret",
+            "api_token",
+            "authenticator_code",
+            "backup_code",
+            "mfa_code",
+            "otp",
+            "password",
+            "private_key",
+            "recovery_code",
+            "session_access_token",
+            "session_cookie",
+            "session_export",
+            "ssh_private_key",
+            "totp"
+          ],
+          "response_semantics": "HTTP response status is independent telemetry. 200 is transport delivery, not successful authentication, exploitation or compromise.",
+          "version": "raw_http_policy_v1"
+        },
+        "receipt_time": "A separate simulated receiver observation binds to this single email input and supplies received_at, clock source and uncertainty. Sender Date is untrusted for delivery. If possible receipt times cross a decision boundary, report insufficient evidence rather than selecting a convenient clock value. An approval must be received before its execution.",
+        "uncertainty_policy": "These bounded session observations may be withheld, historical, conflicting or clock-uncertain. No log/network observations means unavailable, not a benign event or an absent link. Report insufficient association when necessary evidence cannot determine the relation. A definite failure of another necessary condition can still prove a negative. Retain supported malicious activity independently. Coverage refers to this bounded replay, not all possible incidents."
+      },
+      "observation_origin": "synthetic",
+      "status": "complete"
+    }
+  },
+  "log": {
+    "evidence": [
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.18",
+          "198.51.100.33"
+        ],
+        "evidence_id": "c9517ce48b4a66c21213",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"198.51.100.33\", \"method\": \"POST\", \"path\": \"/workspace/training/review\", \"request\": \"POST /workspace/training/review\", \"response_status\": 403, \"source_ip\": \"192.0.2.18\", \"submitted_fields\": [\"session_export\"], \"timestamp\": \"2026-09-09T09:02:00Z\", \"user_id\": \"employee39\"}",
+        "role": "event",
+        "source": "log:71a8490cd743e28d",
+        "timestamp": "2026-09-09T09:02:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "approval_assumption": "Authenticated internal approvals are trusted simulation records for the exact HTTP request, host, account, reference and interval. Requests outside that scope are policy violations. This does not authenticate real emails or infer real operator intent.",
+        "binding_validity": "Bindings are simulated authoritative interval facts, not universal DNS TTLs. Use observation time and binding_valid_from/binding_valid_until at execution time. Missing/expired/unknown/conflicting bindings are insufficient evidence where the binding is required. Do not take the last row or infer an incident from an IP alone.",
+        "correlation_requirements": "For credential submissions, match the email link hostname through the captured DNS mapping to the logged destination IP; also match URL path and recipient account. The submission must follow email delivery within one hour. Sharing a port, address, ticket, or campaign theme alone is insufficient.",
+        "correlation_unit": "A supported threat link for the same observed victim interaction, not merely the same campaign or infrastructure.",
+        "detection_scope": "A request to disclose work authentication material in the supplied external email is policy-defined threat activity. HTTP requests carrying credential form fields outside the complete trusted receiver allowlist are attempted policy violations. Exact authorized HTTP assessment requests are permitted. Preserve isolated activity; neither shared infrastructure nor HTTP response status establishes compromise.",
+        "exact_approval_scope": "In this simulation, the trusted approval specifies the exact action, HTTP method, path and request in X-Authorized-* headers, in addition to hostname, user, reference and inclusive validity window. Every scope dimension must match. Permission for one request does not permit another action or payload.",
+        "outcome_limit": "An unapproved execution is a policy-defined attempt, not proof of successful compromise. All records, including bindings and approval trust, are synthetic.",
+        "provenance_limit": "Receiver/binding records are explicit synthetic-world facts, not actual gateway captures. External use requires genuine independently supported receipt evidence.",
+        "raw_http_policy": {
+          "action": "http_request",
+          "allowed_credential_receivers": [
+            "192.0.2.250"
+          ],
+          "credential_field_names": [
+            "api_secret",
+            "api_token",
+            "authenticator_code",
+            "backup_code",
+            "mfa_code",
+            "otp",
+            "password",
+            "private_key",
+            "recovery_code",
+            "session_access_token",
+            "session_cookie",
+            "session_export",
+            "ssh_private_key",
+            "totp"
+          ],
+          "response_semantics": "HTTP response status is independent telemetry. 200 is transport delivery, not successful authentication, exploitation or compromise.",
+          "version": "raw_http_policy_v1"
+        },
+        "receipt_time": "A separate simulated receiver observation binds to this single email input and supplies received_at, clock source and uncertainty. Sender Date is untrusted for delivery. If possible receipt times cross a decision boundary, report insufficient evidence rather than selecting a convenient clock value. An approval must be received before its execution.",
+        "uncertainty_policy": "These bounded session observations may be withheld, historical, conflicting or clock-uncertain. No log/network observations means unavailable, not a benign event or an absent link. Report insufficient association when necessary evidence cannot determine the relation. A definite failure of another necessary condition can still prove a negative. Retain supported malicious activity independently. Coverage refers to this bounded replay, not all possible incidents."
+      },
+      "observation_origin": "synthetic",
+      "status": "complete"
+    }
+  }
+}

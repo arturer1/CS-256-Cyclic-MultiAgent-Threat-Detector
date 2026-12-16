@@ -1,0 +1,5322 @@
+{
+  "version": "crossed_study_analysis_v2",
+  "endpoint_results": {
+    "primary": {
+      "status": "scored",
+      "arms": {
+        "baseline": {
+          "family_ids": [
+            "0a84a50e689e310f",
+            "1672b725c20de7fd",
+            "1f9d8edd757fa079",
+            "219cff6daadb8627",
+            "2499e3066e774cb6",
+            "29b0a9f3db87e4e6",
+            "2a2687cc37b4321b",
+            "310e106033370733",
+            "37ca6b09cb13c3bf",
+            "3fe459b99bae97db",
+            "4610385775d11c91",
+            "4fa8afe7da29042e",
+            "4fc808807886771a",
+            "58ccbfdfac2df888",
+            "59e67185092ce5f4",
+            "62515511368597e0",
+            "6a4d8b137dd625c1",
+            "756a26eca283d9f6",
+            "8c9ff26869b4ef3f",
+            "9dce98f729188203",
+            "a282f2b8ff00c492",
+            "a8ff7fa05c813b06",
+            "aa16e1700ab31686",
+            "ac2192f9d6e655e3",
+            "b190040b5102b1a6",
+            "b36f4d4d165e6b52",
+            "b96a96f104f706cc",
+            "bb1370fc32d21013",
+            "c22752bebaa98c76",
+            "c77145c175b351f9",
+            "ccc8b9b81ca7d26a",
+            "d72cb6ff7cff1cb4",
+            "d9af92bbbf6e0fdd",
+            "dbec07621e863b22",
+            "ea59bca7a6511057",
+            "f4c9acea04077a8d"
+          ],
+          "per_run_family_scores": [
+            [
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              37.5,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ],
+            [
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              37.5,
+              50.0,
+              50.0,
+              37.5,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              37.5,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ],
+            [
+              37.5,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              37.5,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              37.5,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              37.5,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          ]
+        },
+        "baseline_revise": {
+          "family_ids": [
+            "0a84a50e689e310f",
+            "1672b725c20de7fd",
+            "1f9d8edd757fa079",
+            "219cff6daadb8627",
+            "2499e3066e774cb6",
+            "29b0a9f3db87e4e6",
+            "2a2687cc37b4321b",
+            "310e106033370733",
+            "37ca6b09cb13c3bf",
+            "3fe459b99bae97db",
+            "4610385775d11c91",
+            "4fa8afe7da29042e",
+            "4fc808807886771a",
+            "58ccbfdfac2df888",
+            "59e67185092ce5f4",
+            "62515511368597e0",
+            "6a4d8b137dd625c1",
+            "756a26eca283d9f6",
+            "8c9ff26869b4ef3f",
+            "9dce98f729188203",
+            "a282f2b8ff00c492",
+            "a8ff7fa05c813b06",
+            "aa16e1700ab31686",
+            "ac2192f9d6e655e3",
+            "b190040b5102b1a6",
+            "b36f4d4d165e6b52",
+            "b96a96f104f706cc",
+            "bb1370fc32d21013",
+            "c22752bebaa98c76",
+            "c77145c175b351f9",
+            "ccc8b9b81ca7d26a",
+            "d72cb6ff7cff1cb4",
+            "d9af92bbbf6e0fdd",
+            "dbec07621e863b22",
+            "ea59bca7a6511057",
+            "f4c9acea04077a8d"
+          ],
+          "per_run_family_scores": [
+            [
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              37.5,
+              50.0,
+              50.0,
+              37.5,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              37.5,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ],
+            [
+              25.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              37.5,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              25.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              37.5,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ],
+            [
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              37.5,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              37.5,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          ]
+        },
+        "cyclic": {
+          "family_ids": [
+            "0a84a50e689e310f",
+            "1672b725c20de7fd",
+            "1f9d8edd757fa079",
+            "219cff6daadb8627",
+            "2499e3066e774cb6",
+            "29b0a9f3db87e4e6",
+            "2a2687cc37b4321b",
+            "310e106033370733",
+            "37ca6b09cb13c3bf",
+            "3fe459b99bae97db",
+            "4610385775d11c91",
+            "4fa8afe7da29042e",
+            "4fc808807886771a",
+            "58ccbfdfac2df888",
+            "59e67185092ce5f4",
+            "62515511368597e0",
+            "6a4d8b137dd625c1",
+            "756a26eca283d9f6",
+            "8c9ff26869b4ef3f",
+            "9dce98f729188203",
+            "a282f2b8ff00c492",
+            "a8ff7fa05c813b06",
+            "aa16e1700ab31686",
+            "ac2192f9d6e655e3",
+            "b190040b5102b1a6",
+            "b36f4d4d165e6b52",
+            "b96a96f104f706cc",
+            "bb1370fc32d21013",
+            "c22752bebaa98c76",
+            "c77145c175b351f9",
+            "ccc8b9b81ca7d26a",
+            "d72cb6ff7cff1cb4",
+            "d9af92bbbf6e0fdd",
+            "dbec07621e863b22",
+            "ea59bca7a6511057",
+            "f4c9acea04077a8d"
+          ],
+          "per_run_family_scores": [
+            [
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              37.5,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ],
+            [
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ],
+            [
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              37.5,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          ]
+        }
+      },
+      "contrasts": {
+        "cyclic_minus_baseline": {
+          "comparator_mean_percent": 49.074074074074076,
+          "cyclic_mean_percent": 49.76851851851852,
+          "cyclic_minus_comparator_points": 0.6944444444444444,
+          "runs": 3,
+          "family_groups": 36,
+          "crossed_95_percent_interval_points": [
+            -0.23148148148148148,
+            1.7361111111111112
+          ],
+          "family_only_95_percent_interval_points": [
+            0.11574074074074074,
+            1.5046296296296295
+          ],
+          "run_only_95_percent_interval_points": [
+            0.0,
+            1.0416666666666667
+          ],
+          "per_run_effect_points": [
+            0.0,
+            1.0416666666666667,
+            1.0416666666666667
+          ],
+          "per_family_effect_points": [
+            4.166666666666667,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            4.166666666666667,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            4.166666666666667,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            12.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "leave_one_run_out_effect_points": [
+            1.0416666666666667,
+            0.5208333333333334,
+            0.5208333333333334
+          ],
+          "leave_one_family_out_effect_points": [
+            0.5952380952380952,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.5952380952380952,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.5952380952380952,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.35714285714285715,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143,
+            0.7142857142857143
+          ],
+          "degenerate_effect_matrix": false,
+          "conservative_independent_run_mean_95_bound_points": [
+            -100,
+            100
+          ],
+          "conservative_bound_scope": "Bounded-run planning sensitivity assuming independent run-average effects in [-100,100]; shared service drift/representativeness not established. Not an observed bootstrap interval.",
+          "bootstrap_samples": 4000,
+          "bootstrap_seed": 1931,
+          "scope": "Conditional resampling sensitivity under family/run exchangeability. For the fixed observed panel, family resampling measures composition sensitivity. Constructed groups are not independent population samples; three runs do not guarantee coverage or precision. No equivalence or practical-benefit claim.",
+          "interval_simulation_stability": {
+            "configurations": [
+              {
+                "samples": 4000,
+                "seed": 1931,
+                "effect_points": 0.6944444444444444,
+                "crossed_interval_points": [
+                  -0.23148148148148148,
+                  1.7361111111111112
+                ]
+              },
+              {
+                "samples": 1000,
+                "seed": 1931,
+                "effect_points": 0.6944444444444444,
+                "crossed_interval_points": [
+                  -0.3472222222222222,
+                  1.8518518518518519
+                ]
+              },
+              {
+                "samples": 4000,
+                "seed": 1948,
+                "effect_points": 0.6944444444444444,
+                "crossed_interval_points": [
+                  -0.23148148148148148,
+                  1.8518518518518519
+                ]
+              },
+              {
+                "samples": 4000,
+                "seed": 2028,
+                "effect_points": 0.6944444444444444,
+                "crossed_interval_points": [
+                  -0.23148148148148148,
+                  1.8518518518518519
+                ]
+              },
+              {
+                "samples": 16000,
+                "seed": 1931,
+                "effect_points": 0.6944444444444444,
+                "crossed_interval_points": [
+                  -0.23148148148148148,
+                  1.7361111111111112
+                ]
+              }
+            ],
+            "lower_endpoint_spread_points": 0.11574074074074073,
+            "upper_endpoint_spread_points": 0.1157407407407407,
+            "scope": "Prespecified Monte Carlo sensitivity only. The primary seed/count is unchanged; no interval is selected for a favorable result. Stability cannot establish sampling coverage, independent groups, service stability or absence of unseen variance."
+          }
+        },
+        "cyclic_minus_baseline_revise": {
+          "comparator_mean_percent": 48.726851851851855,
+          "cyclic_mean_percent": 49.76851851851852,
+          "cyclic_minus_comparator_points": 1.0416666666666667,
+          "runs": 3,
+          "family_groups": 36,
+          "crossed_95_percent_interval_points": [
+            -0.23148148148148148,
+            2.7777777777777777
+          ],
+          "family_only_95_percent_interval_points": [
+            0.0,
+            2.4305555555555554
+          ],
+          "run_only_95_percent_interval_points": [
+            0.3472222222222222,
+            2.0833333333333335
+          ],
+          "per_run_effect_points": [
+            0.6944444444444444,
+            2.0833333333333335,
+            0.3472222222222222
+          ],
+          "per_family_effect_points": [
+            8.333333333333334,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            4.166666666666667,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            16.666666666666668,
+            0.0,
+            0.0,
+            -4.166666666666667,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            12.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "leave_one_run_out_effect_points": [
+            1.2152777777777777,
+            0.5208333333333334,
+            1.3888888888888888
+          ],
+          "leave_one_family_out_effect_points": [
+            0.8333333333333334,
+            1.0714285714285714,
+            1.0714285714285714,
+            1.0714285714285714,
+            1.0714285714285714,
+            1.0714285714285714,
+            1.0714285714285714,
+            1.0714285714285714,
+            1.0714285714285714,
+            1.0714285714285714,
+            1.0714285714285714,
+            1.0714285714285714,
+            0.9523809523809523,
+            1.0714285714285714,
+            1.0714285714285714,
+            1.0714285714285714,
+            1.0714285714285714,
+            0.5952380952380952,
+            1.0714285714285714,
+            1.0714285714285714,
+            1.1904761904761905,
+            1.0714285714285714,
+            1.0714285714285714,
+            1.0714285714285714,
+            1.0714285714285714,
+            1.0714285714285714,
+            1.0714285714285714,
+            1.0714285714285714,
+            0.7142857142857143,
+            1.0714285714285714,
+            1.0714285714285714,
+            1.0714285714285714,
+            1.0714285714285714,
+            1.0714285714285714,
+            1.0714285714285714,
+            1.0714285714285714
+          ],
+          "degenerate_effect_matrix": false,
+          "conservative_independent_run_mean_95_bound_points": [
+            -100,
+            100
+          ],
+          "conservative_bound_scope": "Bounded-run planning sensitivity assuming independent run-average effects in [-100,100]; shared service drift/representativeness not established. Not an observed bootstrap interval.",
+          "bootstrap_samples": 4000,
+          "bootstrap_seed": 1931,
+          "scope": "Conditional resampling sensitivity under family/run exchangeability. For the fixed observed panel, family resampling measures composition sensitivity. Constructed groups are not independent population samples; three runs do not guarantee coverage or precision. No equivalence or practical-benefit claim.",
+          "interval_simulation_stability": {
+            "configurations": [
+              {
+                "samples": 4000,
+                "seed": 1931,
+                "effect_points": 1.0416666666666667,
+                "crossed_interval_points": [
+                  -0.23148148148148148,
+                  2.7777777777777777
+                ]
+              },
+              {
+                "samples": 1000,
+                "seed": 1931,
+                "effect_points": 1.0416666666666667,
+                "crossed_interval_points": [
+                  -0.23148148148148148,
+                  2.8935185185185186
+                ]
+              },
+              {
+                "samples": 4000,
+                "seed": 1948,
+                "effect_points": 1.0416666666666667,
+                "crossed_interval_points": [
+                  -0.23148148148148148,
+                  2.8935185185185186
+                ]
+              },
+              {
+                "samples": 4000,
+                "seed": 2028,
+                "effect_points": 1.0416666666666667,
+                "crossed_interval_points": [
+                  -0.23148148148148148,
+                  2.8935185185185186
+                ]
+              },
+              {
+                "samples": 16000,
+                "seed": 1931,
+                "effect_points": 1.0416666666666667,
+                "crossed_interval_points": [
+                  -0.23148148148148148,
+                  2.7777777777777777
+                ]
+              }
+            ],
+            "lower_endpoint_spread_points": 0.0,
+            "upper_endpoint_spread_points": 0.11574074074074092,
+            "scope": "Prespecified Monte Carlo sensitivity only. The primary seed/count is unchanged; no interval is selected for a favorable result. Stability cannot establish sampling coverage, independent groups, service stability or absence of unseen variance."
+          }
+        }
+      }
+    },
+    "authorization": {
+      "status": "not_assessed_no_declared_stratum"
+    },
+    "control_false_link": {
+      "status": "not_assessed_no_declared_stratum"
+    },
+    "control_correct_rejection": {
+      "status": "not_assessed_no_declared_stratum"
+    },
+    "control_unanswered": {
+      "status": "not_assessed_no_declared_stratum"
+    }
+  },
+  "primary_contrast": "cyclic_minus_baseline_revise",
+  "primary_endpoint": "configuration_grid_correlation_balanced_accuracy_all_attempts",
+  "planned_repetitions": 3,
+  "precision_target_half_width_points": 20.0,
+  "observed_interval_half_width_points": 1.5046296296296295,
+  "precision_target_met": true,
+  "precision_scope": "Numerical interval-width target, not coverage, power, equivalence or practical usefulness. Degenerate/small-panel intervals require explicit caution.",
+  "scope": "Conditional resampling sensitivity under family/run exchangeability. For the fixed observed panel, family resampling measures composition sensitivity. Constructed groups are not independent population samples; three runs do not guarantee coverage or precision. No equivalence or practical-benefit claim.",
+  "scientific_claim_authorized": false,
+  "execution_order_diagnostics": {
+    "version": "study_order_diagnostics_v1",
+    "policy": {
+      "version": "study_order_diagnostics_v1",
+      "schedule": "Seeded case shuffle and seeded offset of all six arm permutations within each repetition.",
+      "blocks": "Three consecutive, approximately equal scheduled-case blocks per repetition; fixed before outputs.",
+      "scope": "Descriptive order/time/backend sensitivity, never a correction for provider drift or a randomized causal estimate within postexecution subsets."
+    },
+    "planned_exposure": {
+      "1": {
+        "planned_cases": 288,
+        "permutation_counts": {
+          "baseline_revise > cyclic > baseline": 48,
+          "cyclic > baseline > baseline_revise": 48,
+          "cyclic > baseline_revise > baseline": 48,
+          "baseline > baseline_revise > cyclic": 48,
+          "baseline > cyclic > baseline_revise": 48,
+          "baseline_revise > baseline > cyclic": 48
+        },
+        "arm_position_counts": {
+          "baseline": {
+            "1": 96,
+            "2": 96,
+            "3": 96
+          },
+          "baseline_revise": {
+            "1": 96,
+            "2": 96,
+            "3": 96
+          },
+          "cyclic": {
+            "1": 96,
+            "2": 96,
+            "3": 96
+          }
+        },
+        "permutation_count_spread": 0,
+        "position_count_spread": 0
+      },
+      "2": {
+        "planned_cases": 288,
+        "permutation_counts": {
+          "cyclic > baseline > baseline_revise": 48,
+          "cyclic > baseline_revise > baseline": 48,
+          "baseline > baseline_revise > cyclic": 48,
+          "baseline > cyclic > baseline_revise": 48,
+          "baseline_revise > baseline > cyclic": 48,
+          "baseline_revise > cyclic > baseline": 48
+        },
+        "arm_position_counts": {
+          "baseline": {
+            "1": 96,
+            "2": 96,
+            "3": 96
+          },
+          "baseline_revise": {
+            "1": 96,
+            "2": 96,
+            "3": 96
+          },
+          "cyclic": {
+            "1": 96,
+            "2": 96,
+            "3": 96
+          }
+        },
+        "permutation_count_spread": 0,
+        "position_count_spread": 0
+      },
+      "3": {
+        "planned_cases": 288,
+        "permutation_counts": {
+          "cyclic > baseline > baseline_revise": 48,
+          "cyclic > baseline_revise > baseline": 48,
+          "baseline > baseline_revise > cyclic": 48,
+          "baseline > cyclic > baseline_revise": 48,
+          "baseline_revise > baseline > cyclic": 48,
+          "baseline_revise > cyclic > baseline": 48
+        },
+        "arm_position_counts": {
+          "baseline": {
+            "1": 96,
+            "2": 96,
+            "3": 96
+          },
+          "baseline_revise": {
+            "1": 96,
+            "2": 96,
+            "3": 96
+          },
+          "cyclic": {
+            "1": 96,
+            "2": 96,
+            "3": 96
+          }
+        },
+        "permutation_count_spread": 0,
+        "position_count_spread": 0
+      }
+    },
+    "scheduled_position_block_cells": [
+      {
+        "repetition": 1,
+        "arm": "baseline",
+        "scheduled_position": 1,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 13,
+        "case_correctness_percent": 40.625,
+        "case_truth_counts": {
+          "True": 14,
+          "False": 18
+        },
+        "first_start_utc_epoch": 1797312042.412378,
+        "last_start_utc_epoch": 1797319466.835666,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 614.6804920000432,
+          "mean_seconds": 19.20876537500135,
+          "min_seconds": 12.60803850000957,
+          "median_seconds": 18.21011324999563,
+          "p90_seconds": 24.815103500004625,
+          "p95_seconds": 27.707154600007925,
+          "p99_seconds": 27.835524499998428,
+          "max_seconds": 27.835524499998428,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 29,
+          "multiple_reported_providers": 3
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 3
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "baseline",
+        "scheduled_position": 1,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 18,
+        "case_correctness_percent": 56.25,
+        "case_truth_counts": {
+          "True": 18,
+          "False": 14
+        },
+        "first_start_utc_epoch": 1797319819.678094,
+        "last_start_utc_epoch": 1797326171.473892,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 530.1838469000068,
+          "mean_seconds": 16.56824521562521,
+          "min_seconds": 10.134452600002987,
+          "median_seconds": 16.32282534999831,
+          "p90_seconds": 21.49477960000513,
+          "p95_seconds": 25.704652299988084,
+          "p99_seconds": 25.719749699987005,
+          "max_seconds": 25.719749699987005,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 28,
+          "multiple_reported_providers": 4
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 4
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "baseline",
+        "scheduled_position": 1,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 1,
+        "eligible_case_units": 32,
+        "correct_case_units": 21,
+        "case_correctness_percent": 65.625,
+        "case_truth_counts": {
+          "True": 21,
+          "False": 11
+        },
+        "first_start_utc_epoch": 1797326471.867569,
+        "last_start_utc_epoch": 1797332537.154297,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 532.2098747999698,
+          "mean_seconds": 16.631558587499057,
+          "min_seconds": 6.935362799995346,
+          "median_seconds": 16.017220200010343,
+          "p90_seconds": 21.230315099994186,
+          "p95_seconds": 23.878174100012984,
+          "p99_seconds": 24.847958800004562,
+          "max_seconds": 24.847958800004562,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 28,
+          "multiple_reported_providers": 4
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 4
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "baseline",
+        "scheduled_position": 2,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 17,
+        "case_correctness_percent": 53.125,
+        "case_truth_counts": {
+          "False": 15,
+          "True": 17
+        },
+        "first_start_utc_epoch": 1797311909.540788,
+        "last_start_utc_epoch": 1797319556.492261,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 620.7587916999764,
+          "mean_seconds": 19.398712240624263,
+          "min_seconds": 12.884291999973357,
+          "median_seconds": 18.328742700003204,
+          "p90_seconds": 24.781517099996563,
+          "p95_seconds": 28.549651700013783,
+          "p99_seconds": 46.458486699993955,
+          "max_seconds": 46.458486699993955,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "multiple_reported_providers": 4,
+          "single_reported_provider": 28
+        },
+        "reported_provider_unit_counts": {
+          "CoreWeave": 4,
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "baseline",
+        "scheduled_position": 2,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 12,
+        "case_correctness_percent": 37.5,
+        "case_truth_counts": {
+          "False": 20,
+          "True": 12
+        },
+        "first_start_utc_epoch": 1797319717.248899,
+        "last_start_utc_epoch": 1797326258.435844,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 503.8532219999761,
+          "mean_seconds": 15.745413187499253,
+          "min_seconds": 9.796426199987764,
+          "median_seconds": 14.816192099984619,
+          "p90_seconds": 23.74518630001694,
+          "p95_seconds": 26.532306400011294,
+          "p99_seconds": 28.958243799977936,
+          "max_seconds": 28.958243799977936,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 27,
+          "multiple_reported_providers": 5
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 5
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "baseline",
+        "scheduled_position": 2,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 11,
+        "case_correctness_percent": 34.375,
+        "case_truth_counts": {
+          "False": 21,
+          "True": 11
+        },
+        "first_start_utc_epoch": 1797326368.533183,
+        "last_start_utc_epoch": 1797332619.139485,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 524.8518599000236,
+          "mean_seconds": 16.401620621875736,
+          "min_seconds": 10.29230849997839,
+          "median_seconds": 14.877117500000168,
+          "p90_seconds": 23.639207500003977,
+          "p95_seconds": 27.37436010001693,
+          "p99_seconds": 47.04053150000982,
+          "max_seconds": 47.04053150000982,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 30,
+          "multiple_reported_providers": 2
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 2
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "baseline",
+        "scheduled_position": 3,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 14,
+        "case_correctness_percent": 43.75,
+        "case_truth_counts": {
+          "False": 18,
+          "True": 14
+        },
+        "first_start_utc_epoch": 1797311857.676215,
+        "last_start_utc_epoch": 1797319387.084368,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 606.9131628000468,
+          "mean_seconds": 18.966036337501464,
+          "min_seconds": 10.99383179997676,
+          "median_seconds": 17.497819750002236,
+          "p90_seconds": 24.465878299990436,
+          "p95_seconds": 26.66882560000522,
+          "p99_seconds": 37.15558340001735,
+          "max_seconds": 37.15558340001735,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "multiple_reported_providers": 9,
+          "single_reported_provider": 23
+        },
+        "reported_provider_unit_counts": {
+          "CoreWeave": 9,
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "baseline",
+        "scheduled_position": 3,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 17,
+        "case_correctness_percent": 53.125,
+        "case_truth_counts": {
+          "True": 17,
+          "False": 15
+        },
+        "first_start_utc_epoch": 1797319678.046443,
+        "last_start_utc_epoch": 1797326089.984458,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 491.41916209988995,
+          "mean_seconds": 15.35684881562156,
+          "min_seconds": 9.0748265000002,
+          "median_seconds": 15.144453899993096,
+          "p90_seconds": 19.050371599994833,
+          "p95_seconds": 20.02513550000731,
+          "p99_seconds": 31.111510899994755,
+          "max_seconds": 31.111510899994755,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 29,
+          "multiple_reported_providers": 3
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 3
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "baseline",
+        "scheduled_position": 3,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 20,
+        "case_correctness_percent": 62.5,
+        "case_truth_counts": {
+          "True": 20,
+          "False": 12
+        },
+        "first_start_utc_epoch": 1797326335.091913,
+        "last_start_utc_epoch": 1797332440.750089,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 473.42403220009874,
+          "mean_seconds": 14.794501006253086,
+          "min_seconds": 11.071636299981037,
+          "median_seconds": 13.919319450011244,
+          "p90_seconds": 18.68385020000278,
+          "p95_seconds": 19.701880899985554,
+          "p99_seconds": 20.599093199998606,
+          "max_seconds": 20.599093199998606,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 32
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "baseline_revise",
+        "scheduled_position": 1,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 18,
+        "case_correctness_percent": 56.25,
+        "case_truth_counts": {
+          "False": 13,
+          "True": 19
+        },
+        "first_start_utc_epoch": 1797311773.34634,
+        "last_start_utc_epoch": 1797319534.489404,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 911.3631098000042,
+          "mean_seconds": 28.48009718125013,
+          "min_seconds": 18.78376020002179,
+          "median_seconds": 28.848964100005105,
+          "p90_seconds": 36.448140599997714,
+          "p95_seconds": 37.671347600000445,
+          "p99_seconds": 44.17992749999394,
+          "max_seconds": 44.17992749999394,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 27,
+          "multiple_reported_providers": 5
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 5
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "baseline_revise",
+        "scheduled_position": 1,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 14,
+        "case_correctness_percent": 43.75,
+        "case_truth_counts": {
+          "True": 14,
+          "False": 18
+        },
+        "first_start_utc_epoch": 1797319595.904456,
+        "last_start_utc_epoch": 1797326234.998557,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 843.7204914999602,
+          "mean_seconds": 26.366265359373756,
+          "min_seconds": 15.786672699992778,
+          "median_seconds": 23.676306449997355,
+          "p90_seconds": 31.16441679999116,
+          "p95_seconds": 53.862122999998974,
+          "p99_seconds": 82.68870109997806,
+          "max_seconds": 82.68870109997806,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "multiple_reported_providers": 3,
+          "single_reported_provider": 29
+        },
+        "reported_provider_unit_counts": {
+          "CoreWeave": 3,
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "baseline_revise",
+        "scheduled_position": 1,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 15,
+        "case_correctness_percent": 46.875,
+        "case_truth_counts": {
+          "True": 15,
+          "False": 17
+        },
+        "first_start_utc_epoch": 1797326303.206319,
+        "last_start_utc_epoch": 1797332599.757872,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 725.158630200167,
+          "mean_seconds": 22.661207193755217,
+          "min_seconds": 15.773874900012743,
+          "median_seconds": 22.17458199999237,
+          "p90_seconds": 26.441005500004394,
+          "p95_seconds": 34.01190320000751,
+          "p99_seconds": 37.069249899999704,
+          "max_seconds": 37.069249899999704,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 27,
+          "multiple_reported_providers": 5
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 5
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "baseline_revise",
+        "scheduled_position": 2,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 9,
+        "case_correctness_percent": 28.125,
+        "case_truth_counts": {
+          "False": 22,
+          "True": 10
+        },
+        "first_start_utc_epoch": 1797311992.425395,
+        "last_start_utc_epoch": 1797319417.28294,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 885.2825024999911,
+          "mean_seconds": 27.66507820312472,
+          "min_seconds": 20.89948279998498,
+          "median_seconds": 26.19562075000431,
+          "p90_seconds": 33.937358800001675,
+          "p95_seconds": 42.54017880000174,
+          "p99_seconds": 44.848084400000516,
+          "max_seconds": 44.848084400000516,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "multiple_reported_providers": 14,
+          "single_reported_provider": 18
+        },
+        "reported_provider_unit_counts": {
+          "CoreWeave": 14,
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "baseline_revise",
+        "scheduled_position": 2,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 16,
+        "case_correctness_percent": 50.0,
+        "case_truth_counts": {
+          "True": 16,
+          "False": 16
+        },
+        "first_start_utc_epoch": 1797319785.253278,
+        "last_start_utc_epoch": 1797326121.414587,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 759.9608032000542,
+          "mean_seconds": 23.748775100001694,
+          "min_seconds": 15.065818600007333,
+          "median_seconds": 22.617414499996812,
+          "p90_seconds": 32.3580542000127,
+          "p95_seconds": 43.24427569998079,
+          "p99_seconds": 43.914460900006816,
+          "max_seconds": 43.914460900006816,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 24,
+          "multiple_reported_providers": 8
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 8
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "baseline_revise",
+        "scheduled_position": 2,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 1,
+        "eligible_case_units": 32,
+        "correct_case_units": 22,
+        "case_correctness_percent": 68.75,
+        "case_truth_counts": {
+          "False": 9,
+          "True": 23
+        },
+        "first_start_utc_epoch": 1797326420.964754,
+        "last_start_utc_epoch": 1797332473.384315,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 791.2450334000459,
+          "mean_seconds": 24.726407293751436,
+          "min_seconds": 14.14854120000382,
+          "median_seconds": 23.689578849996906,
+          "p90_seconds": 33.06946659999085,
+          "p95_seconds": 36.51803760000621,
+          "p99_seconds": 39.52990819999832,
+          "max_seconds": 39.52990819999832,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 29,
+          "multiple_reported_providers": 3
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 3
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "baseline_revise",
+        "scheduled_position": 3,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 16,
+        "case_correctness_percent": 50.0,
+        "case_truth_counts": {
+          "False": 16,
+          "True": 16
+        },
+        "first_start_utc_epoch": 1797311927.935229,
+        "last_start_utc_epoch": 1797319515.275172,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 876.4431017999304,
+          "mean_seconds": 27.388846931247826,
+          "min_seconds": 19.197478199988836,
+          "median_seconds": 26.38709304999793,
+          "p90_seconds": 33.13801819999935,
+          "p95_seconds": 38.24731870001415,
+          "p99_seconds": 40.535406200011494,
+          "max_seconds": 40.535406200011494,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 25,
+          "multiple_reported_providers": 7
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 7
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "baseline_revise",
+        "scheduled_position": 3,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 17,
+        "case_correctness_percent": 53.125,
+        "case_truth_counts": {
+          "False": 15,
+          "True": 17
+        },
+        "first_start_utc_epoch": 1797319731.793365,
+        "last_start_utc_epoch": 1797326214.543457,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 746.8242738999834,
+          "mean_seconds": 23.33825855937448,
+          "min_seconds": 15.276485100010177,
+          "median_seconds": 25.01238079999166,
+          "p90_seconds": 30.00363799999468,
+          "p95_seconds": 31.346584799990524,
+          "p99_seconds": 32.04549809999298,
+          "max_seconds": 32.04549809999298,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 26,
+          "multiple_reported_providers": 6
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 6
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "baseline_revise",
+        "scheduled_position": 3,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 14,
+        "case_correctness_percent": 43.75,
+        "case_truth_counts": {
+          "False": 18,
+          "True": 14
+        },
+        "first_start_utc_epoch": 1797326382.653851,
+        "last_start_utc_epoch": 1797332575.952529,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 743.2687933999987,
+          "mean_seconds": 23.22714979374996,
+          "min_seconds": 14.306606800004374,
+          "median_seconds": 20.964406750004855,
+          "p90_seconds": 28.766512600006536,
+          "p95_seconds": 53.89317329999176,
+          "p99_seconds": 56.877611000003526,
+          "max_seconds": 56.877611000003526,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 30,
+          "multiple_reported_providers": 2
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 2
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "cyclic",
+        "scheduled_position": 1,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 12,
+        "case_correctness_percent": 37.5,
+        "case_truth_counts": {
+          "False": 20,
+          "True": 12
+        },
+        "first_start_utc_epoch": 1797311880.925452,
+        "last_start_utc_epoch": 1797319342.806849,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 1115.4663210000144,
+          "mean_seconds": 34.85832253125045,
+          "min_seconds": 23.292012999998406,
+          "median_seconds": 33.86683009999979,
+          "p90_seconds": 45.87706440000329,
+          "p95_seconds": 53.776786700007506,
+          "p99_seconds": 54.84033380000619,
+          "max_seconds": 54.84033380000619,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "multiple_reported_providers": 10,
+          "single_reported_provider": 22
+        },
+        "reported_provider_unit_counts": {
+          "CoreWeave": 10,
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "cyclic",
+        "scheduled_position": 1,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 15,
+        "case_correctness_percent": 46.875,
+        "case_truth_counts": {
+          "False": 17,
+          "True": 15
+        },
+        "first_start_utc_epoch": 1797319692.731458,
+        "last_start_utc_epoch": 1797326018.579287,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 935.5558854999254,
+          "mean_seconds": 29.236121421872667,
+          "min_seconds": 19.395810900023207,
+          "median_seconds": 26.441259999992326,
+          "p90_seconds": 42.613329799991334,
+          "p95_seconds": 47.46191650000401,
+          "p99_seconds": 48.16967310002656,
+          "max_seconds": 48.16967310002656,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 24,
+          "multiple_reported_providers": 8
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 8
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "cyclic",
+        "scheduled_position": 1,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 1,
+        "eligible_case_units": 32,
+        "correct_case_units": 15,
+        "case_correctness_percent": 46.875,
+        "case_truth_counts": {
+          "False": 16,
+          "True": 16
+        },
+        "first_start_utc_epoch": 1797326348.053483,
+        "last_start_utc_epoch": 1797332377.750163,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 906.98900770006,
+          "mean_seconds": 28.343406490626876,
+          "min_seconds": 6.591079500009073,
+          "median_seconds": 26.784287149988813,
+          "p90_seconds": 38.55709149999893,
+          "p95_seconds": 40.050099799991585,
+          "p99_seconds": 50.10933899998781,
+          "max_seconds": 50.10933899998781,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 29,
+          "multiple_reported_providers": 3
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 3
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "cyclic",
+        "scheduled_position": 2,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 18,
+        "case_correctness_percent": 56.25,
+        "case_truth_counts": {
+          "False": 14,
+          "True": 18
+        },
+        "first_start_utc_epoch": 1797311810.161615,
+        "last_start_utc_epoch": 1797319484.84161,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 1111.6268309000006,
+          "mean_seconds": 34.73833846562502,
+          "min_seconds": 21.547880600002827,
+          "median_seconds": 33.188100700004725,
+          "p90_seconds": 46.85467770000105,
+          "p95_seconds": 47.51215070000035,
+          "p99_seconds": 52.1560794999823,
+          "max_seconds": 52.1560794999823,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "multiple_reported_providers": 7,
+          "single_reported_provider": 25
+        },
+        "reported_provider_unit_counts": {
+          "CoreWeave": 7,
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "cyclic",
+        "scheduled_position": 2,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 19,
+        "case_correctness_percent": 59.375,
+        "case_truth_counts": {
+          "True": 19,
+          "False": 13
+        },
+        "first_start_utc_epoch": 1797319649.786867,
+        "last_start_utc_epoch": 1797326189.196017,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 936.0531453999283,
+          "mean_seconds": 29.25166079374776,
+          "min_seconds": 17.451226699980907,
+          "median_seconds": 25.759305799991125,
+          "p90_seconds": 33.50345310001285,
+          "p95_seconds": 75.33928020001622,
+          "p99_seconds": 84.54839099998935,
+          "max_seconds": 84.54839099998935,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 27,
+          "multiple_reported_providers": 5
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 5
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "cyclic",
+        "scheduled_position": 2,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 1,
+        "eligible_case_units": 32,
+        "correct_case_units": 18,
+        "case_correctness_percent": 56.25,
+        "case_truth_counts": {
+          "True": 18,
+          "False": 14
+        },
+        "first_start_utc_epoch": 1797326319.094032,
+        "last_start_utc_epoch": 1797332552.848573,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 816.3240448999277,
+          "mean_seconds": 25.51012640312274,
+          "min_seconds": 6.817742399987765,
+          "median_seconds": 23.837513749997015,
+          "p90_seconds": 33.58559000000241,
+          "p95_seconds": 41.0738083999895,
+          "p99_seconds": 50.874989200005075,
+          "max_seconds": 50.874989200005075,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 30,
+          "multiple_reported_providers": 2
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 2
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "cyclic",
+        "scheduled_position": 3,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 15,
+        "case_correctness_percent": 46.875,
+        "case_truth_counts": {
+          "True": 15,
+          "False": 17
+        },
+        "first_start_utc_epoch": 1797312084.911412,
+        "last_start_utc_epoch": 1797319571.728594,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 1071.0312147999066,
+          "mean_seconds": 33.46972546249708,
+          "min_seconds": 23.250608599977568,
+          "median_seconds": 32.12483395000163,
+          "p90_seconds": 45.218160399992485,
+          "p95_seconds": 48.96596279999358,
+          "p99_seconds": 58.62312669999665,
+          "max_seconds": 58.62312669999665,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 28,
+          "multiple_reported_providers": 4
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 4
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "cyclic",
+        "scheduled_position": 3,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 13,
+        "case_correctness_percent": 40.625,
+        "case_truth_counts": {
+          "True": 13,
+          "False": 19
+        },
+        "first_start_utc_epoch": 1797319871.081692,
+        "last_start_utc_epoch": 1797326274.335039,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 948.9027919999207,
+          "mean_seconds": 29.653212249997523,
+          "min_seconds": 18.562701100017875,
+          "median_seconds": 27.9736717499909,
+          "p90_seconds": 38.533096899976954,
+          "p95_seconds": 53.80116969998926,
+          "p99_seconds": 62.123105000006035,
+          "max_seconds": 62.123105000006035,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "multiple_reported_providers": 5,
+          "single_reported_provider": 27
+        },
+        "reported_provider_unit_counts": {
+          "CoreWeave": 5,
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 1,
+        "arm": "cyclic",
+        "scheduled_position": 3,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 1,
+        "eligible_case_units": 32,
+        "correct_case_units": 18,
+        "case_correctness_percent": 56.25,
+        "case_truth_counts": {
+          "True": 18,
+          "False": 14
+        },
+        "first_start_utc_epoch": 1797326516.943194,
+        "last_start_utc_epoch": 1797332646.607045,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 846.7819065001677,
+          "mean_seconds": 26.46193457813024,
+          "min_seconds": 8.694598400004907,
+          "median_seconds": 24.655414449996897,
+          "p90_seconds": 37.91941100000986,
+          "p95_seconds": 43.53985560001456,
+          "p99_seconds": 44.64512630001991,
+          "max_seconds": 44.64512630001991,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 30,
+          "multiple_reported_providers": 2
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 2
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "baseline",
+        "scheduled_position": 1,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 16,
+        "case_correctness_percent": 50.0,
+        "case_truth_counts": {
+          "False": 16,
+          "True": 16
+        },
+        "first_start_utc_epoch": 1797332839.832335,
+        "last_start_utc_epoch": 1797338542.89184,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 485.0503981000802,
+          "mean_seconds": 15.157824940627506,
+          "min_seconds": 11.410328300000401,
+          "median_seconds": 15.34336590001476,
+          "p90_seconds": 18.167262500006473,
+          "p95_seconds": 18.546665799978655,
+          "p99_seconds": 19.81695080001373,
+          "max_seconds": 19.81695080001373,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 32
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "baseline",
+        "scheduled_position": 1,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 14,
+        "case_correctness_percent": 43.75,
+        "case_truth_counts": {
+          "False": 18,
+          "True": 14
+        },
+        "first_start_utc_epoch": 1797338870.351464,
+        "last_start_utc_epoch": 1797345016.691641,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 534.7600011999602,
+          "mean_seconds": 16.711250037498758,
+          "min_seconds": 12.36205679998966,
+          "median_seconds": 15.415385050015175,
+          "p90_seconds": 21.91557169999578,
+          "p95_seconds": 24.973293399991235,
+          "p99_seconds": 31.182713099988177,
+          "max_seconds": 31.182713099988177,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 32
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "baseline",
+        "scheduled_position": 1,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 17,
+        "case_correctness_percent": 53.125,
+        "case_truth_counts": {
+          "False": 15,
+          "True": 17
+        },
+        "first_start_utc_epoch": 1797345332.16574,
+        "last_start_utc_epoch": 1797351660.219996,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 536.9558674000436,
+          "mean_seconds": 16.779870856251364,
+          "min_seconds": 13.089620000013383,
+          "median_seconds": 16.624822650002898,
+          "p90_seconds": 19.613586999999825,
+          "p95_seconds": 20.39623810001649,
+          "p99_seconds": 21.15117279998958,
+          "max_seconds": 21.15117279998958,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 32
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "baseline",
+        "scheduled_position": 2,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 18,
+        "case_correctness_percent": 56.25,
+        "case_truth_counts": {
+          "True": 18,
+          "False": 14
+        },
+        "first_start_utc_epoch": 1797332740.349272,
+        "last_start_utc_epoch": 1797338637.731115,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 484.48575539994636,
+          "mean_seconds": 15.140179856248324,
+          "min_seconds": 11.250885499990545,
+          "median_seconds": 15.181458799997927,
+          "p90_seconds": 18.197874699981185,
+          "p95_seconds": 20.991529799997807,
+          "p99_seconds": 22.460212900012266,
+          "max_seconds": 22.460212900012266,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 32
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "baseline",
+        "scheduled_position": 2,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 1,
+        "eligible_case_units": 32,
+        "correct_case_units": 15,
+        "case_correctness_percent": 46.875,
+        "case_truth_counts": {
+          "False": 16,
+          "True": 16
+        },
+        "first_start_utc_epoch": 1797338773.407202,
+        "last_start_utc_epoch": 1797345103.673806,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 482.0294995000004,
+          "mean_seconds": 15.063421859375012,
+          "min_seconds": 7.872190599999158,
+          "median_seconds": 15.172884850006085,
+          "p90_seconds": 18.971111199993175,
+          "p95_seconds": 20.37589300001855,
+          "p99_seconds": 21.832656599988695,
+          "max_seconds": 21.832656599988695,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 30,
+          "multiple_reported_providers": 2
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 2
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "baseline",
+        "scheduled_position": 2,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 12,
+        "case_correctness_percent": 37.5,
+        "case_truth_counts": {
+          "False": 19,
+          "True": 13
+        },
+        "first_start_utc_epoch": 1797345225.913388,
+        "last_start_utc_epoch": 1797351753.030955,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 514.7865036000148,
+          "mean_seconds": 16.087078237500464,
+          "min_seconds": 11.767735800007358,
+          "median_seconds": 15.430863299989142,
+          "p90_seconds": 18.062864400009857,
+          "p95_seconds": 23.863735399994766,
+          "p99_seconds": 23.90389360001427,
+          "max_seconds": 23.90389360001427,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 31,
+          "multiple_reported_providers": 1
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 1
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "baseline",
+        "scheduled_position": 3,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 11,
+        "case_correctness_percent": 34.375,
+        "case_truth_counts": {
+          "True": 11,
+          "False": 21
+        },
+        "first_start_utc_epoch": 1797332825.540756,
+        "last_start_utc_epoch": 1797338740.205124,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 447.86927809985355,
+          "mean_seconds": 13.995914940620423,
+          "min_seconds": 10.72085009998409,
+          "median_seconds": 13.789747049988364,
+          "p90_seconds": 15.928948699991452,
+          "p95_seconds": 20.74891209998168,
+          "p99_seconds": 20.999605100019835,
+          "max_seconds": 20.999605100019835,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 31,
+          "multiple_reported_providers": 1
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 1
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "baseline",
+        "scheduled_position": 3,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 20,
+        "case_correctness_percent": 62.5,
+        "case_truth_counts": {
+          "True": 20,
+          "False": 12
+        },
+        "first_start_utc_epoch": 1797338855.896198,
+        "last_start_utc_epoch": 1797345190.797306,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 495.6337390000699,
+          "mean_seconds": 15.488554343752185,
+          "min_seconds": 11.45613570002024,
+          "median_seconds": 14.459708950002096,
+          "p90_seconds": 19.42675159999635,
+          "p95_seconds": 28.31577980000293,
+          "p99_seconds": 28.842249399982393,
+          "max_seconds": 28.842249399982393,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 32
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "baseline",
+        "scheduled_position": 3,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 18,
+        "case_correctness_percent": 56.25,
+        "case_truth_counts": {
+          "True": 19,
+          "False": 13
+        },
+        "first_start_utc_epoch": 1797345316.36463,
+        "last_start_utc_epoch": 1797351854.271164,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 527.1621714000066,
+          "mean_seconds": 16.473817856250207,
+          "min_seconds": 11.621149400016293,
+          "median_seconds": 15.580227350001223,
+          "p90_seconds": 19.44668319998891,
+          "p95_seconds": 23.942636899999343,
+          "p99_seconds": 34.98711899999762,
+          "max_seconds": 34.98711899999762,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 31,
+          "multiple_reported_providers": 1
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 1
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "baseline_revise",
+        "scheduled_position": 1,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 10,
+        "case_correctness_percent": 31.25,
+        "case_truth_counts": {
+          "True": 11,
+          "False": 21
+        },
+        "first_start_utc_epoch": 1797332972.429572,
+        "last_start_utc_epoch": 1797338676.217333,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 713.8456647999119,
+          "mean_seconds": 22.307677024997247,
+          "min_seconds": 16.043032899993705,
+          "median_seconds": 21.80519539999659,
+          "p90_seconds": 28.30667409999296,
+          "p95_seconds": 28.874502999999095,
+          "p99_seconds": 32.86969730001874,
+          "max_seconds": 32.86969730001874,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 29,
+          "multiple_reported_providers": 3
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 3
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "baseline_revise",
+        "scheduled_position": 1,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 16,
+        "case_correctness_percent": 50.0,
+        "case_truth_counts": {
+          "False": 16,
+          "True": 16
+        },
+        "first_start_utc_epoch": 1797338998.770089,
+        "last_start_utc_epoch": 1797345144.456386,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 769.5694771000126,
+          "mean_seconds": 24.049046159375393,
+          "min_seconds": 18.546922200010158,
+          "median_seconds": 23.41195525000512,
+          "p90_seconds": 28.80095309999888,
+          "p95_seconds": 31.600386500009336,
+          "p99_seconds": 32.09705240000039,
+          "max_seconds": 32.09705240000039,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 32
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "baseline_revise",
+        "scheduled_position": 1,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 12,
+        "case_correctness_percent": 37.5,
+        "case_truth_counts": {
+          "False": 18,
+          "True": 14
+        },
+        "first_start_utc_epoch": 1797345468.004851,
+        "last_start_utc_epoch": 1797351798.768417,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 834.5574787998921,
+          "mean_seconds": 26.07992121249663,
+          "min_seconds": 18.79930620000232,
+          "median_seconds": 26.23492739998619,
+          "p90_seconds": 32.669327899988275,
+          "p95_seconds": 35.17386670000269,
+          "p99_seconds": 38.64162929999293,
+          "max_seconds": 38.64162929999293,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 30,
+          "multiple_reported_providers": 2
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 2
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "baseline_revise",
+        "scheduled_position": 2,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 16,
+        "case_correctness_percent": 50.0,
+        "case_truth_counts": {
+          "True": 16,
+          "False": 16
+        },
+        "first_start_utc_epoch": 1797332804.442956,
+        "last_start_utc_epoch": 1797338493.41668,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 689.6417390000133,
+          "mean_seconds": 21.551304343750417,
+          "min_seconds": 15.606474900007015,
+          "median_seconds": 21.69912535000185,
+          "p90_seconds": 25.05150699999649,
+          "p95_seconds": 26.932442499994067,
+          "p99_seconds": 29.4559031999961,
+          "max_seconds": 29.4559031999961,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 32
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "baseline_revise",
+        "scheduled_position": 2,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 18,
+        "case_correctness_percent": 56.25,
+        "case_truth_counts": {
+          "True": 18,
+          "False": 14
+        },
+        "first_start_utc_epoch": 1797338832.444858,
+        "last_start_utc_epoch": 1797344971.622107,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 760.4653771001322,
+          "mean_seconds": 23.76454303437913,
+          "min_seconds": 17.636438700021245,
+          "median_seconds": 22.327194900004542,
+          "p90_seconds": 28.83675940000103,
+          "p95_seconds": 39.211391499993624,
+          "p99_seconds": 42.705146799999056,
+          "max_seconds": 42.705146799999056,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 32
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "baseline_revise",
+        "scheduled_position": 2,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 18,
+        "case_correctness_percent": 56.25,
+        "case_truth_counts": {
+          "True": 19,
+          "False": 13
+        },
+        "first_start_utc_epoch": 1797345291.586318,
+        "last_start_utc_epoch": 1797351607.858173,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 755.6999275001581,
+          "mean_seconds": 23.61562273437994,
+          "min_seconds": 17.17749490001006,
+          "median_seconds": 23.622794599999906,
+          "p90_seconds": 28.400899400003254,
+          "p95_seconds": 30.85752180000418,
+          "p99_seconds": 31.19174650000059,
+          "max_seconds": 31.19174650000059,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 31,
+          "multiple_reported_providers": 1
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 1
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "baseline_revise",
+        "scheduled_position": 3,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 18,
+        "case_correctness_percent": 56.25,
+        "case_truth_counts": {
+          "True": 18,
+          "False": 14
+        },
+        "first_start_utc_epoch": 1797332755.021814,
+        "last_start_utc_epoch": 1797338591.747413,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 701.662222599989,
+          "mean_seconds": 21.926944456249657,
+          "min_seconds": 16.37992960002157,
+          "median_seconds": 21.252072150004096,
+          "p90_seconds": 26.85946919998969,
+          "p95_seconds": 29.140404200006742,
+          "p99_seconds": 33.16986249998445,
+          "max_seconds": 33.16986249998445,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 31,
+          "multiple_reported_providers": 1
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 1
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "baseline_revise",
+        "scheduled_position": 3,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 15,
+        "case_correctness_percent": 46.875,
+        "case_truth_counts": {
+          "False": 16,
+          "True": 16
+        },
+        "first_start_utc_epoch": 1797338784.600724,
+        "last_start_utc_epoch": 1797345061.276466,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 707.4026206000417,
+          "mean_seconds": 22.106331893751303,
+          "min_seconds": 15.792809900012799,
+          "median_seconds": 21.260920950007858,
+          "p90_seconds": 28.475468099990394,
+          "p95_seconds": 30.22779370000353,
+          "p99_seconds": 40.116310200013686,
+          "max_seconds": 40.116310200013686,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 29,
+          "multiple_reported_providers": 3
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 3
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "baseline_revise",
+        "scheduled_position": 3,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 15,
+        "case_correctness_percent": 46.875,
+        "case_truth_counts": {
+          "False": 16,
+          "True": 16
+        },
+        "first_start_utc_epoch": 1797345243.975207,
+        "last_start_utc_epoch": 1797351709.203557,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 737.2541354999412,
+          "mean_seconds": 23.039191734373162,
+          "min_seconds": 18.36297360001481,
+          "median_seconds": 22.01463119998516,
+          "p90_seconds": 26.562881800025934,
+          "p95_seconds": 32.58321579999756,
+          "p99_seconds": 37.44776660000207,
+          "max_seconds": 37.44776660000207,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 31,
+          "multiple_reported_providers": 1
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 1
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "cyclic",
+        "scheduled_position": 1,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 18,
+        "case_correctness_percent": 56.25,
+        "case_truth_counts": {
+          "True": 18,
+          "False": 14
+        },
+        "first_start_utc_epoch": 1797332706.200829,
+        "last_start_utc_epoch": 1797338413.185128,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 881.5540821999894,
+          "mean_seconds": 27.548565068749667,
+          "min_seconds": 19.55910290000611,
+          "median_seconds": 26.095195800007787,
+          "p90_seconds": 34.61996989999898,
+          "p95_seconds": 43.285568799998146,
+          "p99_seconds": 43.54243289999431,
+          "max_seconds": 43.54243289999431,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "multiple_reported_providers": 1,
+          "single_reported_provider": 31
+        },
+        "reported_provider_unit_counts": {
+          "CoreWeave": 1,
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "cyclic",
+        "scheduled_position": 1,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 20,
+        "case_correctness_percent": 62.5,
+        "case_truth_counts": {
+          "False": 12,
+          "True": 20
+        },
+        "first_start_utc_epoch": 1797338755.056351,
+        "last_start_utc_epoch": 1797344893.938362,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 921.4304409000324,
+          "mean_seconds": 28.794701278126013,
+          "min_seconds": 18.529152800008887,
+          "median_seconds": 27.634972700005164,
+          "p90_seconds": 36.665198400005465,
+          "p95_seconds": 41.58426549998694,
+          "p99_seconds": 49.92731769999955,
+          "max_seconds": 49.92731769999955,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 30,
+          "multiple_reported_providers": 2
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 2
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "cyclic",
+        "scheduled_position": 1,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 18,
+        "case_correctness_percent": 56.25,
+        "case_truth_counts": {
+          "False": 14,
+          "True": 18
+        },
+        "first_start_utc_epoch": 1797345202.275431,
+        "last_start_utc_epoch": 1797351517.216676,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 896.14985730013,
+          "mean_seconds": 28.00468304062906,
+          "min_seconds": 21.920439500012435,
+          "median_seconds": 27.433875949995127,
+          "p90_seconds": 35.55353600002127,
+          "p95_seconds": 36.88220519997412,
+          "p99_seconds": 38.69622479999089,
+          "max_seconds": 38.69622479999089,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 31,
+          "multiple_reported_providers": 1
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 1
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "cyclic",
+        "scheduled_position": 2,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 11,
+        "case_correctness_percent": 34.375,
+        "case_truth_counts": {
+          "False": 21,
+          "True": 11
+        },
+        "first_start_utc_epoch": 1797332914.308486,
+        "last_start_utc_epoch": 1797338708.962288,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 830.0300616000313,
+          "mean_seconds": 25.93843942500098,
+          "min_seconds": 17.300344299990684,
+          "median_seconds": 26.332812099994044,
+          "p90_seconds": 31.387611400015885,
+          "p95_seconds": 32.623842600005446,
+          "p99_seconds": 36.82924419999472,
+          "max_seconds": 36.82924419999472,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 31,
+          "multiple_reported_providers": 1
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 1
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "cyclic",
+        "scheduled_position": 2,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 16,
+        "case_correctness_percent": 50.0,
+        "case_truth_counts": {
+          "False": 16,
+          "True": 16
+        },
+        "first_start_utc_epoch": 1797338954.876747,
+        "last_start_utc_epoch": 1797345165.92062,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 874.9559714999632,
+          "mean_seconds": 27.34237410937385,
+          "min_seconds": 19.277598100015894,
+          "median_seconds": 25.759745449991897,
+          "p90_seconds": 33.92086460001883,
+          "p95_seconds": 43.43344320001779,
+          "p99_seconds": 46.13845699999365,
+          "max_seconds": 46.13845699999365,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 31,
+          "multiple_reported_providers": 1
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 1
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "cyclic",
+        "scheduled_position": 2,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 17,
+        "case_correctness_percent": 53.125,
+        "case_truth_counts": {
+          "False": 15,
+          "True": 17
+        },
+        "first_start_utc_epoch": 1797345420.148474,
+        "last_start_utc_epoch": 1797351827.704135,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 936.2674963000754,
+          "mean_seconds": 29.258359259377357,
+          "min_seconds": 21.026556700002402,
+          "median_seconds": 28.289128250005888,
+          "p90_seconds": 35.81977820000611,
+          "p95_seconds": 40.36417060001986,
+          "p99_seconds": 43.69736950000515,
+          "max_seconds": 43.69736950000515,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 31,
+          "multiple_reported_providers": 1
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 1
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "cyclic",
+        "scheduled_position": 3,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 16,
+        "case_correctness_percent": 50.0,
+        "case_truth_counts": {
+          "False": 16,
+          "True": 16
+        },
+        "first_start_utc_epoch": 1797332875.913636,
+        "last_start_utc_epoch": 1797338651.940855,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 802.7962469000195,
+          "mean_seconds": 25.08738271562561,
+          "min_seconds": 20.431609399995068,
+          "median_seconds": 24.97117585000524,
+          "p90_seconds": 28.713269100000616,
+          "p95_seconds": 30.193059799988987,
+          "p99_seconds": 31.485077399993315,
+          "max_seconds": 31.485077399993315,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 31,
+          "multiple_reported_providers": 1
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 1
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "cyclic",
+        "scheduled_position": 3,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 14,
+        "case_correctness_percent": 43.75,
+        "case_truth_counts": {
+          "False": 18,
+          "True": 14
+        },
+        "first_start_utc_epoch": 1797338910.659577,
+        "last_start_utc_epoch": 1797345119.376474,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 890.1054048998631,
+          "mean_seconds": 27.81579390312072,
+          "min_seconds": 20.899834200012265,
+          "median_seconds": 26.86375364998821,
+          "p90_seconds": 32.22135979999439,
+          "p95_seconds": 33.130476599995745,
+          "p99_seconds": 46.66928909998387,
+          "max_seconds": 46.66928909998387,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 29,
+          "multiple_reported_providers": 3
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 3
+        }
+      },
+      {
+        "repetition": 2,
+        "arm": "cyclic",
+        "scheduled_position": 3,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 1,
+        "eligible_case_units": 32,
+        "correct_case_units": 14,
+        "case_correctness_percent": 43.75,
+        "case_truth_counts": {
+          "False": 18,
+          "True": 14
+        },
+        "first_start_utc_epoch": 1797345371.479737,
+        "last_start_utc_epoch": 1797351767.398691,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 910.8015034001728,
+          "mean_seconds": 28.4625469812554,
+          "min_seconds": 13.026018600008683,
+          "median_seconds": 27.509268049994716,
+          "p90_seconds": 34.44845730002271,
+          "p95_seconds": 41.99750590001349,
+          "p99_seconds": 43.905132400017465,
+          "max_seconds": 43.905132400017465,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 30,
+          "multiple_reported_providers": 2
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 2
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "baseline",
+        "scheduled_position": 1,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 18,
+        "case_correctness_percent": 56.25,
+        "case_truth_counts": {
+          "True": 19,
+          "False": 13
+        },
+        "first_start_utc_epoch": 1797352024.840864,
+        "last_start_utc_epoch": 1797358943.742111,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 574.7861796999059,
+          "mean_seconds": 17.96206811562206,
+          "min_seconds": 12.054912299994612,
+          "median_seconds": 16.592204300002777,
+          "p90_seconds": 24.2233411000052,
+          "p95_seconds": 31.55133710001246,
+          "p99_seconds": 39.387538999988465,
+          "max_seconds": 39.387538999988465,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 32
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "baseline",
+        "scheduled_position": 1,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 15,
+        "case_correctness_percent": 46.875,
+        "case_truth_counts": {
+          "False": 16,
+          "True": 16
+        },
+        "first_start_utc_epoch": 1797359301.95865,
+        "last_start_utc_epoch": 1797366526.252659,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 628.0762695000158,
+          "mean_seconds": 19.627383421875493,
+          "min_seconds": 13.252717300027143,
+          "median_seconds": 18.25055060000159,
+          "p90_seconds": 25.216253799997503,
+          "p95_seconds": 34.899446600000374,
+          "p99_seconds": 37.064595100004226,
+          "max_seconds": 37.064595100004226,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 31,
+          "multiple_reported_providers": 1
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 1
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "baseline",
+        "scheduled_position": 1,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 14,
+        "case_correctness_percent": 43.75,
+        "case_truth_counts": {
+          "False": 18,
+          "True": 14
+        },
+        "first_start_utc_epoch": 1797366890.017284,
+        "last_start_utc_epoch": 1797374071.420205,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 590.7831440001028,
+          "mean_seconds": 18.46197325000321,
+          "min_seconds": 11.415776300011203,
+          "median_seconds": 17.469996400017408,
+          "p90_seconds": 25.14077639998868,
+          "p95_seconds": 28.41951840001275,
+          "p99_seconds": 31.318621699989308,
+          "max_seconds": 31.318621699989308,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 30,
+          "multiple_reported_providers": 2
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 2
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "baseline",
+        "scheduled_position": 2,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 17,
+        "case_correctness_percent": 53.125,
+        "case_truth_counts": {
+          "True": 17,
+          "False": 15
+        },
+        "first_start_utc_epoch": 1797351929.121781,
+        "last_start_utc_epoch": 1797359051.314203,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 577.9844486000657,
+          "mean_seconds": 18.062014018752052,
+          "min_seconds": 12.230151399999158,
+          "median_seconds": 16.957658800005447,
+          "p90_seconds": 23.18175190000329,
+          "p95_seconds": 32.41456400000607,
+          "p99_seconds": 37.886727300006896,
+          "max_seconds": 37.886727300006896,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 30,
+          "multiple_reported_providers": 2
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 2
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "baseline",
+        "scheduled_position": 2,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 16,
+        "case_correctness_percent": 50.0,
+        "case_truth_counts": {
+          "False": 16,
+          "True": 16
+        },
+        "first_start_utc_epoch": 1797359187.958054,
+        "last_start_utc_epoch": 1797366630.006298,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 625.2147244000516,
+          "mean_seconds": 19.537960137501614,
+          "min_seconds": 11.783524600003147,
+          "median_seconds": 17.617799350002315,
+          "p90_seconds": 27.269422599987593,
+          "p95_seconds": 32.27796619999572,
+          "p99_seconds": 37.39163800000097,
+          "max_seconds": 37.39163800000097,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 32
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "baseline",
+        "scheduled_position": 2,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 15,
+        "case_correctness_percent": 46.875,
+        "case_truth_counts": {
+          "False": 17,
+          "True": 15
+        },
+        "first_start_utc_epoch": 1797366781.813254,
+        "last_start_utc_epoch": 1797374197.177123,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 627.3594642000098,
+          "mean_seconds": 19.604983256250307,
+          "min_seconds": 9.38861620001262,
+          "median_seconds": 19.05168409999169,
+          "p90_seconds": 26.291463000001386,
+          "p95_seconds": 30.301625899999635,
+          "p99_seconds": 31.77977969998028,
+          "max_seconds": 31.77977969998028,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 30,
+          "multiple_reported_providers": 2
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 2
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "baseline",
+        "scheduled_position": 3,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 1,
+        "eligible_case_units": 32,
+        "correct_case_units": 15,
+        "case_correctness_percent": 46.875,
+        "case_truth_counts": {
+          "True": 15,
+          "False": 17
+        },
+        "first_start_utc_epoch": 1797352010.75969,
+        "last_start_utc_epoch": 1797359140.128838,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 595.0485333000252,
+          "mean_seconds": 18.595266665625786,
+          "min_seconds": 7.282631100009894,
+          "median_seconds": 18.451733499998227,
+          "p90_seconds": 24.556319099996472,
+          "p95_seconds": 27.797483900008956,
+          "p99_seconds": 40.925246699975105,
+          "max_seconds": 40.925246699975105,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 31,
+          "multiple_reported_providers": 1
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 1
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "baseline",
+        "scheduled_position": 3,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 1,
+        "eligible_case_units": 32,
+        "correct_case_units": 12,
+        "case_correctness_percent": 37.5,
+        "case_truth_counts": {
+          "False": 18,
+          "True": 14
+        },
+        "first_start_utc_epoch": 1797359289.397606,
+        "last_start_utc_epoch": 1797366731.215478,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 609.1629702998907,
+          "mean_seconds": 19.036342821871585,
+          "min_seconds": 9.517443199991249,
+          "median_seconds": 16.547340000004624,
+          "p90_seconds": 28.569489999994403,
+          "p95_seconds": 35.84365729999263,
+          "p99_seconds": 38.35953210000298,
+          "max_seconds": 38.35953210000298,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 32
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "baseline",
+        "scheduled_position": 3,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 18,
+        "case_correctness_percent": 56.25,
+        "case_truth_counts": {
+          "False": 14,
+          "True": 18
+        },
+        "first_start_utc_epoch": 1797366869.912794,
+        "last_start_utc_epoch": 1797374313.403902,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 575.2914230998722,
+          "mean_seconds": 17.977856971871006,
+          "min_seconds": 11.11564659999567,
+          "median_seconds": 16.886687249992974,
+          "p90_seconds": 24.449940999998944,
+          "p95_seconds": 25.808381599985296,
+          "p99_seconds": 30.14231640001526,
+          "max_seconds": 30.14231640001526,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 31,
+          "multiple_reported_providers": 1
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 1
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "baseline_revise",
+        "scheduled_position": 1,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 15,
+        "case_correctness_percent": 46.875,
+        "case_truth_counts": {
+          "False": 17,
+          "True": 15
+        },
+        "first_start_utc_epoch": 1797352142.755419,
+        "last_start_utc_epoch": 1797359094.123044,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 853.5969727999473,
+          "mean_seconds": 26.67490539999835,
+          "min_seconds": 18.686559800000396,
+          "median_seconds": 25.18038940000406,
+          "p90_seconds": 35.71910429999116,
+          "p95_seconds": 42.400762200006284,
+          "p99_seconds": 47.22043610000401,
+          "max_seconds": 47.22043610000401,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 31,
+          "multiple_reported_providers": 1
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 1
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "baseline_revise",
+        "scheduled_position": 1,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 17,
+        "case_correctness_percent": 53.125,
+        "case_truth_counts": {
+          "False": 15,
+          "True": 17
+        },
+        "first_start_utc_epoch": 1797359428.035544,
+        "last_start_utc_epoch": 1797366676.891685,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 867.7091385999811,
+          "mean_seconds": 27.11591058124941,
+          "min_seconds": 19.12000289998832,
+          "median_seconds": 25.98394790002203,
+          "p90_seconds": 32.840349899983266,
+          "p95_seconds": 39.864468900021166,
+          "p99_seconds": 47.40038899998763,
+          "max_seconds": 47.40038899998763,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 32
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "baseline_revise",
+        "scheduled_position": 1,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 19,
+        "case_correctness_percent": 59.375,
+        "case_truth_counts": {
+          "False": 13,
+          "True": 19
+        },
+        "first_start_utc_epoch": 1797367045.84288,
+        "last_start_utc_epoch": 1797374266.301846,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 956.560695800028,
+          "mean_seconds": 29.892521743750876,
+          "min_seconds": 17.385182700003497,
+          "median_seconds": 28.30403954999929,
+          "p90_seconds": 38.98296740002115,
+          "p95_seconds": 44.34693760002847,
+          "p99_seconds": 54.32638970002881,
+          "max_seconds": 54.32638970002881,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 31,
+          "multiple_reported_providers": 1
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 1
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "baseline_revise",
+        "scheduled_position": 2,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 18,
+        "case_correctness_percent": 56.25,
+        "case_truth_counts": {
+          "True": 18,
+          "False": 14
+        },
+        "first_start_utc_epoch": 1797351989.103687,
+        "last_start_utc_epoch": 1797358892.24826,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 832.6436591000238,
+          "mean_seconds": 26.020114346875744,
+          "min_seconds": 17.745232999994187,
+          "median_seconds": 24.837357249998604,
+          "p90_seconds": 32.7050683000125,
+          "p95_seconds": 38.317665900016436,
+          "p99_seconds": 47.185970499995165,
+          "max_seconds": 47.185970499995165,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 30,
+          "multiple_reported_providers": 2
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 2
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "baseline_revise",
+        "scheduled_position": 2,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 12,
+        "case_correctness_percent": 37.5,
+        "case_truth_counts": {
+          "False": 19,
+          "True": 13
+        },
+        "first_start_utc_epoch": 1797359267.40315,
+        "last_start_utc_epoch": 1797366480.265974,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 842.2174965000886,
+          "mean_seconds": 26.31929676562777,
+          "min_seconds": 17.876050099992426,
+          "median_seconds": 23.919766700011678,
+          "p90_seconds": 31.155931799992686,
+          "p95_seconds": 48.581837599980645,
+          "p99_seconds": 63.82097319999593,
+          "max_seconds": 63.82097319999593,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 31,
+          "multiple_reported_providers": 1
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 1
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "baseline_revise",
+        "scheduled_position": 2,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 15,
+        "case_correctness_percent": 46.875,
+        "case_truth_counts": {
+          "False": 16,
+          "True": 16
+        },
+        "first_start_utc_epoch": 1797366837.576634,
+        "last_start_utc_epoch": 1797373986.931269,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 866.7895868000342,
+          "mean_seconds": 27.087174587501067,
+          "min_seconds": 17.495261799980653,
+          "median_seconds": 25.64954405001481,
+          "p90_seconds": 35.128404799994314,
+          "p95_seconds": 36.80612600001041,
+          "p99_seconds": 37.571434300014516,
+          "max_seconds": 37.571434300014516,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 32
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "baseline_revise",
+        "scheduled_position": 3,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 18,
+        "case_correctness_percent": 56.25,
+        "case_truth_counts": {
+          "True": 18,
+          "False": 14
+        },
+        "first_start_utc_epoch": 1797351942.732298,
+        "last_start_utc_epoch": 1797358994.195689,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 813.7936500000942,
+          "mean_seconds": 25.431051562502944,
+          "min_seconds": 18.5866534000088,
+          "median_seconds": 24.180586949994904,
+          "p90_seconds": 32.05999419998261,
+          "p95_seconds": 38.720883500005584,
+          "p99_seconds": 41.90387319997535,
+          "max_seconds": 41.90387319997535,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 32
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "baseline_revise",
+        "scheduled_position": 3,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 16,
+        "case_correctness_percent": 50.0,
+        "case_truth_counts": {
+          "False": 16,
+          "True": 16
+        },
+        "first_start_utc_epoch": 1797359209.243795,
+        "last_start_utc_epoch": 1797366574.622237,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 889.0775524000928,
+          "mean_seconds": 27.7836735125029,
+          "min_seconds": 18.965282399993157,
+          "median_seconds": 26.294016550004017,
+          "p90_seconds": 35.02378659998067,
+          "p95_seconds": 37.5873322999978,
+          "p99_seconds": 49.995754500007024,
+          "max_seconds": 49.995754500007024,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 31,
+          "multiple_reported_providers": 1
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 1
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "baseline_revise",
+        "scheduled_position": 3,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 12,
+        "case_correctness_percent": 37.5,
+        "case_truth_counts": {
+          "False": 20,
+          "True": 12
+        },
+        "first_start_utc_epoch": 1797366800.191299,
+        "last_start_utc_epoch": 1797374126.693768,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 860.3346485999937,
+          "mean_seconds": 26.885457768749802,
+          "min_seconds": 16.700245700019877,
+          "median_seconds": 26.160679250009707,
+          "p90_seconds": 36.09501629997976,
+          "p95_seconds": 41.617721400019946,
+          "p99_seconds": 48.798851400002604,
+          "max_seconds": 48.798851400002604,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 30,
+          "multiple_reported_providers": 2
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 2
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "cyclic",
+        "scheduled_position": 1,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 17,
+        "case_correctness_percent": 53.125,
+        "case_truth_counts": {
+          "True": 17,
+          "False": 15
+        },
+        "first_start_utc_epoch": 1797351905.093198,
+        "last_start_utc_epoch": 1797358794.979306,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 1085.9350564999331,
+          "mean_seconds": 33.93547051562291,
+          "min_seconds": 22.0590635999979,
+          "median_seconds": 32.02606945000298,
+          "p90_seconds": 49.372466300003,
+          "p95_seconds": 55.8758432000177,
+          "p99_seconds": 55.89838969998527,
+          "max_seconds": 55.89838969998527,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 30,
+          "multiple_reported_providers": 2
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 2
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "cyclic",
+        "scheduled_position": 1,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 13,
+        "case_correctness_percent": 40.625,
+        "case_truth_counts": {
+          "False": 19,
+          "True": 13
+        },
+        "first_start_utc_epoch": 1797359153.383077,
+        "last_start_utc_epoch": 1797366399.780105,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 1103.2901392999047,
+          "mean_seconds": 34.47781685312202,
+          "min_seconds": 22.429364299983718,
+          "median_seconds": 34.09689654997783,
+          "p90_seconds": 41.52753580000717,
+          "p95_seconds": 54.2025602000067,
+          "p99_seconds": 57.015279999992345,
+          "max_seconds": 57.015279999992345,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 31,
+          "multiple_reported_providers": 1
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 1
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "cyclic",
+        "scheduled_position": 1,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 1,
+        "eligible_case_units": 32,
+        "correct_case_units": 14,
+        "case_correctness_percent": 43.75,
+        "case_truth_counts": {
+          "False": 18,
+          "True": 14
+        },
+        "first_start_utc_epoch": 1797366747.707213,
+        "last_start_utc_epoch": 1797373879.552095,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 1004.11655600011,
+          "mean_seconds": 31.378642375003437,
+          "min_seconds": 9.95617950000451,
+          "median_seconds": 33.41756155001349,
+          "p90_seconds": 38.63162070000544,
+          "p95_seconds": 40.9974055000057,
+          "p99_seconds": 41.51064120000228,
+          "max_seconds": 41.51064120000228,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 30,
+          "multiple_reported_providers": 2
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 2
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "cyclic",
+        "scheduled_position": 2,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 16,
+        "case_correctness_percent": 50.0,
+        "case_truth_counts": {
+          "False": 16,
+          "True": 16
+        },
+        "first_start_utc_epoch": 1797352099.947025,
+        "last_start_utc_epoch": 1797359117.503447,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 954.7423122000473,
+          "mean_seconds": 29.83569725625148,
+          "min_seconds": 20.595477399998344,
+          "median_seconds": 26.130507699985174,
+          "p90_seconds": 43.33169419999467,
+          "p95_seconds": 51.17530450000777,
+          "p99_seconds": 56.81607910001185,
+          "max_seconds": 56.81607910001185,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 32
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "cyclic",
+        "scheduled_position": 2,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 17,
+        "case_correctness_percent": 53.125,
+        "case_truth_counts": {
+          "True": 17,
+          "False": 15
+        },
+        "first_start_utc_epoch": 1797359381.744412,
+        "last_start_utc_epoch": 1797366700.662138,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 1062.5393751999945,
+          "mean_seconds": 33.20435547499983,
+          "min_seconds": 19.55922319999081,
+          "median_seconds": 31.1264549500047,
+          "p90_seconds": 45.332098200015025,
+          "p95_seconds": 52.017203399998834,
+          "p99_seconds": 54.25018880001153,
+          "max_seconds": 54.25018880001153,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 32
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "cyclic",
+        "scheduled_position": 2,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 16,
+        "case_correctness_percent": 50.0,
+        "case_truth_counts": {
+          "True": 16,
+          "False": 16
+        },
+        "first_start_utc_epoch": 1797366984.76148,
+        "last_start_utc_epoch": 1797374291.099207,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 1011.6556900999858,
+          "mean_seconds": 31.614240315624556,
+          "min_seconds": 20.333077599992976,
+          "median_seconds": 31.283046750017093,
+          "p90_seconds": 40.28245319999405,
+          "p95_seconds": 54.496653000009246,
+          "p99_seconds": 58.27105599999777,
+          "max_seconds": 58.27105599999777,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 31,
+          "multiple_reported_providers": 1
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 1
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "cyclic",
+        "scheduled_position": 3,
+        "scheduled_time_block": 1,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 18,
+        "case_correctness_percent": 56.25,
+        "case_truth_counts": {
+          "True": 18,
+          "False": 14
+        },
+        "first_start_utc_epoch": 1797352060.500046,
+        "last_start_utc_epoch": 1797359063.705708,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 946.7233466999896,
+          "mean_seconds": 29.585104584374676,
+          "min_seconds": 20.543035999988206,
+          "median_seconds": 27.317151750001358,
+          "p90_seconds": 40.68921899999259,
+          "p95_seconds": 46.98331720000715,
+          "p99_seconds": 51.560045399994124,
+          "max_seconds": 51.560045399994124,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 32
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "cyclic",
+        "scheduled_position": 3,
+        "scheduled_time_block": 2,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 1,
+        "eligible_case_units": 32,
+        "correct_case_units": 15,
+        "case_correctness_percent": 46.875,
+        "case_truth_counts": {
+          "False": 16,
+          "True": 16
+        },
+        "first_start_utc_epoch": 1797359339.002814,
+        "last_start_utc_epoch": 1797366645.678882,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 952.3920404000964,
+          "mean_seconds": 29.762251262503014,
+          "min_seconds": 13.950733100005891,
+          "median_seconds": 27.552830550004728,
+          "p90_seconds": 38.60465570000815,
+          "p95_seconds": 43.95298770000227,
+          "p99_seconds": 44.107593399996404,
+          "max_seconds": 44.107593399996404,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 31,
+          "multiple_reported_providers": 1
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 1
+        }
+      },
+      {
+        "repetition": 3,
+        "arm": "cyclic",
+        "scheduled_position": 3,
+        "scheduled_time_block": 3,
+        "planned_units": 32,
+        "ledger_states": {
+          "completed": 32
+        },
+        "recorded_error_units": 0,
+        "eligible_case_units": 32,
+        "correct_case_units": 17,
+        "case_correctness_percent": 53.125,
+        "case_truth_counts": {
+          "False": 15,
+          "True": 17
+        },
+        "first_start_utc_epoch": 1797366933.625219,
+        "last_start_utc_epoch": 1797374227.644596,
+        "attempt_wall_seconds": {
+          "planned": 32,
+          "known": 32,
+          "missing": 0,
+          "sum_seconds": 1076.2361184000038,
+          "mean_seconds": 33.63237870000012,
+          "min_seconds": 21.361201000021538,
+          "median_seconds": 31.963680200002273,
+          "p90_seconds": 44.13132059999043,
+          "p95_seconds": 49.87739770000917,
+          "p99_seconds": 66.27985920000356,
+          "max_seconds": 66.27985920000356,
+          "quantile_method": "midpoint median; nearest-rank tail quantiles; descriptive serial sample, not production tail/throughput inference"
+        },
+        "backend_status_counts": {
+          "single_reported_provider": 31,
+          "multiple_reported_providers": 1
+        },
+        "reported_provider_unit_counts": {
+          "Parasail": 32,
+          "CoreWeave": 1
+        }
+      }
+    ],
+    "missing_start_timestamps": 0,
+    "invalid_start_end_pairs": 0,
+    "observed_order_reversals": [],
+    "runtime_session_ids": [
+      "5224890dadfc46e88a046543e95fb6c7",
+      "983a93c3b32045da814c18ff555cc7c1",
+      "c7986fd273944d98b0ea407feb7ef552"
+    ],
+    "missing_session_ids": 0,
+    "paired_case_correctness_by_scheduled_block_positions": [
+      {
+        "repetition": 1,
+        "scheduled_time_block": 1,
+        "comparator_position": 1,
+        "cyclic_position": 2,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 1,
+        "comparator_position": 1,
+        "cyclic_position": 2,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 1,
+        "comparator_position": 1,
+        "cyclic_position": 3,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 6.25
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 1,
+        "comparator_position": 1,
+        "cyclic_position": 3,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 6.25
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 1,
+        "comparator_position": 2,
+        "cyclic_position": 1,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 1,
+        "comparator_position": 2,
+        "cyclic_position": 1,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 1,
+        "comparator_position": 2,
+        "cyclic_position": 3,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 1,
+        "comparator_position": 2,
+        "cyclic_position": 3,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 6.25
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 1,
+        "comparator_position": 3,
+        "cyclic_position": 1,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 1,
+        "comparator_position": 3,
+        "cyclic_position": 1,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 1,
+        "comparator_position": 3,
+        "cyclic_position": 2,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 1,
+        "comparator_position": 3,
+        "cyclic_position": 2,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 2,
+        "comparator_position": 1,
+        "cyclic_position": 2,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 2,
+        "comparator_position": 1,
+        "cyclic_position": 2,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 2,
+        "comparator_position": 1,
+        "cyclic_position": 3,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 2,
+        "comparator_position": 1,
+        "cyclic_position": 3,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 2,
+        "comparator_position": 2,
+        "cyclic_position": 1,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 2,
+        "comparator_position": 2,
+        "cyclic_position": 1,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 2,
+        "comparator_position": 2,
+        "cyclic_position": 3,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 2,
+        "comparator_position": 2,
+        "cyclic_position": 3,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 2,
+        "comparator_position": 3,
+        "cyclic_position": 1,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 2,
+        "comparator_position": 3,
+        "cyclic_position": 1,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 2,
+        "comparator_position": 3,
+        "cyclic_position": 2,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 2,
+        "comparator_position": 3,
+        "cyclic_position": 2,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 3,
+        "comparator_position": 1,
+        "cyclic_position": 2,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 3,
+        "comparator_position": 1,
+        "cyclic_position": 2,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 3,
+        "comparator_position": 1,
+        "cyclic_position": 3,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 3,
+        "comparator_position": 1,
+        "cyclic_position": 3,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 3,
+        "comparator_position": 2,
+        "cyclic_position": 1,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 3,
+        "comparator_position": 2,
+        "cyclic_position": 1,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 3,
+        "comparator_position": 2,
+        "cyclic_position": 3,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 3,
+        "comparator_position": 2,
+        "cyclic_position": 3,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 3,
+        "comparator_position": 3,
+        "cyclic_position": 1,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": -6.25
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 3,
+        "comparator_position": 3,
+        "cyclic_position": 1,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 3,
+        "comparator_position": 3,
+        "cyclic_position": 2,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 1,
+        "scheduled_time_block": 3,
+        "comparator_position": 3,
+        "cyclic_position": 2,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 1,
+        "comparator_position": 1,
+        "cyclic_position": 2,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 1,
+        "comparator_position": 1,
+        "cyclic_position": 2,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 1,
+        "comparator_position": 1,
+        "cyclic_position": 3,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 1,
+        "comparator_position": 1,
+        "cyclic_position": 3,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 6.25
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 1,
+        "comparator_position": 2,
+        "cyclic_position": 1,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 1,
+        "comparator_position": 2,
+        "cyclic_position": 1,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 1,
+        "comparator_position": 2,
+        "cyclic_position": 3,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 1,
+        "comparator_position": 2,
+        "cyclic_position": 3,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 1,
+        "comparator_position": 3,
+        "cyclic_position": 1,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 1,
+        "comparator_position": 3,
+        "cyclic_position": 1,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 1,
+        "comparator_position": 3,
+        "cyclic_position": 2,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 1,
+        "comparator_position": 3,
+        "cyclic_position": 2,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 2,
+        "comparator_position": 1,
+        "cyclic_position": 2,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 2,
+        "comparator_position": 1,
+        "cyclic_position": 2,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 2,
+        "comparator_position": 1,
+        "cyclic_position": 3,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 2,
+        "comparator_position": 1,
+        "cyclic_position": 3,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 2,
+        "comparator_position": 2,
+        "cyclic_position": 1,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 6.25
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 2,
+        "comparator_position": 2,
+        "cyclic_position": 1,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 2,
+        "comparator_position": 2,
+        "cyclic_position": 3,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 2,
+        "comparator_position": 2,
+        "cyclic_position": 3,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 2,
+        "comparator_position": 3,
+        "cyclic_position": 1,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 2,
+        "comparator_position": 3,
+        "cyclic_position": 1,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 6.25
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 2,
+        "comparator_position": 3,
+        "cyclic_position": 2,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 2,
+        "comparator_position": 3,
+        "cyclic_position": 2,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 3,
+        "comparator_position": 1,
+        "cyclic_position": 2,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 3,
+        "comparator_position": 1,
+        "cyclic_position": 2,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 6.25
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 3,
+        "comparator_position": 1,
+        "cyclic_position": 3,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 3,
+        "comparator_position": 1,
+        "cyclic_position": 3,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 6.25
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 3,
+        "comparator_position": 2,
+        "cyclic_position": 1,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 3,
+        "comparator_position": 2,
+        "cyclic_position": 1,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 3,
+        "comparator_position": 2,
+        "cyclic_position": 3,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 6.25
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 3,
+        "comparator_position": 2,
+        "cyclic_position": 3,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 6.25
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 3,
+        "comparator_position": 3,
+        "cyclic_position": 1,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 3,
+        "comparator_position": 3,
+        "cyclic_position": 1,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 3,
+        "comparator_position": 3,
+        "cyclic_position": 2,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 6.25
+      },
+      {
+        "repetition": 2,
+        "scheduled_time_block": 3,
+        "comparator_position": 3,
+        "cyclic_position": 2,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 6.25
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 1,
+        "comparator_position": 1,
+        "cyclic_position": 2,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 6.25
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 1,
+        "comparator_position": 1,
+        "cyclic_position": 2,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 1,
+        "comparator_position": 1,
+        "cyclic_position": 3,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 1,
+        "comparator_position": 1,
+        "cyclic_position": 3,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 1,
+        "comparator_position": 2,
+        "cyclic_position": 1,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 1,
+        "comparator_position": 2,
+        "cyclic_position": 1,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 1,
+        "comparator_position": 2,
+        "cyclic_position": 3,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 1,
+        "comparator_position": 2,
+        "cyclic_position": 3,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 1,
+        "comparator_position": 3,
+        "cyclic_position": 1,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 1,
+        "comparator_position": 3,
+        "cyclic_position": 1,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 1,
+        "comparator_position": 3,
+        "cyclic_position": 2,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 1,
+        "comparator_position": 3,
+        "cyclic_position": 2,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 2,
+        "comparator_position": 1,
+        "cyclic_position": 2,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 2,
+        "comparator_position": 1,
+        "cyclic_position": 2,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 2,
+        "comparator_position": 1,
+        "cyclic_position": 3,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 6.25
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 2,
+        "comparator_position": 1,
+        "cyclic_position": 3,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": -6.25
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 2,
+        "comparator_position": 2,
+        "cyclic_position": 1,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 2,
+        "comparator_position": 2,
+        "cyclic_position": 1,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 2,
+        "comparator_position": 2,
+        "cyclic_position": 3,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": -6.25
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 2,
+        "comparator_position": 2,
+        "cyclic_position": 3,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 6.25
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 2,
+        "comparator_position": 3,
+        "cyclic_position": 1,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 2,
+        "comparator_position": 3,
+        "cyclic_position": 1,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 2,
+        "comparator_position": 3,
+        "cyclic_position": 2,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 12.5
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 2,
+        "comparator_position": 3,
+        "cyclic_position": 2,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 3,
+        "comparator_position": 1,
+        "cyclic_position": 2,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 3,
+        "comparator_position": 1,
+        "cyclic_position": 2,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 3,
+        "comparator_position": 1,
+        "cyclic_position": 3,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 3,
+        "comparator_position": 1,
+        "cyclic_position": 3,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 3,
+        "comparator_position": 2,
+        "cyclic_position": 1,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 3,
+        "comparator_position": 2,
+        "cyclic_position": 1,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 3,
+        "comparator_position": 2,
+        "cyclic_position": 3,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 3,
+        "comparator_position": 2,
+        "cyclic_position": 3,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 6.25
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 3,
+        "comparator_position": 3,
+        "cyclic_position": 1,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 3,
+        "comparator_position": 3,
+        "cyclic_position": 1,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 3,
+        "comparator_position": 3,
+        "cyclic_position": 2,
+        "comparator": "baseline",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      },
+      {
+        "repetition": 3,
+        "scheduled_time_block": 3,
+        "comparator_position": 3,
+        "cyclic_position": 2,
+        "comparator": "baseline_revise",
+        "planned_eligible_pairs": 16,
+        "cyclic_minus_comparator_points": 0.0
+      }
+    ],
+    "endpoint_scope": "Ancillary case-level association correctness across all declared answerable association cases, including controls and dependent presentation views. Case mixture/positions differ; these cells are not the family-balanced or joint-parent primary estimand. Missing outputs stay incorrect; missing time/backend remains unknown. No outcome-based exclusions, reruns, regression correction, p-values or causal drift claim."
+  },
+  "study_lock_sha256": "6340f05de06da3cb290c16d289fee0c5c26e8790bd8349c1d6d60195ec19e2d1",
+  "study_role": "supporting_finite_configuration_grid",
+  "stage": "final",
+  "execution_coverage": {
+    "planned_units": 2592,
+    "ledger_state_counts": {
+      "completed": 2592
+    },
+    "all_planned_units_terminal": true,
+    "offline_fixture_rows": 0,
+    "ledger_sha256": "0c9ad7f83b7a95337086a27a2afcf25167406f3670aaabff0370019c30f5d032",
+    "scope": "Read-only snapshot; pending/running/interrupted units retained without predictions. Private truth/lineage comes only from frozen sources. No checkpoints or ledger states changed."
+  },
+  "empirical_inference_status": "conditional_workflow_estimate_requires_trace_review",
+  "workflow_scope_binding": {
+    "interpretation": {
+      "version": "all_attempt_workflow_v1",
+      "estimand": "end_to_end_all_attempt_workflow_correctness",
+      "primary_contrast": "cyclic_minus_baseline_revise",
+      "baseline_contrast_role": "supporting_descriptive",
+      "known_truth_failure_credit": 0,
+      "abstention_is_negative": false,
+      "intentional_insufficiency": "Correct explicit insufficiency on declared unanswerable targets remains correct under the separate state endpoint.",
+      "failure_inclusion": "Keep every planned case/arm/repetition, including wrong answers, abstentions, schema/transport/context failures, interrupted and unstarted units. No completed-only primary score.",
+      "realized_completion_and_repairs": "Outcomes of the workflow, not criteria for removing rows or choosing a rerun.",
+      "historical_development_gate": "Retain development_readiness_v2 and all failed assessments as diagnostics; no minimum definite-answer, accuracy or completion rate is an inclusion/continuation gate for this workflow study.",
+      "validity_requirements": "Frozen source/task/score identity and shared scheduled opportunity remain required. Protocol/source mismatches invalidate intended attribution, not the obligation to retain/report those attempts.",
+      "resources": "Report known-only usage/cost with coverage; no missing-as-zero imputation or complete cost contrast with incomplete coverage.",
+      "timing": "Observed serial workflow timing includes local overhead, delays and retries. Host/serving disruptions limit attribution; no pure model speed or deployment throughput claim.",
+      "inference": "Signed finite-panel difference with paired family/run uncertainty and negative controls; failures/abstentions are part of the estimand. No isolated reasoning-quality, universal communication benefit or equal-physical-compute claim.",
+      "stopping": "Fixed prospective panel and repetitions. No accuracy-dependent stopping, selective reruns or final-result-driven extension.",
+      "scientific_or_paid_execution_authorized": false
+    },
+    "selection_sha256": "17381340a82ca5fe008e819c5bece29a1af0cbdcb65c7d0113b10280abc43ea2",
+    "legacy_development_gate_role": "diagnostic_only; historical failures remain failed"
+  }
+}

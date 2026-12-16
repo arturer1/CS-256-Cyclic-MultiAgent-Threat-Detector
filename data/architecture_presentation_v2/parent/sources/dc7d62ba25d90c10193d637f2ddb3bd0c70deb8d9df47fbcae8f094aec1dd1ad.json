@@ -1,0 +1,226 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.17",
+    "method": "POST",
+    "path": "/workspace/legal/review/section-1",
+    "request": "POST /workspace/legal/review/section-1",
+    "response_status": 429,
+    "source_ip": "192.0.2.14",
+    "submitted_fields": [
+      "private_key"
+    ],
+    "timestamp": "2026-09-03T09:00:00Z",
+    "user_id": "employee35"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.17",
+    "method": "POST",
+    "path": "/workspace/legal/review",
+    "request": "POST /workspace/legal/review",
+    "response_status": 200,
+    "source_ip": "192.0.2.14",
+    "submitted_fields": [
+      "private_key"
+    ],
+    "timestamp": "2026-09-03T09:00:00Z",
+    "user_id": "employee135"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.17",
+    "method": "POST",
+    "path": "/workspace/legal/review",
+    "request": "POST /workspace/legal/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.14",
+    "submitted_fields": [
+      "private_key"
+    ],
+    "timestamp": "2026-09-03T09:00:00Z",
+    "user_id": "employee143"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.17",
+    "method": "POST",
+    "path": "/workspace/legal/review",
+    "request": "POST /workspace/legal/review",
+    "response_status": 200,
+    "source_ip": "192.0.2.14",
+    "submitted_fields": [
+      "private_key"
+    ],
+    "timestamp": "2026-09-03T09:00:00Z",
+    "user_id": "employee139"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.17",
+    "method": "POST",
+    "path": "/workspace/legal/review",
+    "request": "POST /workspace/legal/review",
+    "response_status": 500,
+    "source_ip": "192.0.2.14",
+    "submitted_fields": [
+      "private_key"
+    ],
+    "timestamp": "2026-09-03T09:00:10Z",
+    "user_id": "employee35"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.17",
+    "method": "POST",
+    "path": "/workspace/legal/review",
+    "request": "POST /workspace/legal/review",
+    "response_status": 403,
+    "source_ip": "192.0.2.14",
+    "submitted_fields": [
+      "private_key"
+    ],
+    "timestamp": "2026-09-03T09:00:00Z",
+    "user_id": "employee35"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.17",
+    "method": "POST",
+    "path": "/workspace/legal/review",
+    "request": "POST /workspace/legal/review",
+    "response_status": 403,
+    "source_ip": "192.0.2.14",
+    "submitted_fields": [
+      "private_key"
+    ],
+    "timestamp": "2026-08-22T09:00:00Z",
+    "user_id": "employee35"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.17",
+    "method": "POST",
+    "path": "/workspace/legal/review/section-5",
+    "request": "POST /workspace/legal/review/section-5",
+    "response_status": 200,
+    "source_ip": "192.0.2.14",
+    "submitted_fields": [
+      "private_key"
+    ],
+    "timestamp": "2026-09-03T09:00:00Z",
+    "user_id": "employee35"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.18",
+    "method": "POST",
+    "path": "/workspace/legal/review",
+    "request": "POST /workspace/legal/review",
+    "response_status": 500,
+    "source_ip": "192.0.2.14",
+    "submitted_fields": [
+      "private_key"
+    ],
+    "timestamp": "2026-09-03T09:00:00Z",
+    "user_id": "employee142"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.17",
+    "method": "POST",
+    "path": "/workspace/legal/review",
+    "request": "POST /workspace/legal/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.14",
+    "submitted_fields": [
+      "private_key"
+    ],
+    "timestamp": "2026-08-26T09:00:00Z",
+    "user_id": "employee35"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.17",
+    "method": "POST",
+    "path": "/workspace/legal/review",
+    "request": "POST /workspace/legal/review",
+    "response_status": 200,
+    "source_ip": "192.0.2.14",
+    "submitted_fields": [
+      "private_key"
+    ],
+    "timestamp": "2026-08-30T09:00:00Z",
+    "user_id": "employee35"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.18",
+    "method": "POST",
+    "path": "/workspace/legal/review",
+    "request": "POST /workspace/legal/review",
+    "response_status": 403,
+    "source_ip": "192.0.2.14",
+    "submitted_fields": [
+      "private_key"
+    ],
+    "timestamp": "2026-09-03T09:00:00Z",
+    "user_id": "employee146"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.17",
+    "method": "POST",
+    "path": "/workspace/legal/review",
+    "request": "POST /workspace/legal/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.14",
+    "submitted_fields": [
+      "private_key"
+    ],
+    "timestamp": "2026-09-03T09:00:00Z",
+    "user_id": "employee147"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.17",
+    "method": "POST",
+    "path": "/workspace/legal/review/section-9",
+    "request": "POST /workspace/legal/review/section-9",
+    "response_status": 200,
+    "source_ip": "192.0.2.14",
+    "submitted_fields": [
+      "private_key"
+    ],
+    "timestamp": "2026-09-03T09:00:00Z",
+    "user_id": "employee35"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.18",
+    "method": "POST",
+    "path": "/workspace/legal/review",
+    "request": "POST /workspace/legal/review",
+    "response_status": 403,
+    "source_ip": "192.0.2.14",
+    "submitted_fields": [
+      "private_key"
+    ],
+    "timestamp": "2026-09-03T09:00:00Z",
+    "user_id": "employee138"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.17",
+    "method": "POST",
+    "path": "/workspace/legal/review/section-13",
+    "request": "POST /workspace/legal/review/section-13",
+    "response_status": 429,
+    "source_ip": "192.0.2.14",
+    "submitted_fields": [
+      "private_key"
+    ],
+    "timestamp": "2026-09-03T09:00:00Z",
+    "user_id": "employee35"
+  }
+]

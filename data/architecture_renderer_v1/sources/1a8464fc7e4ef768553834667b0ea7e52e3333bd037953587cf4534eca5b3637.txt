@@ -1,0 +1,2 @@
+action,destination_ip,destination_port,method,path,request,response_status,source_ip,submitted_fields,timestamp,user_id
+"""http_request""","""198.51.100.96""",443,"""POST""","""/documents/licensing/access""","""POST /documents/licensing/access""",200,"""192.0.2.41""","[""mfa_code"",""password""]","""2026-11-10T10:02:00Z""","""participant_9b984efbbf"""

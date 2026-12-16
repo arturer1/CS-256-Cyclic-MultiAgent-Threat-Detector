@@ -1,0 +1,15 @@
+[
+  {
+    "action": "http_request",
+    "authorization_id": "CHG-4111",
+    "destination_ip": "198.51.100.45",
+    "method": "POST",
+    "path": "/workspace/shipping/review",
+    "request": "POST /workspace/shipping/review?id=1 UNION SELECT username,password FROM accounts",
+    "response_status": 429,
+    "source_ip": "192.0.2.21",
+    "submitted_fields": [],
+    "timestamp": "2026-09-12T09:02:00Z",
+    "user_id": "assessment11"
+  }
+]

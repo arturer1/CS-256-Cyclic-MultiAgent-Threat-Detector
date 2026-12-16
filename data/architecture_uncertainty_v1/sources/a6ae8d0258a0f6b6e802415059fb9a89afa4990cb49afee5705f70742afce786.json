@@ -1,0 +1,78 @@
+[
+  {
+    "address": "198.51.100.5",
+    "binding_valid_from": "2026-09-02T08:55:00Z",
+    "binding_valid_until": "2026-09-02T10:00:00Z",
+    "dns_name": "roster-documents.example",
+    "dns_observation": "authoritative answer captured for this session",
+    "https_endpoint": "https://roster-documents.example",
+    "service": {
+      "certificate_dns_names": [
+        "roster-documents.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-02T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.6",
+    "binding_valid_from": "2026-09-02T08:55:00Z",
+    "binding_valid_until": "2026-09-02T10:00:00Z",
+    "dns_name": "roster-services.example",
+    "dns_observation": "authoritative answer captured for this session",
+    "https_endpoint": "https://roster-services.example",
+    "service": {
+      "certificate_dns_names": [
+        "roster-services.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-02T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.6",
+    "binding_valid_from": "2026-09-02T08:55:00Z",
+    "binding_valid_until": "2026-09-02T10:00:00Z",
+    "dns_name": "roster-documents.example",
+    "dns_observation": "authoritative answer captured for this session",
+    "https_endpoint": "https://roster-documents.example",
+    "service": {
+      "certificate_dns_names": [
+        "roster-documents.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-02T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.5",
+    "binding_valid_from": "2026-09-02T08:55:00Z",
+    "binding_valid_until": "2026-09-02T10:00:00Z",
+    "dns_name": "roster-services.example",
+    "dns_observation": "authoritative answer captured for this session",
+    "https_endpoint": "https://roster-services.example",
+    "service": {
+      "certificate_dns_names": [
+        "roster-services.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-02T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  }
+]

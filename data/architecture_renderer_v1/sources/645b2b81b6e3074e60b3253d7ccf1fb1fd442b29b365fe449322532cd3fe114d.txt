@@ -1,0 +1,2 @@
+action,destination_ip,destination_port,method,path,request,response_status,source_ip,submitted_fields,timestamp,user_id
+"""http_request""","""198.51.100.88""",443,"""POST""","""/documents/printing/access""","""POST /documents/printing/access""",429,"""192.0.2.37""","[""mfa_code"",""password""]","""2026-11-06T10:02:00Z""","""participant_ca4e38af92"""

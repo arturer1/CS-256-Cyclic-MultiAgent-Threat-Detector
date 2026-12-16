@@ -1,0 +1,40 @@
+[
+  {
+    "address": "198.51.100.18",
+    "binding_valid_from": "2026-09-05T07:00:00Z",
+    "binding_valid_until": "2026-09-05T08:00:00Z",
+    "dns_name": "legal-documents.example",
+    "dns_observation": "authoritative answer captured for this session",
+    "https_endpoint": "https://legal-documents.example",
+    "service": {
+      "certificate_dns_names": [
+        "legal-documents.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-05T07:30:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.17",
+    "binding_valid_from": "2026-09-05T07:00:00Z",
+    "binding_valid_until": "2026-09-05T08:00:00Z",
+    "dns_name": "legal-services.example",
+    "dns_observation": "authoritative answer captured for this session",
+    "https_endpoint": "https://legal-services.example",
+    "service": {
+      "certificate_dns_names": [
+        "legal-services.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-05T07:30:00Z",
+    "vulnerability_assessment": "not performed"
+  }
+]

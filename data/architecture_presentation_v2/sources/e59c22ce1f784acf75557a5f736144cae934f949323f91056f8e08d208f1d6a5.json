@@ -1,0 +1,116 @@
+[
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-09-07T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "storage-services.example"
+      ]
+    },
+    "https_endpoint": "https://storage-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "storage-services.example",
+    "binding_valid_until": "2026-09-07T10:00:00Z",
+    "binding_valid_from": "2026-09-07T08:55:00Z",
+    "address": "198.51.100.26"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-08T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "storage-documents.example"
+      ]
+    },
+    "https_endpoint": "https://storage-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "storage-documents.example",
+    "binding_valid_until": "2026-08-08T10:00:00Z",
+    "binding_valid_from": "2026-08-08T08:55:00Z",
+    "address": "198.51.100.25"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-09-07T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "storage-documents.example"
+      ]
+    },
+    "https_endpoint": "https://storage-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "storage-documents.example",
+    "binding_valid_until": "2026-09-07T10:00:00Z",
+    "binding_valid_from": "2026-09-07T08:55:00Z",
+    "address": "198.51.100.25"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-08T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "storage-services.example"
+      ]
+    },
+    "https_endpoint": "https://storage-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "storage-services.example",
+    "binding_valid_until": "2026-08-08T10:00:00Z",
+    "binding_valid_from": "2026-08-08T08:55:00Z",
+    "address": "198.51.100.26"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-31T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "storage-documents.example"
+      ]
+    },
+    "https_endpoint": "https://storage-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "storage-documents.example",
+    "binding_valid_until": "2026-08-31T10:00:00Z",
+    "binding_valid_from": "2026-08-31T08:55:00Z",
+    "address": "198.51.100.26"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-31T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "storage-services.example"
+      ]
+    },
+    "https_endpoint": "https://storage-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "storage-services.example",
+    "binding_valid_until": "2026-08-31T10:00:00Z",
+    "binding_valid_from": "2026-08-31T08:55:00Z",
+    "address": "198.51.100.25"
+  }
+]

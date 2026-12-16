@@ -1,0 +1,18 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.40",
+    "destination_port": 9443,
+    "method": "POST",
+    "path": "/documents/printing/access",
+    "request": "POST /documents/printing/access",
+    "response_status": 500,
+    "source_ip": "192.0.2.13",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-10-13T10:02:00Z",
+    "user_id": "participant_08da4041ff"
+  }
+]

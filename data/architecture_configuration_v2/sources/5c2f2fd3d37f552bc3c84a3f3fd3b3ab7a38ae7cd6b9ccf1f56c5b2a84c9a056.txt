@@ -1,0 +1,74 @@
+[
+  {
+    "alias_target": "edge-91040cb32e-0-2.example",
+    "binding_valid_from": "2026-09-21T09:55:00Z",
+    "binding_valid_until": "2026-09-21T12:00:00Z",
+    "dns_name": "edge-91040cb32e-0-1.example",
+    "https_endpoint": "https://edge-91040cb32e-0-1.example",
+    "record_type": "alias",
+    "timestamp": "2026-09-21T09:59:00Z"
+  },
+  {
+    "address": "198.51.100.56",
+    "binding_valid_from": "2026-09-21T09:55:00Z",
+    "binding_valid_until": "2026-09-21T12:00:00Z",
+    "dns_name": "edge-91040cb32e-0-2.example",
+    "https_endpoint": "https://edge-91040cb32e-0-2.example",
+    "record_type": "address_binding",
+    "timestamp": "2026-09-21T09:59:00Z"
+  },
+  {
+    "alias_target": "edge-91040cb32e-1-2.example",
+    "binding_valid_from": "2026-09-21T09:55:00Z",
+    "binding_valid_until": "2026-09-21T12:00:00Z",
+    "dns_name": "edge-91040cb32e-1-1.example",
+    "https_endpoint": "https://edge-91040cb32e-1-1.example",
+    "record_type": "alias",
+    "timestamp": "2026-09-21T09:59:00Z"
+  },
+  {
+    "alias_target": "edge-91040cb32e-1-1.example",
+    "binding_valid_from": "2026-09-21T09:55:00Z",
+    "binding_valid_until": "2026-09-21T12:00:00Z",
+    "dns_name": "edge-91040cb32e-1-0.example",
+    "https_endpoint": "https://edge-91040cb32e-1-0.example",
+    "record_type": "alias",
+    "timestamp": "2026-09-21T09:59:00Z"
+  },
+  {
+    "address": "198.51.100.57",
+    "binding_valid_from": "2026-09-21T09:55:00Z",
+    "binding_valid_until": "2026-09-21T12:00:00Z",
+    "dns_name": "edge-91040cb32e-1-2.example",
+    "https_endpoint": "https://edge-91040cb32e-1-2.example",
+    "record_type": "address_binding",
+    "timestamp": "2026-09-21T09:59:00Z"
+  },
+  {
+    "alias_target": "edge-91040cb32e-0-0.example",
+    "binding_valid_from": "2026-09-21T09:55:00Z",
+    "binding_valid_until": "2026-09-21T12:00:00Z",
+    "dns_name": "desk-91040cb32e-0.example",
+    "https_endpoint": "https://desk-91040cb32e-0.example",
+    "record_type": "alias",
+    "timestamp": "2026-09-21T09:59:00Z"
+  },
+  {
+    "alias_target": "edge-91040cb32e-1-0.example",
+    "binding_valid_from": "2026-09-21T09:55:00Z",
+    "binding_valid_until": "2026-09-21T12:00:00Z",
+    "dns_name": "desk-91040cb32e-1.example",
+    "https_endpoint": "https://desk-91040cb32e-1.example",
+    "record_type": "alias",
+    "timestamp": "2026-09-21T09:59:00Z"
+  },
+  {
+    "alias_target": "edge-91040cb32e-0-1.example",
+    "binding_valid_from": "2026-09-21T09:55:00Z",
+    "binding_valid_until": "2026-09-21T12:00:00Z",
+    "dns_name": "edge-91040cb32e-0-0.example",
+    "https_endpoint": "https://edge-91040cb32e-0-0.example",
+    "record_type": "alias",
+    "timestamp": "2026-09-21T09:59:00Z"
+  }
+]

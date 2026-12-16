@@ -1,0 +1,226 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.37",
+    "method": "POST",
+    "path": "/workspace/research/review",
+    "request": "POST /workspace/research/review",
+    "response_status": 500,
+    "source_ip": "192.0.2.19",
+    "submitted_fields": [
+      "api_token"
+    ],
+    "timestamp": "2026-09-10T09:02:00Z",
+    "user_id": "employee147"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.38",
+    "method": "POST",
+    "path": "/workspace/research/review/section-9",
+    "request": "POST /workspace/research/review/section-9",
+    "response_status": 429,
+    "source_ip": "192.0.2.19",
+    "submitted_fields": [
+      "api_token"
+    ],
+    "timestamp": "2026-09-10T09:02:00Z",
+    "user_id": "employee40"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.38",
+    "method": "POST",
+    "path": "/workspace/research/review",
+    "request": "POST /workspace/research/review",
+    "response_status": 403,
+    "source_ip": "192.0.2.19",
+    "submitted_fields": [
+      "api_token"
+    ],
+    "timestamp": "2026-09-06T09:02:00Z",
+    "user_id": "employee40"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.38",
+    "method": "POST",
+    "path": "/workspace/research/review/section-5",
+    "request": "POST /workspace/research/review/section-5",
+    "response_status": 500,
+    "source_ip": "192.0.2.19",
+    "submitted_fields": [
+      "api_token"
+    ],
+    "timestamp": "2026-09-10T09:02:00Z",
+    "user_id": "employee40"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.38",
+    "method": "POST",
+    "path": "/workspace/research/review/section-13",
+    "request": "POST /workspace/research/review/section-13",
+    "response_status": 429,
+    "source_ip": "192.0.2.19",
+    "submitted_fields": [
+      "api_token"
+    ],
+    "timestamp": "2026-09-10T09:02:00Z",
+    "user_id": "employee40"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.38",
+    "method": "POST",
+    "path": "/workspace/research/review",
+    "request": "POST /workspace/research/review",
+    "response_status": 403,
+    "source_ip": "192.0.2.19",
+    "submitted_fields": [
+      "api_token"
+    ],
+    "timestamp": "2026-09-10T09:02:00Z",
+    "user_id": "employee40"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.38",
+    "method": "POST",
+    "path": "/workspace/research/review",
+    "request": "POST /workspace/research/review",
+    "response_status": 200,
+    "source_ip": "192.0.2.19",
+    "submitted_fields": [
+      "api_token"
+    ],
+    "timestamp": "2026-09-10T09:02:00Z",
+    "user_id": "employee148"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.37",
+    "method": "POST",
+    "path": "/workspace/research/review",
+    "request": "POST /workspace/research/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.19",
+    "submitted_fields": [
+      "api_token"
+    ],
+    "timestamp": "2026-09-10T09:02:00Z",
+    "user_id": "employee143"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.38",
+    "method": "POST",
+    "path": "/workspace/research/review",
+    "request": "POST /workspace/research/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.19",
+    "submitted_fields": [
+      "api_token"
+    ],
+    "timestamp": "2026-09-02T09:02:00Z",
+    "user_id": "employee40"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.38",
+    "method": "POST",
+    "path": "/workspace/research/review",
+    "request": "POST /workspace/research/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.19",
+    "submitted_fields": [
+      "api_token"
+    ],
+    "timestamp": "2026-09-10T09:02:00Z",
+    "user_id": "employee152"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.38",
+    "method": "POST",
+    "path": "/workspace/research/review/section-1",
+    "request": "POST /workspace/research/review/section-1",
+    "response_status": 429,
+    "source_ip": "192.0.2.19",
+    "submitted_fields": [
+      "api_token"
+    ],
+    "timestamp": "2026-09-10T09:02:00Z",
+    "user_id": "employee40"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.38",
+    "method": "POST",
+    "path": "/workspace/research/review",
+    "request": "POST /workspace/research/review",
+    "response_status": 403,
+    "source_ip": "192.0.2.19",
+    "submitted_fields": [
+      "api_token"
+    ],
+    "timestamp": "2026-09-10T09:02:00Z",
+    "user_id": "employee144"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.37",
+    "method": "POST",
+    "path": "/workspace/research/review",
+    "request": "POST /workspace/research/review",
+    "response_status": 500,
+    "source_ip": "192.0.2.19",
+    "submitted_fields": [
+      "api_token"
+    ],
+    "timestamp": "2026-09-10T09:02:00Z",
+    "user_id": "employee151"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.38",
+    "method": "POST",
+    "path": "/workspace/research/review",
+    "request": "POST /workspace/research/review",
+    "response_status": 200,
+    "source_ip": "192.0.2.19",
+    "submitted_fields": [
+      "api_token"
+    ],
+    "timestamp": "2026-09-10T09:02:10Z",
+    "user_id": "employee40"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.38",
+    "method": "POST",
+    "path": "/workspace/research/review",
+    "request": "POST /workspace/research/review",
+    "response_status": 403,
+    "source_ip": "192.0.2.19",
+    "submitted_fields": [
+      "api_token"
+    ],
+    "timestamp": "2026-09-10T09:02:00Z",
+    "user_id": "employee140"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.38",
+    "method": "POST",
+    "path": "/workspace/research/review",
+    "request": "POST /workspace/research/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.19",
+    "submitted_fields": [
+      "api_token"
+    ],
+    "timestamp": "2026-08-29T09:02:00Z",
+    "user_id": "employee40"
+  }
+]

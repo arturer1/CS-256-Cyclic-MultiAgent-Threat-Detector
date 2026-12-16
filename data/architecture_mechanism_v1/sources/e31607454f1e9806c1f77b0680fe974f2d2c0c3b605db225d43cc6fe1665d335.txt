@@ -1,0 +1,18 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.33",
+    "destination_port": 443,
+    "method": "POST",
+    "path": "/documents/membership/access",
+    "request": "POST /documents/membership/access",
+    "response_status": 200,
+    "source_ip": "192.0.2.9",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-10-09T10:02:00Z",
+    "user_id": "participant_f0732ef331"
+  }
+]

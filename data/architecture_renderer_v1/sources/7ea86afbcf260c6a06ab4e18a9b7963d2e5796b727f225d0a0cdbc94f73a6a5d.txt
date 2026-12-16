@@ -1,0 +1,2 @@
+address="198.51.100.85"|binding_valid_from="2026-11-04T09:55:00Z"|binding_valid_until="2026-11-04T12:00:00Z"|dns_name="reception-67095e4b82-0.example"|https_endpoint="https://reception-67095e4b82-0.example"|record_type="address_binding"|timestamp="2026-11-04T09:59:00Z"
+address="198.51.100.84"|binding_valid_from="2026-11-04T09:55:00Z"|binding_valid_until="2026-11-04T12:00:00Z"|dns_name="reception-67095e4b82-1.example"|https_endpoint="https://reception-67095e4b82-1.example"|record_type="address_binding"|timestamp="2026-11-04T09:59:00Z"

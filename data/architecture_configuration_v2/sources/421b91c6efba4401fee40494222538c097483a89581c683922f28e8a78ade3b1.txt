@@ -1,0 +1,130 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.24",
+    "destination_port": 443,
+    "method": "POST",
+    "path": "/records/access",
+    "request": "POST /records/access",
+    "response_status": 403,
+    "source_ip": "192.0.2.5",
+    "submitted_fields": [
+      "password",
+      "mfa_code"
+    ],
+    "timestamp": "2026-09-05T09:56:00Z",
+    "user_id": "member_ec384c9d6b"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.24",
+    "destination_port": 443,
+    "method": "POST",
+    "path": "/records/access",
+    "request": "POST /records/access",
+    "response_status": 403,
+    "source_ip": "192.0.2.5",
+    "submitted_fields": [
+      "password",
+      "mfa_code"
+    ],
+    "timestamp": "2026-09-05T09:53:00Z",
+    "user_id": "member_ec384c9d6b"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.24",
+    "destination_port": 443,
+    "method": "POST",
+    "path": "/records/access",
+    "request": "POST /records/access",
+    "response_status": 429,
+    "source_ip": "192.0.2.5",
+    "submitted_fields": [
+      "password",
+      "mfa_code"
+    ],
+    "timestamp": "2026-09-05T10:02:00Z",
+    "user_id": "member_ec384c9d6b"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.24",
+    "destination_port": 443,
+    "method": "POST",
+    "path": "/other/1",
+    "request": "POST /other/1",
+    "response_status": 429,
+    "source_ip": "192.0.2.5",
+    "submitted_fields": [
+      "password",
+      "mfa_code"
+    ],
+    "timestamp": "2026-09-05T10:02:00Z",
+    "user_id": "member_ec384c9d6b"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.24",
+    "destination_port": 443,
+    "method": "POST",
+    "path": "/records/access",
+    "request": "POST /records/access",
+    "response_status": 500,
+    "source_ip": "192.0.2.5",
+    "submitted_fields": [
+      "password",
+      "mfa_code"
+    ],
+    "timestamp": "2026-09-05T10:02:00Z",
+    "user_id": "other_ec384c9d6b_3"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.24",
+    "destination_port": 443,
+    "method": "POST",
+    "path": "/records/access",
+    "request": "POST /records/access",
+    "response_status": 429,
+    "source_ip": "192.0.2.5",
+    "submitted_fields": [
+      "password",
+      "mfa_code"
+    ],
+    "timestamp": "2026-09-05T10:02:00Z",
+    "user_id": "other_ec384c9d6b_0"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.24",
+    "destination_port": 443,
+    "method": "POST",
+    "path": "/records/access",
+    "request": "POST /records/access",
+    "response_status": 200,
+    "source_ip": "192.0.2.5",
+    "submitted_fields": [
+      "password",
+      "mfa_code"
+    ],
+    "timestamp": "2026-09-05T10:02:00Z",
+    "user_id": "other_ec384c9d6b_6"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.24",
+    "destination_port": 443,
+    "method": "POST",
+    "path": "/other/4",
+    "request": "POST /other/4",
+    "response_status": 500,
+    "source_ip": "192.0.2.5",
+    "submitted_fields": [
+      "password",
+      "mfa_code"
+    ],
+    "timestamp": "2026-09-05T10:02:00Z",
+    "user_id": "member_ec384c9d6b"
+  }
+]

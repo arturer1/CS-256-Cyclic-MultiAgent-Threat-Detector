@@ -1,0 +1,18 @@
+{
+  "annotation_policy": "raw_http_policy_v1",
+  "cases": 468,
+  "data_version": "architecture_v6",
+  "dataset_sha256": "04f82a97caeed83275ca8857ae1f3676ebcf706c5ad095990bec9e079ed5cc2c",
+  "families": 18,
+  "holdout_status": "Inspected lineage, not an unseen holdout.",
+  "parent_dataset_sha256": "bf1e9421b9591ca53da51c421073b4c6cd24a4b28e7e9fd153f2f125f83b5d04",
+  "response_status_origin": "Source-only deterministic synthetic assignment, not preserved parent sensor outcome.",
+  "schema_version": 10,
+  "scope": "Complete raw HTTP observation policy; no empirical telemetry or independent human label validity.",
+  "source_kind": "synthetic",
+  "splits": {
+    "development": 78,
+    "test": 312,
+    "validation": 78
+  }
+}

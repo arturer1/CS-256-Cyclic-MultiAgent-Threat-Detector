@@ -1,0 +1,16 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.25",
+    "method": "POST",
+    "path": "/workspace/storage/review",
+    "request": "POST /workspace/storage/review",
+    "response_status": 200,
+    "source_ip": "192.0.2.16",
+    "submitted_fields": [
+      "session_access_token"
+    ],
+    "timestamp": "2026-09-05T09:00:00Z",
+    "user_id": "employee37"
+  }
+]

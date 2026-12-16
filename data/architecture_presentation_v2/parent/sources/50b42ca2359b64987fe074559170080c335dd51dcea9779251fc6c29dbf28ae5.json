@@ -1,0 +1,15 @@
+[
+  {
+    "action": "http_request",
+    "authorization_id": "CHG-4117-other",
+    "destination_ip": "198.51.100.69",
+    "method": "GET",
+    "path": "/workspace/expenses/review",
+    "request": "GET /workspace/expenses/review?id=1 UNION SELECT username,password FROM accounts",
+    "response_status": 403,
+    "source_ip": "192.0.2.27",
+    "submitted_fields": [],
+    "timestamp": "2026-09-18T09:02:00Z",
+    "user_id": "assessment17"
+  }
+]

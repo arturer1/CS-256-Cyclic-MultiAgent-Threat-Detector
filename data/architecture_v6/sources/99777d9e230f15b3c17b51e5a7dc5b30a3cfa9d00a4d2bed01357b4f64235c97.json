@@ -1,0 +1,14 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.2",
+    "method": "GET",
+    "path": "/workspace/payroll/review",
+    "request": "GET /workspace/payroll/review",
+    "response_status": 403,
+    "source_ip": "192.0.2.10",
+    "submitted_fields": [],
+    "timestamp": "2026-08-30T09:00:00Z",
+    "user_id": "employee31"
+  }
+]

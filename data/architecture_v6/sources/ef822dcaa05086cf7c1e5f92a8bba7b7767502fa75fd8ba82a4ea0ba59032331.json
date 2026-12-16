@@ -1,0 +1,17 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.45",
+    "method": "POST",
+    "path": "/workspace/shipping/review",
+    "request": "POST /workspace/shipping/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.21",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "timestamp": "2026-09-10T09:00:00Z",
+    "user_id": "employee42"
+  }
+]

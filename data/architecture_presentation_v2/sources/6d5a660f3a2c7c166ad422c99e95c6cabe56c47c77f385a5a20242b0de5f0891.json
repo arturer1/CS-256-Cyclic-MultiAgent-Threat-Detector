@@ -1,0 +1,242 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.2",
+    "method": "POST",
+    "path": "/resource/e4b0ffc75ef6",
+    "request": "POST /resource/e4b0ffc75ef6",
+    "response_status": 500,
+    "source_ip": "192.0.2.10",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-09-01T09:02:00Z",
+    "user_id": "member_03238f6a1cd1"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.2",
+    "method": "POST",
+    "path": "/resource/9b81ee52fd15",
+    "request": "POST /resource/9b81ee52fd15",
+    "response_status": 403,
+    "source_ip": "192.0.2.10",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-09-01T09:02:00Z",
+    "user_id": "member_ca69b00f96d5"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.2",
+    "method": "POST",
+    "path": "/resource/9b81ee52fd15",
+    "request": "POST /resource/9b81ee52fd15",
+    "response_status": 500,
+    "source_ip": "192.0.2.10",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-09-01T09:02:00Z",
+    "user_id": "member_03238f6a1cd1"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.2",
+    "method": "POST",
+    "path": "/resource/3b677e2ffbd3",
+    "request": "POST /resource/3b677e2ffbd3",
+    "response_status": 200,
+    "source_ip": "192.0.2.10",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-09-01T09:02:00Z",
+    "user_id": "member_03238f6a1cd1"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.2",
+    "method": "POST",
+    "path": "/resource/9b81ee52fd15",
+    "request": "POST /resource/9b81ee52fd15",
+    "response_status": 403,
+    "source_ip": "192.0.2.10",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-08-24T09:02:00Z",
+    "user_id": "member_03238f6a1cd1"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.2",
+    "method": "POST",
+    "path": "/resource/9b81ee52fd15",
+    "request": "POST /resource/9b81ee52fd15",
+    "response_status": 403,
+    "source_ip": "192.0.2.10",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-08-20T09:02:00Z",
+    "user_id": "member_03238f6a1cd1"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.1",
+    "method": "POST",
+    "path": "/resource/9b81ee52fd15",
+    "request": "POST /resource/9b81ee52fd15",
+    "response_status": 200,
+    "source_ip": "192.0.2.10",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-09-01T09:02:00Z",
+    "user_id": "member_248b07a0bb17"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.2",
+    "method": "POST",
+    "path": "/resource/9b81ee52fd15",
+    "request": "POST /resource/9b81ee52fd15",
+    "response_status": 500,
+    "source_ip": "192.0.2.10",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-09-01T09:02:00Z",
+    "user_id": "member_a7a2dd22d314"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.1",
+    "method": "POST",
+    "path": "/resource/9b81ee52fd15",
+    "request": "POST /resource/9b81ee52fd15",
+    "response_status": 429,
+    "source_ip": "192.0.2.10",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-09-01T09:02:00Z",
+    "user_id": "member_d1237b701368"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.1",
+    "method": "POST",
+    "path": "/resource/9b81ee52fd15",
+    "request": "POST /resource/9b81ee52fd15",
+    "response_status": 200,
+    "source_ip": "192.0.2.10",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-09-01T09:02:00Z",
+    "user_id": "member_cdfd7415d2c7"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.2",
+    "method": "POST",
+    "path": "/resource/be3656619607",
+    "request": "POST /resource/be3656619607",
+    "response_status": 200,
+    "source_ip": "192.0.2.10",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-09-01T09:02:00Z",
+    "user_id": "member_03238f6a1cd1"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.2",
+    "method": "POST",
+    "path": "/resource/9b81ee52fd15",
+    "request": "POST /resource/9b81ee52fd15",
+    "response_status": 500,
+    "source_ip": "192.0.2.10",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-08-28T09:02:00Z",
+    "user_id": "member_03238f6a1cd1"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.2",
+    "method": "POST",
+    "path": "/resource/9b81ee52fd15",
+    "request": "POST /resource/9b81ee52fd15",
+    "response_status": 500,
+    "source_ip": "192.0.2.10",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-09-01T09:02:00Z",
+    "user_id": "member_2d5f9dab51ad"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.2",
+    "method": "POST",
+    "path": "/resource/8903ef922dec",
+    "request": "POST /resource/8903ef922dec",
+    "response_status": 500,
+    "source_ip": "192.0.2.10",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-09-01T09:02:00Z",
+    "user_id": "member_03238f6a1cd1"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.2",
+    "method": "POST",
+    "path": "/resource/9b81ee52fd15",
+    "request": "POST /resource/9b81ee52fd15",
+    "response_status": 200,
+    "source_ip": "192.0.2.10",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-09-01T09:02:00Z",
+    "user_id": "member_996f2040ada0"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.2",
+    "method": "POST",
+    "path": "/resource/9b81ee52fd15",
+    "request": "POST /resource/9b81ee52fd15",
+    "response_status": 429,
+    "source_ip": "192.0.2.10",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-09-01T09:02:10Z",
+    "user_id": "member_03238f6a1cd1"
+  }
+]

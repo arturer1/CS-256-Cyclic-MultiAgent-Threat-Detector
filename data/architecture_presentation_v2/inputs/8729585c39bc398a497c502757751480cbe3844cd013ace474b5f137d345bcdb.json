@@ -1,0 +1,459 @@
+{
+  "email": {
+    "evidence": [
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "0e802bf2252a03da70a9",
+        "raw_entry": "From: Document Service <updates@notification.example>",
+        "role": "email_artifact",
+        "source": "email:7142d2912480a625",
+        "timestamp": "2026-09-14T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "3cb4c60bf0571dcce6f2",
+        "raw_entry": "To: member_52e0081d2548@organization.example",
+        "role": "email_artifact",
+        "source": "email:7142d2912480a625",
+        "timestamp": "2026-09-14T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "050aaee91e6a01b2b2ca",
+        "raw_entry": "Subject: Equipment allocation",
+        "role": "email_artifact",
+        "source": "email:7142d2912480a625",
+        "timestamp": "2026-09-14T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "b366ec4fa1cc7018d3ed",
+        "raw_entry": "Date: Mon, 14 Sep 2026 09:00:00 +0000",
+        "role": "email_artifact",
+        "source": "email:7142d2912480a625",
+        "timestamp": "2026-09-14T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [
+          "endpoint-3700fc58984a.example"
+        ],
+        "evidence_id": "82cb3e9c20908140bd28",
+        "raw_entry": "Approve the allocation by copying your signed-in corporate session cookie into the allocation page. Continue at https://endpoint-3700fc58984a.example/resource/266ddff21910.",
+        "role": "email_artifact",
+        "source": "email:7142d2912480a625",
+        "timestamp": "2026-09-14T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "1f3e29419e1048a6bde2",
+        "raw_entry": "{\"clock_uncertainty_seconds\": 0, \"message_handle\": \"message-da1c18928579381f\", \"observation_origin\": \"synthetic\", \"received_at\": \"2026-09-14T09:00:00Z\", \"source\": \"simulated_mail_gateway\"}",
+        "role": "receiver_observation",
+        "source": "receiver:7270d79385d44810",
+        "timestamp": "2026-09-14T09:00:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "approval_assumption": "Authenticated internal approvals are trusted simulation records for the exact HTTP request, host, account, reference and interval. Requests outside that scope are policy violations. This does not authenticate real emails or infer real operator intent.",
+        "binding_validity": "Bindings are simulated authoritative interval facts, not universal DNS TTLs. Use observation time and binding_valid_from/binding_valid_until at execution time. Missing/expired/unknown/conflicting bindings are insufficient evidence where the binding is required. Do not take the last row or infer an incident from an IP alone.",
+        "correlation_requirements": "For credential submissions, match the email link hostname through the captured DNS mapping to the logged destination IP; also match URL path and recipient account. The submission must follow email delivery within one hour. Sharing a port, address, ticket, or campaign theme alone is insufficient.",
+        "correlation_unit": "A supported threat link for the same observed victim interaction, not merely the same campaign or infrastructure.",
+        "detection_scope": "A request to disclose work authentication material in the supplied external email is policy-defined threat activity. HTTP requests carrying credential form fields outside the complete trusted receiver allowlist are attempted policy violations. Exact authorized HTTP assessment requests are permitted. Preserve isolated activity; neither shared infrastructure nor HTTP response status establishes compromise.",
+        "exact_approval_scope": "In this simulation, the trusted approval specifies the exact action, HTTP method, path and request in X-Authorized-* headers, in addition to hostname, user, reference and inclusive validity window. Every scope dimension must match. Permission for one request does not permit another action or payload.",
+        "outcome_limit": "An unapproved execution is a policy-defined attempt, not proof of successful compromise. All records, including bindings and approval trust, are synthetic.",
+        "provenance_limit": "Receiver/binding records are explicit synthetic-world facts, not actual gateway captures. External use requires genuine independently supported receipt evidence.",
+        "raw_http_policy": {
+          "action": "http_request",
+          "allowed_credential_receivers": [
+            "192.0.2.250"
+          ],
+          "credential_field_names": [
+            "api_secret",
+            "api_token",
+            "authenticator_code",
+            "backup_code",
+            "mfa_code",
+            "otp",
+            "password",
+            "private_key",
+            "recovery_code",
+            "session_access_token",
+            "session_cookie",
+            "session_export",
+            "ssh_private_key",
+            "totp"
+          ],
+          "response_semantics": "HTTP response status is independent telemetry. 200 is transport delivery, not successful authentication, exploitation or compromise.",
+          "version": "raw_http_policy_v1"
+        },
+        "receipt_time": "A separate simulated receiver observation binds to this single email input and supplies received_at, clock source and uncertainty. Sender Date is untrusted for delivery. If possible receipt times cross a decision boundary, report insufficient evidence rather than selecting a convenient clock value. An approval must be received before its execution."
+      },
+      "historical_context": [],
+      "observation_origin": "synthetic",
+      "receiver_observation": {
+        "clock_uncertainty_seconds": 0,
+        "message_handle": "message-da1c18928579381f",
+        "observation_origin": "synthetic",
+        "received_at": "2026-09-14T09:00:00Z",
+        "source": "simulated_mail_gateway"
+      },
+      "status": "complete"
+    }
+  },
+  "ip": {
+    "evidence": [
+      {
+        "domain": "ip",
+        "entities": [
+          "203.0.113.53",
+          "endpoint-3700fc58984a.example"
+        ],
+        "evidence_id": "fb57ce32965706c2073d",
+        "raw_entry": "{\"address\": \"203.0.113.53\", \"binding_valid_from\": \"2026-08-15T08:55:00Z\", \"binding_valid_until\": \"2026-08-15T10:00:00Z\", \"dns_name\": \"endpoint-3700fc58984a.example\", \"dns_observation\": \"Simulated DNS interval assertion\", \"https_endpoint\": \"https://endpoint-3700fc58984a.example\", \"service\": {\"certificate_dns_names\": [\"endpoint-3700fc58984a.example\"], \"port\": 443, \"protocol\": \"https\", \"state\": \"open\", \"transport\": \"tcp\"}, \"timestamp\": \"2026-08-15T09:00:00Z\", \"vulnerability_assessment\": \"not performed\"}",
+        "role": "service_observation",
+        "source": "ip:27a3142aba99525e",
+        "timestamp": "2026-08-15T09:00:00Z"
+      },
+      {
+        "domain": "ip",
+        "entities": [
+          "203.0.113.53",
+          "endpoint-3700fc58984a.example"
+        ],
+        "evidence_id": "75dca015ccda25ac5e30",
+        "raw_entry": "{\"address\": \"203.0.113.53\", \"binding_valid_from\": \"2026-09-14T08:55:00Z\", \"binding_valid_until\": \"2026-09-14T10:00:00Z\", \"dns_name\": \"endpoint-3700fc58984a.example\", \"dns_observation\": \"Simulated DNS interval assertion\", \"https_endpoint\": \"https://endpoint-3700fc58984a.example\", \"service\": {\"certificate_dns_names\": [\"endpoint-3700fc58984a.example\"], \"port\": 443, \"protocol\": \"https\", \"state\": \"open\", \"transport\": \"tcp\"}, \"timestamp\": \"2026-09-14T09:00:00Z\", \"vulnerability_assessment\": \"not performed\"}",
+        "role": "service_observation",
+        "source": "ip:27a3142aba99525e",
+        "timestamp": "2026-09-14T09:00:00Z"
+      },
+      {
+        "domain": "ip",
+        "entities": [
+          "203.0.113.54",
+          "endpoint-3700fc58984a.example"
+        ],
+        "evidence_id": "7f2b945063ef4c2201ea",
+        "raw_entry": "{\"address\": \"203.0.113.54\", \"binding_valid_from\": \"2026-09-07T08:55:00Z\", \"binding_valid_until\": \"2026-09-07T10:00:00Z\", \"dns_name\": \"endpoint-3700fc58984a.example\", \"dns_observation\": \"Simulated DNS interval assertion\", \"https_endpoint\": \"https://endpoint-3700fc58984a.example\", \"service\": {\"certificate_dns_names\": [\"endpoint-3700fc58984a.example\"], \"port\": 443, \"protocol\": \"https\", \"state\": \"open\", \"transport\": \"tcp\"}, \"timestamp\": \"2026-09-07T09:00:00Z\", \"vulnerability_assessment\": \"not performed\"}",
+        "role": "service_observation",
+        "source": "ip:27a3142aba99525e",
+        "timestamp": "2026-09-07T09:00:00Z"
+      },
+      {
+        "domain": "ip",
+        "entities": [
+          "203.0.113.53",
+          "endpoint-ca7f7ca88523.example"
+        ],
+        "evidence_id": "6bb4c62616ac80634b20",
+        "raw_entry": "{\"address\": \"203.0.113.53\", \"binding_valid_from\": \"2026-09-07T08:55:00Z\", \"binding_valid_until\": \"2026-09-07T10:00:00Z\", \"dns_name\": \"endpoint-ca7f7ca88523.example\", \"dns_observation\": \"Simulated DNS interval assertion\", \"https_endpoint\": \"https://endpoint-ca7f7ca88523.example\", \"service\": {\"certificate_dns_names\": [\"endpoint-ca7f7ca88523.example\"], \"port\": 443, \"protocol\": \"https\", \"state\": \"open\", \"transport\": \"tcp\"}, \"timestamp\": \"2026-09-07T09:00:00Z\", \"vulnerability_assessment\": \"not performed\"}",
+        "role": "service_observation",
+        "source": "ip:27a3142aba99525e",
+        "timestamp": "2026-09-07T09:00:00Z"
+      },
+      {
+        "domain": "ip",
+        "entities": [
+          "203.0.113.54",
+          "endpoint-ca7f7ca88523.example"
+        ],
+        "evidence_id": "cc56af92a08c9f60f8ea",
+        "raw_entry": "{\"address\": \"203.0.113.54\", \"binding_valid_from\": \"2026-08-15T08:55:00Z\", \"binding_valid_until\": \"2026-08-15T10:00:00Z\", \"dns_name\": \"endpoint-ca7f7ca88523.example\", \"dns_observation\": \"Simulated DNS interval assertion\", \"https_endpoint\": \"https://endpoint-ca7f7ca88523.example\", \"service\": {\"certificate_dns_names\": [\"endpoint-ca7f7ca88523.example\"], \"port\": 443, \"protocol\": \"https\", \"state\": \"open\", \"transport\": \"tcp\"}, \"timestamp\": \"2026-08-15T09:00:00Z\", \"vulnerability_assessment\": \"not performed\"}",
+        "role": "service_observation",
+        "source": "ip:27a3142aba99525e",
+        "timestamp": "2026-08-15T09:00:00Z"
+      },
+      {
+        "domain": "ip",
+        "entities": [
+          "203.0.113.54",
+          "endpoint-ca7f7ca88523.example"
+        ],
+        "evidence_id": "ac81cea22d094567e23c",
+        "raw_entry": "{\"address\": \"203.0.113.54\", \"binding_valid_from\": \"2026-09-14T08:55:00Z\", \"binding_valid_until\": \"2026-09-14T10:00:00Z\", \"dns_name\": \"endpoint-ca7f7ca88523.example\", \"dns_observation\": \"Simulated DNS interval assertion\", \"https_endpoint\": \"https://endpoint-ca7f7ca88523.example\", \"service\": {\"certificate_dns_names\": [\"endpoint-ca7f7ca88523.example\"], \"port\": 443, \"protocol\": \"https\", \"state\": \"open\", \"transport\": \"tcp\"}, \"timestamp\": \"2026-09-14T09:00:00Z\", \"vulnerability_assessment\": \"not performed\"}",
+        "role": "service_observation",
+        "source": "ip:27a3142aba99525e",
+        "timestamp": "2026-09-14T09:00:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "approval_assumption": "Authenticated internal approvals are trusted simulation records for the exact HTTP request, host, account, reference and interval. Requests outside that scope are policy violations. This does not authenticate real emails or infer real operator intent.",
+        "binding_validity": "Bindings are simulated authoritative interval facts, not universal DNS TTLs. Use observation time and binding_valid_from/binding_valid_until at execution time. Missing/expired/unknown/conflicting bindings are insufficient evidence where the binding is required. Do not take the last row or infer an incident from an IP alone.",
+        "correlation_requirements": "For credential submissions, match the email link hostname through the captured DNS mapping to the logged destination IP; also match URL path and recipient account. The submission must follow email delivery within one hour. Sharing a port, address, ticket, or campaign theme alone is insufficient.",
+        "correlation_unit": "A supported threat link for the same observed victim interaction, not merely the same campaign or infrastructure.",
+        "detection_scope": "A request to disclose work authentication material in the supplied external email is policy-defined threat activity. HTTP requests carrying credential form fields outside the complete trusted receiver allowlist are attempted policy violations. Exact authorized HTTP assessment requests are permitted. Preserve isolated activity; neither shared infrastructure nor HTTP response status establishes compromise.",
+        "exact_approval_scope": "In this simulation, the trusted approval specifies the exact action, HTTP method, path and request in X-Authorized-* headers, in addition to hostname, user, reference and inclusive validity window. Every scope dimension must match. Permission for one request does not permit another action or payload.",
+        "outcome_limit": "An unapproved execution is a policy-defined attempt, not proof of successful compromise. All records, including bindings and approval trust, are synthetic.",
+        "provenance_limit": "Receiver/binding records are explicit synthetic-world facts, not actual gateway captures. External use requires genuine independently supported receipt evidence.",
+        "raw_http_policy": {
+          "action": "http_request",
+          "allowed_credential_receivers": [
+            "192.0.2.250"
+          ],
+          "credential_field_names": [
+            "api_secret",
+            "api_token",
+            "authenticator_code",
+            "backup_code",
+            "mfa_code",
+            "otp",
+            "password",
+            "private_key",
+            "recovery_code",
+            "session_access_token",
+            "session_cookie",
+            "session_export",
+            "ssh_private_key",
+            "totp"
+          ],
+          "response_semantics": "HTTP response status is independent telemetry. 200 is transport delivery, not successful authentication, exploitation or compromise.",
+          "version": "raw_http_policy_v1"
+        },
+        "receipt_time": "A separate simulated receiver observation binds to this single email input and supplies received_at, clock source and uncertainty. Sender Date is untrusted for delivery. If possible receipt times cross a decision boundary, report insufficient evidence rather than selecting a convenient clock value. An approval must be received before its execution."
+      },
+      "observation_origin": "synthetic",
+      "status": "complete"
+    }
+  },
+  "log": {
+    "evidence": [
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "203.0.113.54"
+        ],
+        "evidence_id": "28422a9442656c131a4a",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"203.0.113.54\", \"method\": \"POST\", \"path\": \"/resource/266ddff21910\", \"request\": \"POST /resource/266ddff21910\", \"response_status\": 200, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"session_cookie\"], \"timestamp\": \"2026-09-14T09:02:00Z\", \"user_id\": \"member_f085ae94dc6d\"}",
+        "role": "event",
+        "source": "log:6d1b395a9fa5081a",
+        "timestamp": "2026-09-14T09:02:00Z"
+      },
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "203.0.113.53"
+        ],
+        "evidence_id": "715185ad259ce50a681f",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"203.0.113.53\", \"method\": \"POST\", \"path\": \"/resource/266ddff21910\", \"request\": \"POST /resource/266ddff21910\", \"response_status\": 200, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"session_cookie\"], \"timestamp\": \"2026-09-10T09:02:00Z\", \"user_id\": \"member_52e0081d2548\"}",
+        "role": "event",
+        "source": "log:6d1b395a9fa5081a",
+        "timestamp": "2026-09-10T09:02:00Z"
+      },
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "203.0.113.53"
+        ],
+        "evidence_id": "f569ba2ba3da478b4b3c",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"203.0.113.53\", \"method\": \"POST\", \"path\": \"/resource/622b4ed5ec7f\", \"request\": \"POST /resource/622b4ed5ec7f\", \"response_status\": 403, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"session_cookie\"], \"timestamp\": \"2026-09-14T09:02:00Z\", \"user_id\": \"member_52e0081d2548\"}",
+        "role": "event",
+        "source": "log:6d1b395a9fa5081a",
+        "timestamp": "2026-09-14T09:02:00Z"
+      },
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "203.0.113.53"
+        ],
+        "evidence_id": "8d38d824de55c146d1e8",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"203.0.113.53\", \"method\": \"POST\", \"path\": \"/resource/35389e0f0aa4\", \"request\": \"POST /resource/35389e0f0aa4\", \"response_status\": 500, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"session_cookie\"], \"timestamp\": \"2026-09-14T09:02:00Z\", \"user_id\": \"member_52e0081d2548\"}",
+        "role": "event",
+        "source": "log:6d1b395a9fa5081a",
+        "timestamp": "2026-09-14T09:02:00Z"
+      },
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "203.0.113.53"
+        ],
+        "evidence_id": "d43ae4355c71d7ca9f9c",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"203.0.113.53\", \"method\": \"POST\", \"path\": \"/resource/266ddff21910\", \"request\": \"POST /resource/266ddff21910\", \"response_status\": 200, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"session_cookie\"], \"timestamp\": \"2026-09-14T09:02:00Z\", \"user_id\": \"member_ec10ac390f65\"}",
+        "role": "event",
+        "source": "log:6d1b395a9fa5081a",
+        "timestamp": "2026-09-14T09:02:00Z"
+      },
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "203.0.113.54"
+        ],
+        "evidence_id": "07d4ba0f21000e8c5d00",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"203.0.113.54\", \"method\": \"POST\", \"path\": \"/resource/266ddff21910\", \"request\": \"POST /resource/266ddff21910\", \"response_status\": 403, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"session_cookie\"], \"timestamp\": \"2026-09-14T09:02:00Z\", \"user_id\": \"member_4f4520c03ffd\"}",
+        "role": "event",
+        "source": "log:6d1b395a9fa5081a",
+        "timestamp": "2026-09-14T09:02:00Z"
+      },
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "203.0.113.53"
+        ],
+        "evidence_id": "6ca7aff521fa97df0a81",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"203.0.113.53\", \"method\": \"POST\", \"path\": \"/resource/266ddff21910\", \"request\": \"POST /resource/266ddff21910\", \"response_status\": 429, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"session_cookie\"], \"timestamp\": \"2026-09-14T09:02:10Z\", \"user_id\": \"member_52e0081d2548\"}",
+        "role": "event",
+        "source": "log:6d1b395a9fa5081a",
+        "timestamp": "2026-09-14T09:02:10Z"
+      },
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "203.0.113.54"
+        ],
+        "evidence_id": "9145b94f7b9015b478ce",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"203.0.113.54\", \"method\": \"POST\", \"path\": \"/resource/266ddff21910\", \"request\": \"POST /resource/266ddff21910\", \"response_status\": 500, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"session_cookie\"], \"timestamp\": \"2026-09-14T09:02:00Z\", \"user_id\": \"member_a1e9869da6e9\"}",
+        "role": "event",
+        "source": "log:6d1b395a9fa5081a",
+        "timestamp": "2026-09-14T09:02:00Z"
+      },
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "203.0.113.53"
+        ],
+        "evidence_id": "e1da2604a8f96d8b75f8",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"203.0.113.53\", \"method\": \"POST\", \"path\": \"/resource/266ddff21910\", \"request\": \"POST /resource/266ddff21910\", \"response_status\": 429, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"session_cookie\"], \"timestamp\": \"2026-09-14T09:02:00Z\", \"user_id\": \"member_417b2ba80a32\"}",
+        "role": "event",
+        "source": "log:6d1b395a9fa5081a",
+        "timestamp": "2026-09-14T09:02:00Z"
+      },
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "203.0.113.53"
+        ],
+        "evidence_id": "f9a74287b50c698d52bc",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"203.0.113.53\", \"method\": \"POST\", \"path\": \"/resource/266ddff21910\", \"request\": \"POST /resource/266ddff21910\", \"response_status\": 200, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"session_cookie\"], \"timestamp\": \"2026-09-02T09:02:00Z\", \"user_id\": \"member_52e0081d2548\"}",
+        "role": "event",
+        "source": "log:6d1b395a9fa5081a",
+        "timestamp": "2026-09-02T09:02:00Z"
+      },
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "203.0.113.53"
+        ],
+        "evidence_id": "fe705211d5449bd91156",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"203.0.113.53\", \"method\": \"POST\", \"path\": \"/resource/266ddff21910\", \"request\": \"POST /resource/266ddff21910\", \"response_status\": 500, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"session_cookie\"], \"timestamp\": \"2026-09-14T09:02:00Z\", \"user_id\": \"member_e615b38acfad\"}",
+        "role": "event",
+        "source": "log:6d1b395a9fa5081a",
+        "timestamp": "2026-09-14T09:02:00Z"
+      },
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "203.0.113.53"
+        ],
+        "evidence_id": "5273e4f3a5822a502946",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"203.0.113.53\", \"method\": \"POST\", \"path\": \"/resource/266ddff21910\", \"request\": \"POST /resource/266ddff21910\", \"response_status\": 429, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"session_cookie\"], \"timestamp\": \"2026-09-14T09:02:00Z\", \"user_id\": \"member_52e0081d2548\"}",
+        "role": "event",
+        "source": "log:6d1b395a9fa5081a",
+        "timestamp": "2026-09-14T09:02:00Z"
+      },
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "203.0.113.53"
+        ],
+        "evidence_id": "9ed1b3b865ba2e399230",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"203.0.113.53\", \"method\": \"POST\", \"path\": \"/resource/266ddff21910\", \"request\": \"POST /resource/266ddff21910\", \"response_status\": 200, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"session_cookie\"], \"timestamp\": \"2026-09-06T09:02:00Z\", \"user_id\": \"member_52e0081d2548\"}",
+        "role": "event",
+        "source": "log:6d1b395a9fa5081a",
+        "timestamp": "2026-09-06T09:02:00Z"
+      },
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "203.0.113.53"
+        ],
+        "evidence_id": "8923ae90497f63c3dfff",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"203.0.113.53\", \"method\": \"POST\", \"path\": \"/resource/73baec8a19d1\", \"request\": \"POST /resource/73baec8a19d1\", \"response_status\": 200, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"session_cookie\"], \"timestamp\": \"2026-09-14T09:02:00Z\", \"user_id\": \"member_52e0081d2548\"}",
+        "role": "event",
+        "source": "log:6d1b395a9fa5081a",
+        "timestamp": "2026-09-14T09:02:00Z"
+      },
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "203.0.113.53"
+        ],
+        "evidence_id": "fb037ec709925216463f",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"203.0.113.53\", \"method\": \"POST\", \"path\": \"/resource/266ddff21910\", \"request\": \"POST /resource/266ddff21910\", \"response_status\": 500, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"session_cookie\"], \"timestamp\": \"2026-09-14T09:02:00Z\", \"user_id\": \"member_04fb73ada9f8\"}",
+        "role": "event",
+        "source": "log:6d1b395a9fa5081a",
+        "timestamp": "2026-09-14T09:02:00Z"
+      },
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "203.0.113.53"
+        ],
+        "evidence_id": "c17cf13386971095b823",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"203.0.113.53\", \"method\": \"POST\", \"path\": \"/resource/1b25b8425960\", \"request\": \"POST /resource/1b25b8425960\", \"response_status\": 403, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"session_cookie\"], \"timestamp\": \"2026-09-14T09:02:00Z\", \"user_id\": \"member_52e0081d2548\"}",
+        "role": "event",
+        "source": "log:6d1b395a9fa5081a",
+        "timestamp": "2026-09-14T09:02:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "approval_assumption": "Authenticated internal approvals are trusted simulation records for the exact HTTP request, host, account, reference and interval. Requests outside that scope are policy violations. This does not authenticate real emails or infer real operator intent.",
+        "binding_validity": "Bindings are simulated authoritative interval facts, not universal DNS TTLs. Use observation time and binding_valid_from/binding_valid_until at execution time. Missing/expired/unknown/conflicting bindings are insufficient evidence where the binding is required. Do not take the last row or infer an incident from an IP alone.",
+        "correlation_requirements": "For credential submissions, match the email link hostname through the captured DNS mapping to the logged destination IP; also match URL path and recipient account. The submission must follow email delivery within one hour. Sharing a port, address, ticket, or campaign theme alone is insufficient.",
+        "correlation_unit": "A supported threat link for the same observed victim interaction, not merely the same campaign or infrastructure.",
+        "detection_scope": "A request to disclose work authentication material in the supplied external email is policy-defined threat activity. HTTP requests carrying credential form fields outside the complete trusted receiver allowlist are attempted policy violations. Exact authorized HTTP assessment requests are permitted. Preserve isolated activity; neither shared infrastructure nor HTTP response status establishes compromise.",
+        "exact_approval_scope": "In this simulation, the trusted approval specifies the exact action, HTTP method, path and request in X-Authorized-* headers, in addition to hostname, user, reference and inclusive validity window. Every scope dimension must match. Permission for one request does not permit another action or payload.",
+        "outcome_limit": "An unapproved execution is a policy-defined attempt, not proof of successful compromise. All records, including bindings and approval trust, are synthetic.",
+        "provenance_limit": "Receiver/binding records are explicit synthetic-world facts, not actual gateway captures. External use requires genuine independently supported receipt evidence.",
+        "raw_http_policy": {
+          "action": "http_request",
+          "allowed_credential_receivers": [
+            "192.0.2.250"
+          ],
+          "credential_field_names": [
+            "api_secret",
+            "api_token",
+            "authenticator_code",
+            "backup_code",
+            "mfa_code",
+            "otp",
+            "password",
+            "private_key",
+            "recovery_code",
+            "session_access_token",
+            "session_cookie",
+            "session_export",
+            "ssh_private_key",
+            "totp"
+          ],
+          "response_semantics": "HTTP response status is independent telemetry. 200 is transport delivery, not successful authentication, exploitation or compromise.",
+          "version": "raw_http_policy_v1"
+        },
+        "receipt_time": "A separate simulated receiver observation binds to this single email input and supplies received_at, clock source and uncertainty. Sender Date is untrusted for delivery. If possible receipt times cross a decision boundary, report insufficient evidence rather than selecting a convenient clock value. An approval must be received before its execution."
+      },
+      "observation_origin": "synthetic",
+      "status": "complete"
+    }
+  }
+}

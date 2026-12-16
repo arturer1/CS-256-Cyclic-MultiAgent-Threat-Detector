@@ -1,0 +1,38 @@
+[
+  {
+    "address": "198.51.100.164",
+    "binding_valid_from": "2026-11-06T10:00:00Z",
+    "binding_valid_until": "2026-11-08T10:00:00Z",
+    "dns_name": "desk-3b8bad10e5-1.example",
+    "https_endpoint": "https://desk-3b8bad10e5-1.example",
+    "record_type": "address_binding",
+    "timestamp": "2026-11-07T10:00:00Z"
+  },
+  {
+    "address": "198.51.100.164",
+    "binding_valid_from": "2026-11-14T09:55:00Z",
+    "binding_valid_until": "2026-11-14T12:00:00Z",
+    "dns_name": "desk-3b8bad10e5-0.example",
+    "https_endpoint": "https://desk-3b8bad10e5-0.example",
+    "record_type": "address_binding",
+    "timestamp": "2026-11-14T09:59:00Z"
+  },
+  {
+    "address": "198.51.100.165",
+    "binding_valid_from": "2026-11-06T10:00:00Z",
+    "binding_valid_until": "2026-11-08T10:00:00Z",
+    "dns_name": "desk-3b8bad10e5-0.example",
+    "https_endpoint": "https://desk-3b8bad10e5-0.example",
+    "record_type": "address_binding",
+    "timestamp": "2026-11-07T10:00:00Z"
+  },
+  {
+    "address": "198.51.100.165",
+    "binding_valid_from": "2026-11-14T09:55:00Z",
+    "binding_valid_until": "2026-11-14T12:00:00Z",
+    "dns_name": "desk-3b8bad10e5-1.example",
+    "https_endpoint": "https://desk-3b8bad10e5-1.example",
+    "record_type": "address_binding",
+    "timestamp": "2026-11-14T09:59:00Z"
+  }
+]

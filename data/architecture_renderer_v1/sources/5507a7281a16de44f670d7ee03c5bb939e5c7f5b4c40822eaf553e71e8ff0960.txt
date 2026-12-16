@@ -1,0 +1,2 @@
+address="198.51.100.86"|binding_valid_from="2026-11-05T09:55:00Z"|binding_valid_until="2026-11-05T12:00:00Z"|dns_name="scheduling-ae32e4f846-0.example"|https_endpoint="https://scheduling-ae32e4f846-0.example"|record_type="address_binding"|timestamp="2026-11-05T09:59:00Z"
+address="198.51.100.87"|binding_valid_from="2026-11-05T09:55:00Z"|binding_valid_until="2026-11-05T12:00:00Z"|dns_name="scheduling-ae32e4f846-1.example"|https_endpoint="https://scheduling-ae32e4f846-1.example"|record_type="address_binding"|timestamp="2026-11-05T09:59:00Z"

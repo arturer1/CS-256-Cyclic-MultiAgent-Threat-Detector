@@ -1,0 +1,242 @@
+[
+  {
+    "user_id": "employee31",
+    "timestamp": "2026-09-01T09:02:00Z",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.10",
+    "response_status": 500,
+    "request": "POST /workspace/payroll/review/section-1",
+    "path": "/workspace/payroll/review/section-1",
+    "method": "POST",
+    "destination_ip": "198.51.100.2",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee139",
+    "timestamp": "2026-09-01T09:02:00Z",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.10",
+    "response_status": 403,
+    "request": "POST /workspace/payroll/review",
+    "path": "/workspace/payroll/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.2",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee31",
+    "timestamp": "2026-09-01T09:02:00Z",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.10",
+    "response_status": 500,
+    "request": "POST /workspace/payroll/review",
+    "path": "/workspace/payroll/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.2",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee31",
+    "timestamp": "2026-09-01T09:02:00Z",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.10",
+    "response_status": 200,
+    "request": "POST /workspace/payroll/review/section-13",
+    "path": "/workspace/payroll/review/section-13",
+    "method": "POST",
+    "destination_ip": "198.51.100.2",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee31",
+    "timestamp": "2026-08-24T09:02:00Z",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.10",
+    "response_status": 403,
+    "request": "POST /workspace/payroll/review",
+    "path": "/workspace/payroll/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.2",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee31",
+    "timestamp": "2026-08-20T09:02:00Z",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.10",
+    "response_status": 403,
+    "request": "POST /workspace/payroll/review",
+    "path": "/workspace/payroll/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.2",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee142",
+    "timestamp": "2026-09-01T09:02:00Z",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.10",
+    "response_status": 200,
+    "request": "POST /workspace/payroll/review",
+    "path": "/workspace/payroll/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.1",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee131",
+    "timestamp": "2026-09-01T09:02:00Z",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.10",
+    "response_status": 500,
+    "request": "POST /workspace/payroll/review",
+    "path": "/workspace/payroll/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.2",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee138",
+    "timestamp": "2026-09-01T09:02:00Z",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.10",
+    "response_status": 429,
+    "request": "POST /workspace/payroll/review",
+    "path": "/workspace/payroll/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.1",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee134",
+    "timestamp": "2026-09-01T09:02:00Z",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.10",
+    "response_status": 200,
+    "request": "POST /workspace/payroll/review",
+    "path": "/workspace/payroll/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.1",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee31",
+    "timestamp": "2026-09-01T09:02:00Z",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.10",
+    "response_status": 200,
+    "request": "POST /workspace/payroll/review/section-5",
+    "path": "/workspace/payroll/review/section-5",
+    "method": "POST",
+    "destination_ip": "198.51.100.2",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee31",
+    "timestamp": "2026-08-28T09:02:00Z",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.10",
+    "response_status": 500,
+    "request": "POST /workspace/payroll/review",
+    "path": "/workspace/payroll/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.2",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee143",
+    "timestamp": "2026-09-01T09:02:00Z",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.10",
+    "response_status": 500,
+    "request": "POST /workspace/payroll/review",
+    "path": "/workspace/payroll/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.2",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee31",
+    "timestamp": "2026-09-01T09:02:00Z",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.10",
+    "response_status": 500,
+    "request": "POST /workspace/payroll/review/section-9",
+    "path": "/workspace/payroll/review/section-9",
+    "method": "POST",
+    "destination_ip": "198.51.100.2",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee135",
+    "timestamp": "2026-09-01T09:02:00Z",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.10",
+    "response_status": 200,
+    "request": "POST /workspace/payroll/review",
+    "path": "/workspace/payroll/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.2",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee31",
+    "timestamp": "2026-09-01T09:02:10Z",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.10",
+    "response_status": 429,
+    "request": "POST /workspace/payroll/review",
+    "path": "/workspace/payroll/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.2",
+    "action": "http_request"
+  }
+]

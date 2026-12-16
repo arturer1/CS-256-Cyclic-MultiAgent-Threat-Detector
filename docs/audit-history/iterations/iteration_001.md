@@ -1,0 +1,1091 @@
+# Evaluation audit iteration 1
+
+This is an issue inventory and evidence snapshot. It does not modify the dataset or detector. An automated check passing does not close a research-validity issue. The inventory is systematic but cannot guarantee discovery of every unknown issue; repeat review after each change.
+
+Dataset SHA256: `93f4717e1f0e3b31857847fa9a0e95a6ff71e932c686f8c0200cd940baac96e8`. 360 cases; 18 families. Independent label review and new-model performance assessment remain pending.
+
+## Claims and priorities
+
+Separate: implementation correctness; capability on controlled evidence; benefit of communication beyond additional compute; performance on external data; live-tool correctness; practical cost/latency. An issue blocks only the claims within its stated impact, not every use of a dataset.
+
+P0: resolve before the affected primary scientific claim. P1: material weakness for a broader conclusion. P2: robustness or extension concern. Confirmed limitations, reproduced gaps and unmeasured risks are distinct. Issue status requires recorded evidence; no issue is declared solved by automated counts alone.
+
+## Measurements
+
+- Splits: `{'test': 240, 'development': 60, 'validation': 60}`; strata: `{'controls': 144, 'authorization': 72, 'binding': 144}`.
+- Detection labels: `{'False': 108, 'True': 252}`; correlation labels: `{'False': 288, 'True': 72}`.
+- Source statuses: `{'complete': 1080}`; log records per case: `{'1': 360}`.
+- Network observations: 36 artifacts, 36 addresses; service configurations: `[[443, 'tcp', 'open', 'https']]`.
+- Diagnostic shortcut: 324/360 detection labels correct (90.0%). Not agent performance.
+- Independent public-source join: 360/360 correlation labels correct. Not an LLM result or proof of real-world utility.
+- In-memory annotation probes reproduce missing action-scope and DNS-freshness checks; stored cases are unchanged.
+- One-class control comparisons produce no balanced-accuracy delta or interval; accuracy is still available.
+- Protected conditions: `{'source_and_preparation_integrity': True, 'family_split_separation': True, 'exact_source_overlap_across_splits': {'email': 0, 'log': 0, 'ip': 0}, 'private_metadata_key_leaks': []}`.
+
+- Source files that could not be fingerprinted: `{'tools/__init__.py': 'PermissionError'}`. These are unknown hashes, not verified files.
+
+## Experiment plan
+
+Plan `1.0.0`: `docs\EVALUATION_PLAN.json`; SHA256 `7e7b0506b7a7c1f2a2846cb65b34b38e1cb426281297bda699c862f59371336f`.
+
+Design validation: True; 9 claim definitions; intended primary research claim `C02`.
+
+This is a design baseline, not a final-test lock or evidence of a positive scientific result. The independent revision control and runtime enforcement remain separate open work.
+
+| Claim | Open issue blockers | Controls pending scored integration | Datasets pending |
+| --- | --- | --- | --- |
+| C00 |  |  |  |
+| C01 | L01, L02, L04, L05, L06, R03, R06, R08, D03, D05, E02, E05, E07, E08, E09, E13 | REF_MAJORITY, REF_OVERLAP, REF_JOIN |  |
+| C02 | R02, R03, R05, R06, R08, L01, L02, L04, L05, L06, D03, D05, E02, E03, E04, E05, E06, E07, E08, E09, E13 | BASELINE_REVISE, REF_MAJORITY, REF_OVERLAP, REF_JOIN |  |
+| C03 | D01, D02, D07, D12, R06, R08, L04, L05, L07, X02, X04 | REF_MAJORITY | DS_EXTERNAL_EMAIL, DS_EXTERNAL_NETWORK |
+| C04 | D01, D02, D06, D08, R02, R03, R06, R08, L04, L05, L08, X02, X03, X04, E02, E08 | BASELINE_REVISE, REF_MAJORITY, REF_OVERLAP, REF_JOIN | DS_HYBRID |
+| C05 | IP01, IP06, L05, L07, R06, R08 |  |  |
+| C06 | IP01, IP02, IP03, IP04, IP06, L02, L04, L05, L07, E11, X02 | REF_CAPTURE | DS_IP_END_TO_END |
+| C07 | R02, R06, R08, E02, E03, E04, E05, E06, E09, E10, E11, E12, E13 | BASELINE_REVISE, RESOURCE_MEASUREMENT | DS_RUN_LEDGER |
+| C08 | J01, J02, J03, J04, J05, L05, L08, E14 | REVIEWED_CALIBRATION | DS_REPORTS |
+
+No scientific claim is automatically authorized by this table.
+
+## Issue register
+
+### Research design
+
+**R01 Separate the claims the study intends to establish**
+
+Priority: P0. Status: resolved. Evidence: confirmed_limit.
+
+Iteration 0 lacked a complete claim-to-evidence matrix. Iteration 1 supplies versioned definitions for nine claim types, dataset roles and candidate hashes, required comparators, operational endpoints, sampling units, uncertainty, decision rules, exclusions and minimum evidence. Missing implementation and outcome evidence remain explicit.
+
+**Effect on conclusions:** One score cannot substantiate all of these claims. Strong conclusions must identify their population, task and resource assumptions.
+
+**Fix location:** Experimental protocol. Create a claim-to-dataset-to-endpoint matrix, including explicit exclusions and minimum evidence for each claim.
+
+**Verification before closure:** Every proposed conclusion maps to a frozen endpoint, relevant data source, control and uncertainty measure; unsupported claims remain excluded.
+
+**Sources:** `docs/ARCHITECTURE_BENCHMARK.md`, `tools/benchmark.py`, `tools/workflow.py`, `docs/EVALUATION_PLAN.json`, `docs/EVALUATION_PLAN.md`, `tools/evaluation_plan.py`, `tests/test_evaluation_plan.py`.
+
+**Closure evidence:** {"iteration": 1, "plan": "docs/EVALUATION_PLAN.json", "plan_sha256": "7e7b0506b7a7c1f2a2846cb65b34b38e1cb426281297bda699c862f59371336f", "readable_plan": "docs/EVALUATION_PLAN.md", "validator": "tools/evaluation_plan.py", "tests": ["tests/test_evaluation_plan.py", "tests/test_evaluation_audit.py"], "verification_record": "docs/evaluation_audits/iteration_001_verification.json", "scope": "Resolved the missing experimental definition/mapping only. Candidate data and results are not scientifically approved; R02 control implementation, R06 precision and R08 runtime locking remain open."}.
+
+**R02 Communication is confounded with additional inference**
+
+Priority: P0. Status: open. Evidence: confirmed_limit.
+
+Cyclic specialists receive peer evidence and additional revision calls; independent specialists receive one primary pass before synthesis.
+
+**Effect on conclusions:** A cyclic advantage cannot be attributed specifically to communication.
+
+**Fix location:** Pipeline and experimental controls. Add a noncommunicating revision control with comparable opportunities and report actual tokens/calls; retain the original implementation comparison as a separate question.
+
+**Verification before closure:** Compare original baseline, independent revisions and cyclic communication under declared resource policies; verify common primary prompts, evidence and retry rules.
+
+**Sources:** `docs/ARCHITECTURE_BENCHMARK.md`, `tools/benchmark.py`, `tools/workflow.py`.
+
+**Dependencies:** R01.
+
+**R03 Simple deterministic references are not part of the scored main experiment**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+An independent public-input join matches all current correlation labels; the main runner compares only the two LLM architectures.
+
+**Effect on conclusions:** High correlation accuracy alone may demonstrate a solved lookup task rather than an architectural benefit.
+
+**Fix location:** Pipeline. Include transparent majority, entity-overlap and all-source join references, with documented applicability and abstentions.
+
+**Verification before closure:** References consume only public inputs, share the test split and have separate accuracy, coverage and resource reports.
+
+**Sources:** `docs/ARCHITECTURE_BENCHMARK.md`, `tools/benchmark.py`, `tools/workflow.py`.
+
+**Dependencies:** R01.
+
+**R04 No direct all-source single-model comparator**
+
+Priority: P2. Status: open. Evidence: confirmed_limit.
+
+The baseline already combines specialists with a synthesizer; a single model receiving the same evidence is not evaluated.
+
+**Effect on conclusions:** The study cannot establish that multiple specialist agents are necessary or cost effective.
+
+**Fix location:** Experimental controls. Add this comparator only if claiming a multi-agent advantage; otherwise explicitly restrict the claim to the two existing implementations.
+
+**Verification before closure:** Same evidence and task definitions, declared budget and independent result reporting; no claim about agent necessity without this control.
+
+**Sources:** `docs/ARCHITECTURE_BENCHMARK.md`, `tools/benchmark.py`, `tools/workflow.py`.
+
+**Dependencies:** R01.
+
+**R05 Joint evidence does not imply a need for cyclic communication**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+The baseline synthesizer receives all source evidence. The main binding task is an exact join and does not require acquisition of otherwise unavailable observations.
+
+**Effect on conclusions:** A requirement for three domains is not evidence that peer communication is necessary; ceiling effects can obscure differences.
+
+**Fix location:** Construction and experimental protocol. Define capabilities and difficulty levels that are relevant to both architectures, including conflicting evidence; accept null or baseline-favoring results without handicapping its inputs.
+
+**Verification before closure:** All comparators have equal evidence access, success criteria do not privilege one architecture, and reference/ceiling results accompany scores.
+
+**Sources:** `docs/ARCHITECTURE_BENCHMARK.md`, `tools/benchmark.py`, `tools/workflow.py`.
+
+**Dependencies:** R01, R02, R03.
+
+**R06 No precision or practical-effect target for study size**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+The test split has twelve narrative groups. No minimum useful effect or interval-width target is specified.
+
+**Effect on conclusions:** A wide interval or an insignificant difference cannot establish equivalence, and a tiny difference may have no practical value.
+
+**Fix location:** Experimental protocol. Specify the effect worth detecting, acceptable uncertainty and a family-level sample-size/precision plan.
+
+**Verification before closure:** Record the plan before test execution and assess attainable uncertainty without counting variants as independent incidents.
+
+**Sources:** `docs/ARCHITECTURE_BENCHMARK.md`, `tools/benchmark.py`, `tools/workflow.py`.
+
+**Dependencies:** R01.
+
+**R07 Default commands still select the older integrated dataset**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+The main runner imports its default from integrated_evaluation: data/evaluation_v5/tasks.json. The new benchmark requires --dataset.
+
+**Effect on conclusions:** Runs can be mistaken for the new experiment or compared across incompatible protocols.
+
+**Fix location:** Pipeline and reporting. Give every run an explicit suite/protocol identity and prominently display dataset version, hash and split; preserve legacy reproduction commands.
+
+**Verification before closure:** CLI and report tests demonstrate that ambiguous defaults cannot silently be presented as the new benchmark.
+
+**Sources:** `docs/ARCHITECTURE_BENCHMARK.md`, `tools/benchmark.py`, `tools/workflow.py`.
+
+**R08 No enforced suite plan or holdout lock**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+Split selection exists, but no suite manifest enforces endpoints, allowed tuning data, planned repetitions and version locks.
+
+**Effect on conclusions:** Repeatedly changing data or prompts after inspecting test results can invalidate the holdout.
+
+**Fix location:** Experimental protocol and pipeline. Introduce a versioned experiment plan and record test-access history; keep development-driven and final-test runs distinct.
+
+**Verification before closure:** Each final run binds to the same frozen plan, data, labels, code and settings; deviations are disclosed.
+
+**Sources:** `docs/ARCHITECTURE_BENCHMARK.md`, `tools/benchmark.py`, `tools/workflow.py`.
+
+**Dependencies:** R01.
+
+### Data construction
+
+**D01 All observations in the new benchmark are synthetic**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+All 1,080 event origins are synthetic. No external email, traffic capture or empirical scan supplies these records.
+
+**Effect on conclusions:** Results have limited evidential reach beyond the constructed environment.
+
+**Fix location:** Preconstruction and suite design. Add separately scored external-source and hybrid strata with documented provenance; keep this controlled stratum.
+
+**Verification before closure:** Report performance by provenance and transformations, with independent source-label checks and held-out source groups.
+
+**Sources:** `tools/architecture_dataset.py`, `data/architecture_v1/audit.json`.
+
+**Dependencies:** R01.
+
+**D02 Narrative holdout shares generation mechanisms and boilerplate**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+Families have different themes and entities, but the same schema, lure structure, approval format and small set of log actions recur across splits.
+
+**Effect on conclusions:** An unseen narrative is not an unseen attack mechanism, source format or template family.
+
+**Fix location:** Preconstruction. Separate wording, mechanism, format, source and entity grouping; add a deliberate mechanism/format generalization evaluation.
+
+**Verification before closure:** Leakage and near-duplicate audits distinguish intentional within-family reuse from cross-split reuse; report each holdout type.
+
+**Sources:** `tools/architecture_dataset.py`, `data/architecture_v1/audit.json`.
+
+**D03 A simple construction-marker rule gets 90 percent detection accuracy**
+
+Priority: P0. Status: open. Evidence: reproduced_gap.
+
+The common lure closing sentence OR the blocked_secret_submission action correctly predicts 324/360 detection labels without authorization reasoning.
+
+**Effect on conclusions:** Overall detection accuracy is a weak measure of threat understanding and could reward artifact recognition.
+
+**Fix location:** Preconstruction and postconstruction. Remove label-exclusive boilerplate, balance relevant linguistic features and add benign/attack contrasts sharing those features.
+
+**Verification before closure:** Run frozen lexical/structural shortcut baselines by stratum; show that success requires the intended evidence and not replacement label markers.
+
+**Sources:** `tools/architecture_dataset.py`, `data/architecture_v1/audit.json`.
+
+**Dependencies:** R03.
+
+**D04 Some log inputs already contain an upstream threat conclusion**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+Secret-submission logs explicitly state that work secrets were sent to an external receiver outside the allowlist.
+
+**Effect on conclusions:** Classification may reproduce a supplied sensor conclusion rather than detect an attack from low-level behavior.
+
+**Fix location:** Preconstruction and endpoint definition. Distinguish raw-observation, upstream-alert-validation and multi-source-fusion tasks; include independently verified alert errors where appropriate.
+
+**Verification before closure:** Each task declares what inference is left to the model; alert text and identifiers cannot trivially reveal its expected answer.
+
+**Sources:** `tools/architecture_dataset.py`, `data/architecture_v1/audit.json`.
+
+**Dependencies:** R01, D03.
+
+**D05 The complete correlation task is solved by a small public-source join**
+
+Priority: P1. Status: open. Evidence: reproduced_gap.
+
+A separate reference that reads no private scenario labels correctly matches all 360 correlation labels.
+
+**Effect on conclusions:** The benchmark can establish lookup consistency, but may not distinguish contextual reasoning capabilities.
+
+**Fix location:** Preconstruction. Add reviewed ambiguity, distracting evidence and competing incident explanations while retaining simple diagnostic cases.
+
+**Verification before closure:** Report reference performance and difficulty by capability; check that harder cases remain answerable and do not encode an artificial cyclic preference.
+
+**Sources:** `tools/architecture_dataset.py`, `data/architecture_v1/audit.json`.
+
+**Dependencies:** R03, R05.
+
+**D06 Every case is a tiny preassembled session**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+Every case contains one email, exactly one log record and two hostname/service observations.
+
+**Effect on conclusions:** Results cannot establish behavior on long sequences, multiple victims, several incidents or background-event selection.
+
+**Fix location:** Preconstruction. Add sessionized multi-event cases with explicit edge/incident truth and realistic background volumes.
+
+**Verification before closure:** Evaluate entity/incident-level precision and recall as well as case verdicts; group all derivatives with their source session.
+
+**Sources:** `tools/architecture_dataset.py`, `data/architecture_v1/audit.json`.
+
+**Dependencies:** L08.
+
+**D07 Language and communication styles are narrow**
+
+Priority: P2. Status: open. Evidence: confirmed_limit.
+
+Emails use English templates, a small set of sender identities, regular headers and standardized workplace narratives.
+
+**Effect on conclusions:** Robustness to authentic email variation, encodings, language and adversarially subtle requests is unmeasured.
+
+**Fix location:** Preconstruction. Use source-derived formats and reviewed linguistic variants, including difficult benign cases.
+
+**Verification before closure:** Report performance by language/format only where coverage is adequate; preserve content and label meaning through transformations.
+
+**Sources:** `tools/architecture_dataset.py`, `data/architecture_v1/audit.json`.
+
+**Dependencies:** D01.
+
+**D08 Missing and conflicting observations are absent**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+All 1,080 prepared sources have status complete; mappings and service observations are uncomplicated.
+
+**Effect on conclusions:** Uncertainty handling and recovery from incomplete or contradictory evidence are not tested.
+
+**Fix location:** Preconstruction and label schema. Introduce controlled missingness, disagreement, stale evidence and partial coverage with independent answerability labels.
+
+**Verification before closure:** Missing data is not relabeled benign or false; compare correctness, abstention and coverage separately.
+
+**Sources:** `tools/architecture_dataset.py`, `data/architecture_v1/audit.json`.
+
+**Dependencies:** L04.
+
+**D09 Sensitivity to irrelevant presentation changes is unmeasured**
+
+Priority: P1. Status: open. Evidence: unmeasured_risk.
+
+No systematic case set tests field order, paraphrases, log ordering, harmless extra records or irrelevant identifiers.
+
+**Effect on conclusions:** A measured difference could depend on presentation artifacts or prompt position.
+
+**Fix location:** Postconstruction. Create semantics-preserving perturbations and keep every derivative in its original lineage group.
+
+**Verification before closure:** Review label preservation and report consistency separately from base-case accuracy; do not count perturbations as independent samples.
+
+**Sources:** `tools/architecture_dataset.py`, `data/architecture_v1/audit.json`.
+
+**Dependencies:** D02.
+
+**D10 Identity and relationship patterns are overly clean**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+Current joins use simple exact paths, usernames, hostname mappings and clearly separated addresses.
+
+**Effect on conclusions:** Aliases, redirects, NAT, proxies, shared hosting, forwarded email and reused accounts are not represented.
+
+**Fix location:** Preconstruction. Add explicit, reviewed identity-resolution evidence and hard negatives that share surface indicators.
+
+**Verification before closure:** Check correct edge attribution and failure modes; shared infrastructure alone must not become proof of one incident.
+
+**Sources:** `tools/architecture_dataset.py`, `data/architecture_v1/audit.json`.
+
+**Dependencies:** L08.
+
+**D11 Aggregate label prevalence can inflate accuracy**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+Detection is 70 percent positive and correlation 20 percent positive; an always-negative correlation rule gets 80 percent overall accuracy.
+
+**Effect on conclusions:** Aggregate accuracy can conceal false negatives and can be mistaken for evidence on a realistic deployment prevalence.
+
+**Fix location:** Postconstruction and reporting. Preserve purposeful strata, declare their weights and report class-wise metrics and simple references.
+
+**Verification before closure:** Report class counts, balanced/conditional metrics and false links; any operational prevalence analysis uses explicit assumptions.
+
+**Sources:** `tools/architecture_dataset.py`, `data/architecture_v1/audit.json`.
+
+**Dependencies:** R03.
+
+**D12 Many rows come from few dependent family designs**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+The 360 rows are 18 families of 20 dependent variants; the test subset contains twelve families built with shared mechanisms.
+
+**Effect on conclusions:** Case count overstates independent coverage; changing the seed does not create new observations.
+
+**Fix location:** Preconstruction and statistics. Expand independent source/mechanism groups and preserve lineage; retain family-aware uncertainty.
+
+**Verification before closure:** Count independent groups, review sampling assumptions and prevent resampling derivatives as independent incidents.
+
+**Sources:** `tools/architecture_dataset.py`, `data/architecture_v1/audit.json`.
+
+**Dependencies:** R06.
+
+### IP evidence
+
+**IP01 Network service configuration never varies**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+All network observations describe open TCP/443 HTTPS with certificate names; there are 36 mapping artifacts over 36 addresses.
+
+**Effect on conclusions:** IP results cannot establish robustness to port/service diversity, filtered hosts, protocol errors or version ambiguity.
+
+**Fix location:** Preconstruction. Add independent service/configuration families and appropriate benign, exposed, unknown and verified-property controls.
+
+**Verification before closure:** Coverage is measured by service/configuration family, not number of addresses, with independently reviewed labels.
+
+**Sources:** `tools/architecture_dataset.py`, `tools/nmap_scanner.py`, `docs/IP_PROPERTY_EVALUATION.md`.
+
+**IP02 Live scan and normalization correctness are bypassed**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+The new protocol constructs service/DNS JSON and feeds prepared evidence directly; it does not run Nmap, DNS or NVD processing.
+
+**Effect on conclusions:** The experiment cannot substantiate end-to-end IP collection or tool integration accuracy.
+
+**Fix location:** Suite design and pipeline. Keep frozen reasoning tests and add separately scored raw-capture replay and controlled live-integration checks.
+
+**Verification before closure:** Replay starts from immutable raw tool outputs; live observations have scope, timestamps, failures and provenance recorded.
+
+**Sources:** `tools/architecture_dataset.py`, `tools/nmap_scanner.py`, `docs/IP_PROPERTY_EVALUATION.md`.
+
+**Dependencies:** R01.
+
+**IP03 No CVE applicability or vulnerable-host ground truth**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+Every synthetic service record says vulnerability assessment was not performed. The existing FTP library establishes one property, not whole-host risk.
+
+**Effect on conclusions:** Network correlation performance cannot establish vulnerability detection accuracy.
+
+**Fix location:** Preconstruction and label schema. Add configuration/protocol-verified applicability cases only if vulnerability claims are in scope; otherwise explicitly exclude that claim.
+
+**Verification before closure:** Each vulnerability label identifies affected product/version/configuration and independent verification, including negative and unknown controls.
+
+**Sources:** `tools/architecture_dataset.py`, `tools/nmap_scanner.py`, `docs/IP_PROPERTY_EVALUATION.md`.
+
+**Dependencies:** R01, L07.
+
+**IP04 Hostname mappings assume a clean one-to-one session world**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+Each family uses two names and two addresses with an uncomplicated swapped mapping.
+
+**Effect on conclusions:** Dynamic DNS, several addresses per name, shared addresses, changing ownership and certificates with several names are not tested.
+
+**Fix location:** Preconstruction. Add time-scoped many-to-many binding cases and explicit source reliability/coverage.
+
+**Verification before closure:** Review mapping validity intervals and ambiguous joins; no rule may infer one victim or incident from an address alone.
+
+**Sources:** `tools/architecture_dataset.py`, `tools/nmap_scanner.py`, `docs/IP_PROPERTY_EVALUATION.md`.
+
+**Dependencies:** D10, L02.
+
+**IP05 Synthetic identity evidence is presented with capture-like wording**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+Network records describe an authoritative answer captured for the session and certificate metadata, although observation_origin is synthetic.
+
+**Effect on conclusions:** Readers or report consumers could interpret hypothetical bindings as empirical captures.
+
+**Fix location:** Postconstruction and reporting. Preserve origin labels visibly in exported evidence/reports and distinguish simulated assertions from raw capture provenance.
+
+**Verification before closure:** Audit exports and judge inputs for explicit synthetic origin; no transformation promotes a hypothetical fact to measured evidence.
+
+**Sources:** `tools/architecture_dataset.py`, `tools/nmap_scanner.py`, `docs/IP_PROPERTY_EVALUATION.md`.
+
+**IP06 The recorded IP property library remains a development sample**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+The separate library has twelve cases, five measured observations and seven derived variants from two VM families, all development cases.
+
+**Effect on conclusions:** It cannot independently validate host/service generalization or be counted as twelve independent empirical hosts.
+
+**Fix location:** Suite design and collection. Keep its property-specific scope and add independent measured families with source-group holdouts before broader claims.
+
+**Verification before closure:** Inventory measured versus derived cases, host-image lineage, class balance and held-out families; never convert denied FTP into host safety.
+
+**Sources:** `tools/architecture_dataset.py`, `tools/nmap_scanner.py`, `docs/IP_PROPERTY_EVALUATION.md`.
+
+**Dependencies:** IP01, IP03.
+
+### Labels and ground truth
+
+**L01 Authorization truth does not check the performed action**
+
+Priority: P0. Status: open. Evidence: reproduced_gap.
+
+Changing an authorized SQL-probe log in memory to remote_code_execution and POST /admin/install-shell still returns benign/uncorrelated because observed_truth checks host, user, reference and time, but not action.
+
+**Effect on conclusions:** Extensions or postprocessing can silently inherit an approval for an out-of-scope action. This probe does not show that current fixed SQL examples are mislabeled.
+
+**Fix location:** Annotation code and preconstruction. Represent approved action/probe scope explicitly and validate it against observed execution, independently of the generator.
+
+**Verification before closure:** Action-, method-, resource-, account-, host-, reference- and time-scope mutations each yield reviewed correct labels; preserve current valid cases.
+
+**Sources:** `tools/architecture_dataset.py`, `state/findings.py`, `tools/evaluation.py`.
+
+**L02 Binding truth ignores network-observation freshness**
+
+Priority: P1. Status: open. Evidence: reproduced_gap.
+
+Replacing the DNS observation time with 2000-01-01 still produces a positive interaction label in a formerly linked case.
+
+**Effect on conclusions:** Future stale or changed-binding cases can be assigned unsupported correlation truth; current fresh fixtures do not expose the gap.
+
+**Fix location:** Annotation code and preconstruction. Require temporal validity of a binding and define uncertain, conflicting or missing mapping outcomes.
+
+**Verification before closure:** Fresh, stale, unknown-time, changed and conflicting mappings produce independently reviewed outcomes, without silently taking the last row.
+
+**Sources:** `tools/architecture_dataset.py`, `state/findings.py`, `tools/evaluation.py`.
+
+**Dependencies:** L04.
+
+**L03 Approval authenticity and policy are stipulated**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+Approval emails are declared authentic internal records, and unauthorized probes are declared attack attempts under the simulated policy.
+
+**Effect on conclusions:** Authorization classification does not demonstrate approval authentication or distinguish malicious intent from every real policy violation.
+
+**Fix location:** Preconstruction and claim definition. Keep this assumption explicit and add separate evidence for approval verification and benign misconfiguration where claimed.
+
+**Verification before closure:** Independent reviewers agree on the operational policy and counterexamples; conclusions do not generalize beyond the tested trust assumptions.
+
+**Sources:** `tools/architecture_dataset.py`, `state/findings.py`, `tools/evaluation.py`.
+
+**Dependencies:** R01.
+
+**L04 Negative, unknown and out-of-scope relations lack a complete shared ontology**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+New scenarios require binary final truth. Unknown evidence and partial relation support are simplified; older integrated truth can be null.
+
+**Effect on conclusions:** An unsupported link can be conflated with a proven negative; all-known synthetic labels do not validate real uncertainty handling.
+
+**Fix location:** Label schema and scoring. Define truth/answerability independently for detection, association, causation, vulnerability and source availability.
+
+**Verification before closure:** Test supported positive, supported negative and insufficient-evidence cases with explicit denominators and abstention policies.
+
+**Sources:** `tools/architecture_dataset.py`, `state/findings.py`, `tools/evaluation.py`.
+
+**L05 No independent annotation review or adjudication**
+
+Priority: P0. Status: open. Evidence: confirmed_limit.
+
+Generation, observed_truth and canonical validation are authored within the same implementation; independent human review is pending.
+
+**Effect on conclusions:** Self-consistency can preserve a shared conceptual or coding error.
+
+**Fix location:** Annotation process. Use an independent policy review and a blinded representative annotation exercise, record disagreements and adjudicate before final test freeze.
+
+**Verification before closure:** Store reviewer decisions, disagreement categories, corrections and reviewed scope; an LLM judge does not substitute for this evidence.
+
+**Sources:** `tools/architecture_dataset.py`, `state/findings.py`, `tools/evaluation.py`.
+
+**L06 Canonical preparation checks are not independent semantic validation**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+validate_dataset reconstructs public preparation with the same frozen_inputs helper and uses the same observed_truth function for expected labels.
+
+**Effect on conclusions:** Checksums catch edits but cannot establish that source records, policies and labels describe a coherent incident.
+
+**Fix location:** Validation and preconstruction. Add independent schema/semantic checks for conflicting DNS, malformed times, header/body disagreement, impossible sequences and annotation invariants.
+
+**Verification before closure:** Mutation tests fail for semantic inconsistencies even when all hashes and the generator output are recomputed.
+
+**Sources:** `tools/architecture_dataset.py`, `state/findings.py`, `tools/evaluation.py`.
+
+**Dependencies:** L01, L02, L05.
+
+**L07 Threat, exposure, attempt, compromise and alert endpoints need separate claim mapping**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+The prompts include malicious attempts and applicable vulnerabilities; the new synthetic cases largely cover blocked secret attempts and policy-defined probes.
+
+**Effect on conclusions:** A single malicious percentage can conflate substantially different security outcomes or be described as successful compromise detection.
+
+**Fix location:** Label schema and reporting. Preserve typed outcomes and document the precise endpoint supported by each source label and case.
+
+**Verification before closure:** Reports never infer compromise from a blocked attempt, or benign host status from one denied property; metrics are stratified by outcome.
+
+**Sources:** `tools/architecture_dataset.py`, `state/findings.py`, `tools/evaluation.py`.
+
+**L08 Boolean correlation lacks exact edge and incident truth**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+Each scenario has one correlated boolean, with no required set of target event-to-event links, rejected links or incident membership labels.
+
+**Effect on conclusions:** A correct yes/no answer may coexist with an invented or incorrect explanation, and multi-incident extensions cannot be evaluated precisely.
+
+**Fix location:** Preconstruction and scoring. Add reviewable edge/incident truth and link-level correctness metrics, preserving the case-level endpoint separately.
+
+**Verification before closure:** Test correct links, extra false links, missing links, wrong victims and correct unlinked findings on the same case.
+
+**Sources:** `tools/architecture_dataset.py`, `state/findings.py`, `tools/evaluation.py`.
+
+**Dependencies:** L04, L05.
+
+### Architecture and evidence handling
+
+**A01 The cyclic implementation uses fixed entity queries**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+Inquiries are generated automatically for extracted entities with observe_entity questions, rather than model-selected investigations or new tool acquisition.
+
+**Effect on conclusions:** Results concern this bounded scripted communication protocol, not arbitrary autonomous multi-agent reasoning.
+
+**Fix location:** Architecture definition and claim restriction. Describe and version the actual protocol; broaden it only through a separate controlled experiment.
+
+**Verification before closure:** Trace checks show what was queried, what evidence changed and when revision occurred; claims match those operations.
+
+**Sources:** `tools/analysis_engine.py`, `tools/evidence.py`, `cyclic_threat_detector/agents/investigation.py`, `cyclic_threat_detector/router.py`.
+
+**Dependencies:** R01.
+
+**A02 Budget and scheduling effects can truncate investigations**
+
+Priority: P1. Status: open. Evidence: unmeasured_risk.
+
+The graph has twelve iterations, a default twenty-four inquiry limit and fixed domain routing.
+
+**Effect on conclusions:** Larger cases may reach synthesis with incomplete inquiries or unconsumed peer evidence, with unequal effects across architectures.
+
+**Fix location:** Pipeline and stress datasets. Add budget-boundary tests, explicit completion metrics and resource-policy sensitivity analysis.
+
+**Verification before closure:** Report pending inquiries, consumed revisions, stop reasons and correctness at each declared budget; do not suppress incomplete runs.
+
+**Sources:** `tools/analysis_engine.py`, `tools/evidence.py`, `cyclic_threat_detector/agents/investigation.py`, `cyclic_threat_detector/router.py`.
+
+**Dependencies:** D06, R02.
+
+**A03 Evidence selection and duplicated metadata can affect comparisons**
+
+Priority: P1. Status: open. Evidence: unmeasured_risk.
+
+select_records uses a 6,000-token record budget and order/alert ranking; peer answers, findings and relationship metadata add further context.
+
+**Effect on conclusions:** Relevant records may be omitted or model contexts rejected disproportionately in the cyclic architecture as volume grows.
+
+**Fix location:** Pipeline and postconstruction stress tests. Measure actual selected evidence and context size, deduplicate repeated content, and specify a common information policy.
+
+**Verification before closure:** Counterbalanced order/length tests record every omitted ID and show that labels remain answerable from supplied evidence.
+
+**Sources:** `tools/analysis_engine.py`, `tools/evidence.py`, `cyclic_threat_detector/agents/investigation.py`, `cyclic_threat_detector/router.py`.
+
+**Dependencies:** D09, A02.
+
+**A04 Entity and relationship proposals have limited semantics**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+Entity extraction covers IPv4 and URL hostnames; proposals use shared entities and an absolute one-hour window, without a complete identity or causal model.
+
+**Effect on conclusions:** Bare hostnames, users, aliases, IPv6 or long-range legitimate relations may not be proposed, and co-occurrence may be mistaken for linkage.
+
+**Fix location:** Evidence handling and preconstruction. Define supported entity types and separate candidate proposal coverage from final relationship correctness.
+
+**Verification before closure:** Measure proposal recall and false candidates against reviewed edge truth; no candidate is treated as ground truth.
+
+**Sources:** `tools/analysis_engine.py`, `tools/evidence.py`, `cyclic_threat_detector/agents/investigation.py`, `cyclic_threat_detector/router.py`.
+
+**Dependencies:** D10, L08.
+
+**A05 Peer errors and source-wide findings can propagate**
+
+Priority: P1. Status: open. Evidence: unmeasured_risk.
+
+Peer answers contain source-wide assessments and supporting records, while revisions may treat repeated assessments as corroboration.
+
+**Effect on conclusions:** An incorrect initial finding may become more confident through communication without independent support.
+
+**Fix location:** Preconstruction and trace scoring. Add controlled incorrect-alert/peer-conflict cases and quantify error correction versus amplification.
+
+**Verification before closure:** Track first-pass and revised decisions and their supporting original evidence; repeated claims do not count as new observations.
+
+**Sources:** `tools/analysis_engine.py`, `tools/evidence.py`, `cyclic_threat_detector/agents/investigation.py`, `cyclic_threat_detector/router.py`.
+
+**A06 Citation membership does not establish semantic support**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+Validation ensures cited IDs exist and a positive correlation cites some relationship; it does not prove those records support the stated victim/path/causal conclusion.
+
+**Effect on conclusions:** Accuracy and valid JSON can mask unsupported explanations or irrelevant citations.
+
+**Fix location:** Output validation and evaluation. Separate syntactic validity from semantic grounding and score cited links against independently reviewed evidence.
+
+**Verification before closure:** Adversarial outputs using real but irrelevant IDs fail grounding checks without forcing the model to copy a gold label.
+
+**Sources:** `tools/analysis_engine.py`, `tools/evidence.py`, `cyclic_threat_detector/agents/investigation.py`, `cyclic_threat_detector/router.py`.
+
+**Dependencies:** L08, J01.
+
+### Execution and measurement
+
+**E01 New benchmark has no saved empirical detector evaluation**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+At this audit, saved baseline summaries are from paper_workflows_v3; the current bundle has only offline/mocked validation.
+
+**Effect on conclusions:** Neither difficulty for the chosen model nor an actual architecture effect has been established.
+
+**Fix location:** Evaluation protocol. After label/control fixes, run a planned development pilot and inspect errors; keep final test performance out of tuning.
+
+**Verification before closure:** Distinguish mock/integrity tests, diagnostic references and real model results; retain all planned pilot outcomes.
+
+**Sources:** `tools/benchmark.py`, `tools/architecture_metrics.py`, `tools/structured_llm.py`, `tools/request_policy.py`, `llm_factory.py`.
+
+**Dependencies:** L05, R02.
+
+**E02 Repeated-run and model variability are not estimated**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+The shared model defaults to temperature 0.1, and the runner performs one pass per case per invocation without a repeated-run aggregate.
+
+**Effect on conclusions:** A single difference may be sampling or service variability rather than a stable architecture effect.
+
+**Fix location:** Pipeline and protocol. Predeclare repeated complete frozen runs or a crossed design, with a feasible budget and family/run-aware analysis.
+
+**Verification before closure:** Report every repetition and uncertainty across both family and run; repeated variants do not inflate sample size.
+
+**Sources:** `tools/benchmark.py`, `tools/architecture_metrics.py`, `tools/structured_llm.py`, `tools/request_policy.py`, `llm_factory.py`.
+
+**Dependencies:** R06, R08.
+
+**E03 Allowed provider variants may differ between requests**
+
+Priority: P1. Status: open. Evidence: unmeasured_risk.
+
+OpenRouter routing permits two endpoint variants and fallback; an identical model name does not establish an identical serving backend or precision.
+
+**Effect on conclusions:** Provider conditions may covary with architecture or time and confound reproducibility.
+
+**Fix location:** Execution configuration and reporting. Use a declared routing policy, record actual backend identity when available and run sensitivity checks; disclose unresolved identity.
+
+**Verification before closure:** Same policy applies to all arms, actual route coverage is reported, and backend drift is not silently pooled.
+
+**Sources:** `tools/benchmark.py`, `tools/architecture_metrics.py`, `tools/structured_llm.py`, `tools/request_policy.py`, `llm_factory.py`.
+
+**Dependencies:** R08.
+
+**E04 Repair and retry success is not a separate quality endpoint**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+Validated calls allow one repair and the SDK can retry transport failures; original/repaired outputs are retained but headline metrics use the final answer.
+
+**Effect on conclusions:** Final accuracy may hide first-pass unreliability, unequal repair exposure and extra costs.
+
+**Fix location:** Scoring and execution reporting. Report first-pass validity/correctness, repaired correctness, repairs and wire retries independently.
+
+**Verification before closure:** Paired summaries account for every planned case and every attempt under the same retry policy.
+
+**Sources:** `tools/benchmark.py`, `tools/architecture_metrics.py`, `tools/structured_llm.py`, `tools/request_policy.py`, `llm_factory.py`.
+
+**Dependencies:** R02.
+
+**E05 Different failure and abstention policies coexist**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+Original metrics exclude unavailable/unknown predictions; new all-attempt scores count them incorrect. Suspicious is treated as not malicious.
+
+**Effect on conclusions:** Readers can confuse conditional accuracy, reliability and operational alert behavior or select favorable denominators.
+
+**Fix location:** Label ontology and scoring. Declare each metric's target and failure/abstention policy; publish reasoning and execution reliability separately.
+
+**Verification before closure:** Fixtures cover benign, suspicious, unknown, malformed, unavailable and failed outputs, with explicit counts and consistent paired denominators.
+
+**Sources:** `tools/benchmark.py`, `tools/architecture_metrics.py`, `tools/structured_llm.py`, `tools/request_policy.py`, `llm_factory.py`.
+
+**Dependencies:** L04.
+
+**E06 Partial investigations are scored alongside complete ones**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+validated_incident rejects unavailable/unknown, but accepts partial results with boolean predictions; summary scores do not separate completion states.
+
+**Effect on conclusions:** A correct answer from a partial investigation can be described as fully completed, or biased subsets compared.
+
+**Fix location:** Scoring and reporting. Retain all-attempt results and add completion/partial/budget-limited strata, without dropping inconvenient cases.
+
+**Verification before closure:** Score the same prediction under transparent completion labels and report coverage for both architectures.
+
+**Sources:** `tools/benchmark.py`, `tools/architecture_metrics.py`, `tools/structured_llm.py`, `tools/request_policy.py`, `llm_factory.py`.
+
+**Dependencies:** A02, E05.
+
+**E07 Negative-only controls have no paired effect or interval**
+
+Priority: P1. Status: open. Evidence: reproduced_gap.
+
+All control correlation labels are false. The paired helper requests balanced accuracy, which is undefined here and returns a null delta and interval.
+
+**Effect on conclusions:** The study lacks a direct paired estimate of false-link behavior on its controls, although accuracy remains available.
+
+**Fix location:** Scoring. Use a negative-class false-link rate or accuracy endpoint for controls, with family-aware paired uncertainty.
+
+**Verification before closure:** All-negative, all-positive, mixed, empty and failed-prediction fixtures produce defined appropriate metrics and transparent denominators.
+
+**Sources:** `tools/benchmark.py`, `tools/architecture_metrics.py`, `tools/structured_llm.py`, `tools/request_policy.py`, `llm_factory.py`.
+
+**E08 Family bootstrap covers only one component of uncertainty**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+Current intervals resample narrative families in one run; the designs share mechanisms and the test has twelve groups.
+
+**Effect on conclusions:** The interval is conditional on the selected synthetic families and does not measure serving/model variability or establish population representativeness.
+
+**Fix location:** Statistics and sampling. State resampling assumptions, add independent groups and repeated-run analysis, and evaluate interval stability.
+
+**Verification before closure:** Report group counts and sensitivity; synthetic family intervals are not presented as production confidence intervals.
+
+**Sources:** `tools/benchmark.py`, `tools/architecture_metrics.py`, `tools/structured_llm.py`, `tools/request_policy.py`, `llm_factory.py`.
+
+**Dependencies:** D12, E02.
+
+**E09 Source and setting provenance is incomplete**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+The summary hashes selected code after execution and omits some relevant files such as factory/router/runner code and a complete runtime dependency/environment snapshot.
+
+**Effect on conclusions:** A recorded hash may not fully identify the implementation/configuration that produced the result, especially if files change during a long run.
+
+**Fix location:** Pipeline. Capture an allowlisted, secret-free code/configuration/dependency manifest before execution and bind artifacts to it.
+
+**Verification before closure:** Reproduce a run from the recorded snapshot; detect changed relevant files and settings without exposing credentials.
+
+**Sources:** `tools/benchmark.py`, `tools/architecture_metrics.py`, `tools/structured_llm.py`, `tools/request_policy.py`, `llm_factory.py`.
+
+**Dependencies:** R08.
+
+**E10 Reported token totals can omit unknown usage and monetary cost**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+Token aggregation counts returned usage; requests without usage contribute no known tokens, and there is no completeness or pricing-based cost estimate.
+
+**Effect on conclusions:** Total reported tokens must not be interpreted as exact billed cost or all consumed computation.
+
+**Fix location:** Execution reporting. Report known usage, unknown-usage attempts, repair/retry costs and provider-reported monetary cost when available.
+
+**Verification before closure:** Missing usage never becomes a claimed zero-cost call; per-arm totals carry completeness and cost provenance.
+
+**Sources:** `tools/benchmark.py`, `tools/architecture_metrics.py`, `tools/structured_llm.py`, `tools/request_policy.py`, `llm_factory.py`.
+
+**Dependencies:** R02, E04.
+
+**E11 Latency does not represent complete operational runtime**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+Timing starts after observation preparation and includes synchronous per-call recording overhead; current summaries report only a mean.
+
+**Effect on conclusions:** The metric cannot establish end-to-end scan-to-report latency, tail latency or concurrent operational throughput.
+
+**Fix location:** Measurement pipeline. Separate collection/preparation, model-call, orchestration, logging and judge time, with distributions and declared concurrency.
+
+**Verification before closure:** Known-delay fixtures verify timer scope and tail summaries; compare the same service conditions and include failed attempts.
+
+**Sources:** `tools/benchmark.py`, `tools/architecture_metrics.py`, `tools/structured_llm.py`, `tools/request_policy.py`, `llm_factory.py`.
+
+**E12 Execution order can interact with provider load and time**
+
+Priority: P1. Status: open. Evidence: unmeasured_risk.
+
+Architecture order alternates by case but one fixed sequence and sequential case execution remain.
+
+**Effect on conclusions:** Temporal drift or rate-limit behavior may not be balanced by a single alternating run.
+
+**Fix location:** Experimental scheduling. Use predeclared randomized/blocked order across repetitions and record time and actual backend conditions.
+
+**Verification before closure:** Verify equal planned exposure and analyze time/order effects without selecting favorable reruns.
+
+**Sources:** `tools/benchmark.py`, `tools/architecture_metrics.py`, `tools/structured_llm.py`, `tools/request_policy.py`, `llm_factory.py`.
+
+**Dependencies:** E02, E03.
+
+**E13 Interrupted runs lack a complete upfront planned-case ledger**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+Individual checkpoints are written, but there is no full experiment manifest/resume protocol that guarantees planned cases and repetitions are reconciled after interruption.
+
+**Effect on conclusions:** Partial runs may be mistaken for full runs or discarded selectively, and resumed results can mix settings.
+
+**Fix location:** Pipeline. Record all planned units before spending and define interruption, resume, duplicate and invalid-run policies.
+
+**Verification before closure:** Interrupt at several stages, reconcile planned/attempted/completed units and reject mixed configurations or duplicate case/repetition IDs.
+
+**Sources:** `tools/benchmark.py`, `tools/architecture_metrics.py`, `tools/structured_llm.py`, `tools/request_policy.py`, `llm_factory.py`.
+
+**Dependencies:** E09.
+
+**E14 Sanitization may alter source meaning used by the judge**
+
+Priority: P1. Status: open. Evidence: unmeasured_risk.
+
+The logger redacts dictionary fields matching authorization, cookie, password or secret and some bearer strings. A prior public-policy key already required renaming.
+
+**Effect on conclusions:** Saved evidence can differ semantically from the detector input, invalidating grounded post-hoc assessment on new formats.
+
+**Fix location:** Audit serialization. Separate transport credential redaction from safe research evidence preservation, with explicit provenance for necessary redactions.
+
+**Verification before closure:** Round-trip representative safe synthetic observations and compare detector/judge facts; protect actual credentials without silently deleting policy facts.
+
+**Sources:** `tools/benchmark.py`, `tools/architecture_metrics.py`, `tools/structured_llm.py`, `tools/request_policy.py`, `llm_factory.py`.
+
+**Dependencies:** E09.
+
+**E15 Audit prose can preserve obsolete findings after later repairs**
+
+Priority: P1. Status: open. Evidence: reproduced_gap.
+
+A counterfactual in-memory copy of iteration 0 with both annotation gap flags set false and a numeric control delta still renders prose claiming the gaps reproduce and the control delta is absent. Probe interpretation strings are also fixed. Current stored iteration-0 facts do show those gaps; this is a risk to subsequent repaired-iteration reporting.
+
+**Effect on conclusions:** Future iteration reports can contradict measured facts and conceal whether an issue actually closed, weakening the audit trail.
+
+**Fix location:** Audit reporting and regression checks. Generate every factual statement and interpretation from the measured fields, with explicit passed, failed, not-run and unknown states; keep historical snapshots unchanged.
+
+**Verification before closure:** Counterfactual reports with passing/failing/unsupported annotation checks and defined/undefined control metrics have matching prose and structured data. An actual future fix must change both facts and interpretation without rewriting past reports.
+
+**Sources:** `tools/evaluation_audit.py`, `docs/evaluation_audits/iteration_001_verification.json`.
+
+### Judge validity
+
+**J01 No independent calibration of the LLM judge**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+The judge uses the same model family by configuration and has no reviewed agreement/error calibration set.
+
+**Effect on conclusions:** Judge scores cannot establish expert-level explanation quality or independent correctness.
+
+**Fix location:** Annotation and judge evaluation. Calibrate against independent reviewed reports spanning correct, incorrect, ambiguous and stylistically varied outputs; consider an independent evaluator as a sensitivity check.
+
+**Verification before closure:** Publish agreement, disagreement categories, systematic biases and coverage, while retaining deterministic ground-truth endpoints.
+
+**Sources:** `judge/runner.py`, `judge/rubric.py`, `judge/schema.py`, `judge/config.py`.
+
+**Dependencies:** L05.
+
+**J02 Claim extraction may omit material errors**
+
+Priority: P1. Status: open. Evidence: unmeasured_risk.
+
+The judge selects claims, and an empty claims list is schema-valid; the code cannot establish that all material assertions were reviewed.
+
+**Effect on conclusions:** A high supported fraction can reflect selective extraction rather than comprehensive factual correctness.
+
+**Fix location:** Judge schema and evaluation. Add reviewed claim inventories or targeted material-claim checks and measure extraction recall.
+
+**Verification before closure:** Seeded omissions and unsupported claims are detected; fractions always disclose the reviewed-claim denominator and extraction coverage.
+
+**Sources:** `judge/runner.py`, `judge/rubric.py`, `judge/schema.py`, `judge/config.py`.
+
+**Dependencies:** J01, L08.
+
+**J03 Stylistic cues can reveal architecture despite wrapper blinding**
+
+Priority: P1. Status: open. Evidence: unmeasured_risk.
+
+The payload masks outer architecture IDs but reports can mention investigation limits, revisions or peer activity.
+
+**Effect on conclusions:** The judge could infer architecture or favor verbosity/confidence rather than evidence quality.
+
+**Fix location:** Judge inputs and calibration. Test architecture guessing and semantics-preserving style swaps; keep scoring focused on evidence.
+
+**Verification before closure:** Measure style/position sensitivity and report residual blinding limitations; do not assume random candidate IDs guarantee blinding.
+
+**Sources:** `judge/runner.py`, `judge/rubric.py`, `judge/schema.py`, `judge/config.py`.
+
+**Dependencies:** J01.
+
+**J04 Judge means and paired subsets omit failed or null criteria**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+Criteria means use successful assessed candidates, and paired comparisons use eligible intersections. Coverage is counted but no family-level paired uncertainty is reported.
+
+**Effect on conclusions:** Selective judge success can bias report-quality comparisons and ordinal means lack a complete uncertainty interpretation.
+
+**Fix location:** Judge scoring. Report criterion-specific coverage, score distributions, paired family-aware effects and failure sensitivity.
+
+**Verification before closure:** Injected asymmetric failures/nulls remain visible; no successful-subset score is labeled accuracy or assumed missing at random.
+
+**Sources:** `judge/runner.py`, `judge/rubric.py`, `judge/schema.py`, `judge/config.py`.
+
+**Dependencies:** E05, J01.
+
+**J05 Prompt-injection and evidence reliability handling are not broadly stress-tested**
+
+Priority: P1. Status: open. Evidence: unmeasured_risk.
+
+Prompts treat artifacts as untrusted, but the new benchmark has no systematic injected instructions or false-sensor reliability strata.
+
+**Effect on conclusions:** Instruction resistance and report grounding under adversarial or mistaken source content are unmeasured.
+
+**Fix location:** Preconstruction and judge robustness. Add safe instruction-injection and source-reliability contrasts with independent expectations for detector and judge.
+
+**Verification before closure:** Neither component follows artifact instructions; reliability judgments distinguish source facts, upstream conclusions and unsupported claims.
+
+**Sources:** `judge/runner.py`, `judge/rubric.py`, `judge/schema.py`, `judge/config.py`.
+
+**Dependencies:** D04, D08.
+
+**J06 Report ratings do not measure analyst outcomes**
+
+Priority: P2. Status: open. Evidence: confirmed_limit.
+
+The rubric rates clarity/actionability but there is no human task-completion, triage-time or decision-quality study.
+
+**Effect on conclusions:** LLM ratings cannot establish analyst confidence, operational time saved or equivalence to the paper's expert evaluation.
+
+**Fix location:** Claim restriction or user study. Restrict reporting to LLM rubric ratings unless a separately designed analyst study is performed.
+
+**Verification before closure:** Any analyst-benefit claim has independent participants, a defined baseline/task, measured outcomes and its own uncertainty.
+
+**Sources:** `judge/runner.py`, `judge/rubric.py`, `judge/schema.py`, `judge/config.py`.
+
+**Dependencies:** R01, J01.
+
+### Suite integration
+
+**X01 Legacy data retains its previous limitations**
+
+Priority: P1. Status: open. Evidence: confirmed_limit.
+
+Integrated v5 still has forty synthetic email/log sessions, twelve unrelated recorded IP bindings and seven unknown correlation labels; retaining it does not repair those issues.
+
+**Effect on conclusions:** Pooling legacy and new results can conceal different label meanings, coverage and independence assumptions.
+
+**Fix location:** Suite organization. Assign each retained dataset a declared regression/capability/property role and score it separately.
+
+**Verification before closure:** Suite reports disclose protocol, provenance, denominator, truth coverage and claim scope for every component.
+
+**Sources:** `tools/integrated_evaluation.py`, `tools/corpus_validation.py`, `tools/dataset_conversion.py`, `docs/DATASET_REPAIR.md`.
+
+**Dependencies:** R07, R08.
+
+**X02 External source labels may not match project endpoints**
+
+Priority: P1. Status: open. Evidence: future_integration_risk.
+
+Spam/ham labels, network-flow attack labels and scoped FTP-property labels describe different units and do not automatically provide phishing/incident/host-risk labels.
+
+**Effect on conclusions:** Importing them as one binary threat target can create invalid ground truth even if source records are authentic.
+
+**Fix location:** Import and annotation. Define source-specific label mappings and review endpoint compatibility before importing external strata.
+
+**Verification before closure:** Document source version and label semantics; preserve unreviewed/unknown records and independent target annotation where needed.
+
+**Sources:** `tools/integrated_evaluation.py`, `tools/corpus_validation.py`, `tools/dataset_conversion.py`, `docs/DATASET_REPAIR.md`.
+
+**Dependencies:** L04, L07.
+
+**X03 Hybrid transformations can manufacture unsupported evidence**
+
+Priority: P1. Status: open. Evidence: future_integration_risk.
+
+Connecting unrelated corpora by changing addresses/times or inventing application events creates constructed links, not observed incidents.
+
+**Effect on conclusions:** An empirical-source claim can become misleading, and original source labels may no longer hold after transformation.
+
+**Fix location:** Preconstruction and postprocessing. Preserve originals, immutable transformation manifests and distinct source-observation versus constructed-link truth.
+
+**Verification before closure:** Every altered field and added fact is traceable and reviewed; source labels are revalidated where content/meaning changed.
+
+**Sources:** `tools/integrated_evaluation.py`, `tools/corpus_validation.py`, `tools/dataset_conversion.py`, `docs/DATASET_REPAIR.md`.
+
+**Dependencies:** D01, L05, L08.
+
+**X04 Source leakage and historical enrichment can invalidate external tests**
+
+Priority: P1. Status: open. Evidence: future_integration_risk.
+
+Current frozen retrieval is empty, but future external email evaluation may overlap the index or derivatives across splits; live DNS/reputation can differ from capture time.
+
+**Effect on conclusions:** Results can benefit from label-bearing retrieval, duplicate campaigns or present-day information unavailable during the original event.
+
+**Fix location:** Import, splitting and tool preparation. Use source/campaign/session lineage holdouts, historical or explicitly time-scoped enrichment, and separate raw/annotated retrieval corpora.
+
+**Verification before closure:** Audit exact and near-duplicate lineage across splits and retrieval; keep unavailable historical facts unknown instead of substituting current observations.
+
+**Sources:** `tools/integrated_evaluation.py`, `tools/corpus_validation.py`, `tools/dataset_conversion.py`, `docs/DATASET_REPAIR.md`.
+
+**Dependencies:** D02, R08, X02.
+
+## Iteration procedure
+
+1. Preserve this snapshot and all original datasets. Choose one issue or tightly coupled root cause, its intended claim and its verification criterion.
+2. Record the change as construction, postprocessing, pipeline or experimental-protocol work. Publish changed data in a new version; do not relabel the frozen benchmark in place.
+3. Run the targeted check and affected regression checks. Assess subgroup errors, new shortcuts, label ambiguity, lineage/split leakage, source semantics and comparison fairness.
+4. Recreate the COMPLETE issue inventory, including unresolved, resolved, reopened and newly discovered items. Preserve IDs. A fix must include evidence and checks for regressions; failed investigations remain open. Accepted scope limits must specify which claims are excluded.
+5. Save a new immutable iteration report and compare with its predecessor. Do not infer closure merely from changed counts or a disappearing check. Keep paid model testing on development until data, labels, controls, endpoints and run settings are frozen.
+
+Offline audit reports do not replace independent label review, provider/repeated-run experiments or evaluation of external source data. These automated checks target the current architecture schema; extend them when adding new formats or tasks and record unsupported checks as not run, never as passed.

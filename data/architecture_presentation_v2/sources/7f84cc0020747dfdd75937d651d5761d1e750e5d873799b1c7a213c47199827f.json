@@ -1,0 +1,116 @@
+[
+  {
+    "address": "198.51.100.54",
+    "binding_valid_from": "2026-09-14T08:55:00Z",
+    "binding_valid_until": "2026-09-14T10:00:00Z",
+    "dns_name": "equipment-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://equipment-services.example",
+    "service": {
+      "certificate_dns_names": [
+        "equipment-services.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-14T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.54",
+    "binding_valid_from": "2026-08-15T08:55:00Z",
+    "binding_valid_until": "2026-08-15T10:00:00Z",
+    "dns_name": "equipment-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://equipment-services.example",
+    "service": {
+      "certificate_dns_names": [
+        "equipment-services.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-08-15T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.53",
+    "binding_valid_from": "2026-09-07T08:55:00Z",
+    "binding_valid_until": "2026-09-07T10:00:00Z",
+    "dns_name": "equipment-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://equipment-services.example",
+    "service": {
+      "certificate_dns_names": [
+        "equipment-services.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-07T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.54",
+    "binding_valid_from": "2026-09-07T08:55:00Z",
+    "binding_valid_until": "2026-09-07T10:00:00Z",
+    "dns_name": "equipment-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://equipment-documents.example",
+    "service": {
+      "certificate_dns_names": [
+        "equipment-documents.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-07T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.53",
+    "binding_valid_from": "2026-09-14T08:55:00Z",
+    "binding_valid_until": "2026-09-14T10:00:00Z",
+    "dns_name": "equipment-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://equipment-documents.example",
+    "service": {
+      "certificate_dns_names": [
+        "equipment-documents.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-14T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.53",
+    "binding_valid_from": "2026-08-15T08:55:00Z",
+    "binding_valid_until": "2026-08-15T10:00:00Z",
+    "dns_name": "equipment-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://equipment-documents.example",
+    "service": {
+      "certificate_dns_names": [
+        "equipment-documents.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-08-15T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  }
+]

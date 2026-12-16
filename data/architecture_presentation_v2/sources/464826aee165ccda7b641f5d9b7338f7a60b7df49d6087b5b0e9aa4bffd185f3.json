@@ -1,0 +1,116 @@
+[
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-09-10T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "access-documents.example"
+      ]
+    },
+    "https_endpoint": "https://access-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "access-documents.example",
+    "binding_valid_until": "2026-09-10T10:00:00Z",
+    "binding_valid_from": "2026-09-10T08:55:00Z",
+    "address": "198.51.100.65"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-09-17T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "access-services.example"
+      ]
+    },
+    "https_endpoint": "https://access-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "access-services.example",
+    "binding_valid_until": "2026-09-17T10:00:00Z",
+    "binding_valid_from": "2026-09-17T08:55:00Z",
+    "address": "198.51.100.65"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-09-10T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "access-services.example"
+      ]
+    },
+    "https_endpoint": "https://access-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "access-services.example",
+    "binding_valid_until": "2026-09-10T10:00:00Z",
+    "binding_valid_from": "2026-09-10T08:55:00Z",
+    "address": "198.51.100.66"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-18T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "access-documents.example"
+      ]
+    },
+    "https_endpoint": "https://access-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "access-documents.example",
+    "binding_valid_until": "2026-08-18T10:00:00Z",
+    "binding_valid_from": "2026-08-18T08:55:00Z",
+    "address": "198.51.100.66"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-18T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "access-services.example"
+      ]
+    },
+    "https_endpoint": "https://access-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "access-services.example",
+    "binding_valid_until": "2026-08-18T10:00:00Z",
+    "binding_valid_from": "2026-08-18T08:55:00Z",
+    "address": "198.51.100.65"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-09-17T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "access-documents.example"
+      ]
+    },
+    "https_endpoint": "https://access-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "access-documents.example",
+    "binding_valid_until": "2026-09-17T10:00:00Z",
+    "binding_valid_from": "2026-09-17T08:55:00Z",
+    "address": "198.51.100.66"
+  }
+]

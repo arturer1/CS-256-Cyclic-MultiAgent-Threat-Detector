@@ -1,0 +1,20 @@
+[
+  {
+    "address": "198.51.100.25",
+    "binding_valid_from": "2026-10-05T09:55:00Z",
+    "binding_valid_until": "2026-10-05T12:00:00Z",
+    "dns_name": "wellness-35ea350b77-0.example",
+    "https_endpoint": "https://wellness-35ea350b77-0.example",
+    "record_type": "address_binding",
+    "timestamp": "2026-10-05T09:59:00Z"
+  },
+  {
+    "address": "198.51.100.24",
+    "binding_valid_from": "2026-10-05T09:55:00Z",
+    "binding_valid_until": "2026-10-05T12:00:00Z",
+    "dns_name": "wellness-35ea350b77-1.example",
+    "https_endpoint": "https://wellness-35ea350b77-1.example",
+    "record_type": "address_binding",
+    "timestamp": "2026-10-05T09:59:00Z"
+  }
+]

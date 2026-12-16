@@ -1,0 +1,20 @@
+[
+  {
+    "address": "198.51.100.18",
+    "binding_valid_from": "2026-10-02T09:55:00Z",
+    "binding_valid_until": "2026-10-02T12:00:00Z",
+    "dns_name": "library-f9455025c3-0.example",
+    "https_endpoint": "https://library-f9455025c3-0.example",
+    "record_type": "address_binding",
+    "timestamp": "2026-10-02T09:59:00Z"
+  },
+  {
+    "address": "198.51.100.19",
+    "binding_valid_from": "2026-10-02T09:55:00Z",
+    "binding_valid_until": "2026-10-02T12:00:00Z",
+    "dns_name": "library-f9455025c3-1.example",
+    "https_endpoint": "https://library-f9455025c3-1.example",
+    "record_type": "address_binding",
+    "timestamp": "2026-10-02T09:59:00Z"
+  }
+]

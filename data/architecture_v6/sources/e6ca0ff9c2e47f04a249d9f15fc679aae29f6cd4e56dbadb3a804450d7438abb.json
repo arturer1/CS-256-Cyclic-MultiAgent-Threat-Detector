@@ -1,0 +1,17 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.29",
+    "method": "POST",
+    "path": "/workspace/procurement/review",
+    "request": "POST /workspace/procurement/review",
+    "response_status": 403,
+    "source_ip": "192.0.2.17",
+    "submitted_fields": [
+      "backup_code",
+      "password"
+    ],
+    "timestamp": "2026-09-08T09:02:00Z",
+    "user_id": "other7"
+  }
+]

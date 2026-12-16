@@ -1,6 +1,17 @@
 # Environments and Secrets
 .env
+.env.*
+!.env.example
+.envrc
+.secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+.ssh/
 .venv
+.venv*/
 env/
 venv/
 ENV/
@@ -19,45 +30,168 @@ lib64/
 *.egg-info/
 .installed.cfg
 *.egg
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage*
+htmlcov/
+/tmp/
+/.cache/
+/.codex/
+/.agents/
+/AGENTS.md
 
 # Datasets and Local Databases
-data/
+# Keep local collections, previous versions and newly generated datasets private.
+# Two final synthetic panels, four regression components and the exact v6
+# parent needed to rebuild the uncertainty fixture are shared.
+/data/*
+!/data/architecture_v6/
+!/data/architecture_v7/
+!/data/architecture_configuration_v2/
+!/data/architecture_mechanism_v1/
+!/data/architecture_renderer_v1/
+!/data/architecture_uncertainty_v1/
+!/data/architecture_presentation_v2/
+/data/architecture_*/*
+!/data/architecture_*/tasks.json
+!/data/architecture_*/tasks.manifest.json
+!/data/architecture_*/links_v1.json
+!/data/architecture_uncertainty_v1/links_v2.json
+!/data/architecture_renderer_v1/links_v3.json
+!/data/architecture_mechanism_v1/links_v3.json
+!/data/architecture_*/inputs/
+!/data/architecture_*/sources/
+/data/architecture_*/*/*
+!/data/architecture_*/inputs/*.json
+!/data/architecture_*/sources/*.json
+!/data/architecture_*/sources/*.txt
+!/data/architecture_presentation_v2/parent/
+!/data/architecture_presentation_v2/parent/tasks.json
+!/data/architecture_presentation_v2/parent/tasks.manifest.json
+!/data/architecture_presentation_v2/parent/inputs/
+!/data/architecture_presentation_v2/parent/sources/
+/data/architecture_presentation_v2/parent/*/*
+!/data/architecture_presentation_v2/parent/inputs/*.json
+!/data/architecture_presentation_v2/parent/sources/*.json
 datasets/
 *.pcap
+*.pcapng
+*.sqlite*
+*.db
 spamassassin_corpus/
 cic_ids_2017/
 synthetic_phishing/
 
-#Data Conversion scripts
-build_evaluation_tasks.py
-build_faiss_index.py
+# Local data conversion helpers
+check_models.py
 check_model.py
-convert_ceas.py
-convert_enron.py
 convert_nazario.py
-evaluate_baselines.py
-evaluate_pipeline.py
-evaluation_results.csv
 generate_synthetic_emails.py
 parse_cic_ids.py
-metrics_tracker.py
-check_models.py
+/lab/
+/capture_ip_observation.py
+/convert_ceas.py
+/convert_enron.py
+/build_ip_property_tasks.py
+/build_integrated_tasks.py
+/build_faiss_index.py
+/evaluate_ip_properties.py
+
+# Local diagnostics and administrative entry points for previous studies.
+/audit_evaluation.py
+/audit_generalization.py
+/inspect_source_extension.py
+/report_advice_sensitivity.py
+/report_budget_sensitivity.py
+/report_dataset_coverage.py
+/report_suite.py
+/write_evaluation_status.py
+/prepare_annotation_review.py
+/plan_evaluation_precision.py
+
+# Tests that require the private lab, unshipped legacy corpora or archive.
+/tests/test_ip_library.py
+/tests/test_suite_inventory.py
+/tests/test_evaluation_suites.py
+/tests/test_evaluation_audit.py
+/tests/test_evaluation_plan.py
+/tests/test_budget_reports.py
+/tests/test_workflow_scope.py
+/tests/test_advice_capacity.py
+/tests/test_competition_dataset.py
+/tests/test_link_evaluation.py
+/tests/test_raw_observation_dataset.py
+/tests/test_semantic_validation.py
+/tests/test_wording_dataset.py
+
+# Generated evaluation artifacts
+*_results*.csv
+*.failures.json
 
 # Vector Stores / FAISS Indexes
 faiss_index/
+faiss_index_legacy_backup/
 *.index
 *.faiss
 
-# System Logs and Agent Outputs
+# System logs, private run ledgers, billing records and raw model transcripts.
 logs/
-reports/
+/reports/*
+!/reports/iteration_091_two_study_results_001.md
+!/reports/iteration_091_controlled_analysis_001.json
+!/reports/iteration_091_configuration_analysis_001.json
+!/reports/iteration_096_judge_development_report_001.md
 *.log
+
+# Selected published methods. Retain the full historical audit workspace locally.
+/docs/*
+!/docs/EVALUATION_PLAN.json
+# Reviewed publication copies only. Original audit records stay local.
+!/docs/audit-history/
+/docs/audit-history/*
+!/docs/audit-history/README.md
+!/docs/audit-history/EXPERIMENTAL_CLOSEOUT.md
+!/docs/audit-history/issue_register_096.json
+!/docs/audit-history/iterations/
+/docs/audit-history/iterations/*
+!/docs/audit-history/iterations/iteration_0[0-8][0-9].md
+!/docs/audit-history/iterations/iteration_09[0-6].md
+!/docs/source_extensions/
+/docs/source_extensions/*
+!/docs/source_extensions/expansion_v1.json
+!/docs/configuration_studies/
+/docs/configuration_studies/*
+!/docs/configuration_studies/configuration_grid_v2.json
+!/docs/SEPARATE_SEMANTIC_CHECKER.md
+!/docs/REPEATED_STUDY_ANALYSIS.md
+!/docs/BOUNDED_COMMUNICATION_PROTOCOL.md
+!/docs/FAILURE_AND_DENOMINATOR_POLICY.md
+!/docs/EVIDENCE_ACCESS_POLICY.md
+!/docs/RESOURCE_USAGE.md
+
+# Working notes, writing aids and submission review. Keep paper/final-report.pdf trackable.
+/README.local.md
+/GITHUB_REVIEW.local.md
+/CS256_RELATED_WORK_REFERENCES.txt
+/CS256_Related_Work.*
+/FINAL_REPORT_OUTLINE*
+/figures/
+/paper/*
+!/paper/final-report.pdf
+/submission/results/*
+!/submission/results/controlled.csv
+!/submission/results/configuration.csv
+!/submission/results/controlled.json
+!/submission/results/configuration.json
 
 # IDEs / Editor configurations
 .vscode/
 .idea/
 *.swp
 *.swo
+Thumbs.db
+.DS_Store
 
 # Jupyter Notebooks (if used for dataset exploration)
 .ipynb_checkpoints

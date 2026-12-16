@@ -1,0 +1,116 @@
+[
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-09-02T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "roster-services.example"
+      ]
+    },
+    "https_endpoint": "https://roster-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "roster-services.example",
+    "binding_valid_until": "2026-09-02T10:00:00Z",
+    "binding_valid_from": "2026-09-02T08:55:00Z",
+    "address": "198.51.100.6"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-26T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "roster-documents.example"
+      ]
+    },
+    "https_endpoint": "https://roster-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "roster-documents.example",
+    "binding_valid_until": "2026-08-26T10:00:00Z",
+    "binding_valid_from": "2026-08-26T08:55:00Z",
+    "address": "198.51.100.6"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-03T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "roster-services.example"
+      ]
+    },
+    "https_endpoint": "https://roster-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "roster-services.example",
+    "binding_valid_until": "2026-08-03T10:00:00Z",
+    "binding_valid_from": "2026-08-03T08:55:00Z",
+    "address": "198.51.100.6"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-03T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "roster-documents.example"
+      ]
+    },
+    "https_endpoint": "https://roster-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "roster-documents.example",
+    "binding_valid_until": "2026-08-03T10:00:00Z",
+    "binding_valid_from": "2026-08-03T08:55:00Z",
+    "address": "198.51.100.5"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-26T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "roster-services.example"
+      ]
+    },
+    "https_endpoint": "https://roster-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "roster-services.example",
+    "binding_valid_until": "2026-08-26T10:00:00Z",
+    "binding_valid_from": "2026-08-26T08:55:00Z",
+    "address": "198.51.100.5"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-09-02T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "roster-documents.example"
+      ]
+    },
+    "https_endpoint": "https://roster-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "roster-documents.example",
+    "binding_valid_until": "2026-09-02T10:00:00Z",
+    "binding_valid_from": "2026-09-02T08:55:00Z",
+    "address": "198.51.100.5"
+  }
+]

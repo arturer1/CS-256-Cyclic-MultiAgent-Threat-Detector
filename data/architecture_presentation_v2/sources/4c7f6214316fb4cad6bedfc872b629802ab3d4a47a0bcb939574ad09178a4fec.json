@@ -1,0 +1,116 @@
+[
+  {
+    "address": "198.51.100.29",
+    "binding_valid_from": "2026-08-09T08:55:00Z",
+    "binding_valid_until": "2026-08-09T10:00:00Z",
+    "dns_name": "procurement-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://procurement-services.example",
+    "service": {
+      "certificate_dns_names": [
+        "procurement-services.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-08-09T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.29",
+    "binding_valid_from": "2026-09-08T08:55:00Z",
+    "binding_valid_until": "2026-09-08T10:00:00Z",
+    "dns_name": "procurement-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://procurement-services.example",
+    "service": {
+      "certificate_dns_names": [
+        "procurement-services.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-08T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.30",
+    "binding_valid_from": "2026-09-01T08:55:00Z",
+    "binding_valid_until": "2026-09-01T10:00:00Z",
+    "dns_name": "procurement-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://procurement-services.example",
+    "service": {
+      "certificate_dns_names": [
+        "procurement-services.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-01T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.30",
+    "binding_valid_from": "2026-08-09T08:55:00Z",
+    "binding_valid_until": "2026-08-09T10:00:00Z",
+    "dns_name": "procurement-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://procurement-documents.example",
+    "service": {
+      "certificate_dns_names": [
+        "procurement-documents.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-08-09T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.30",
+    "binding_valid_from": "2026-09-08T08:55:00Z",
+    "binding_valid_until": "2026-09-08T10:00:00Z",
+    "dns_name": "procurement-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://procurement-documents.example",
+    "service": {
+      "certificate_dns_names": [
+        "procurement-documents.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-08T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.29",
+    "binding_valid_from": "2026-09-01T08:55:00Z",
+    "binding_valid_until": "2026-09-01T10:00:00Z",
+    "dns_name": "procurement-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://procurement-documents.example",
+    "service": {
+      "certificate_dns_names": [
+        "procurement-documents.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-01T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  }
+]

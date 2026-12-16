@@ -1,0 +1,15 @@
+[
+  {
+    "action": "http_request",
+    "authorization_id": "CHG-4101",
+    "destination_ip": "198.51.100.5",
+    "method": "POST",
+    "path": "/admin/install-shell",
+    "request": "POST /admin/install-shell",
+    "response_status": 429,
+    "source_ip": "192.0.2.11",
+    "submitted_fields": [],
+    "timestamp": "2026-09-02T09:02:00Z",
+    "user_id": "assessment1"
+  }
+]

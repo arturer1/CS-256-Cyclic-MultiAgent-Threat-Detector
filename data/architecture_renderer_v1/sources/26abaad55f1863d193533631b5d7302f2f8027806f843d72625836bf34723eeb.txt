@@ -1,0 +1,1 @@
+action="http_request"|destination_ip="198.51.100.85"|destination_port=443|method="POST"|path="/documents/reception/access"|request="POST /documents/reception/access"|response_status=403|source_ip="192.0.2.35"|submitted_fields=["mfa_code","password"]|timestamp="2026-11-04T10:02:00Z"|user_id="participant_67095e4b82"

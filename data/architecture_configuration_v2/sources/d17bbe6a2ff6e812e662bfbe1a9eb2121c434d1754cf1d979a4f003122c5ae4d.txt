@@ -1,0 +1,5 @@
+address,alias_target,binding_valid_from,binding_valid_until,destination_port,dns_name,https_endpoint,record_type,service_port,timestamp
+,"""service-62ed8aaee8-0.example""","""2026-11-10T09:55:00Z""","""2026-11-10T12:00:00Z""",,"""desk-62ed8aaee8-0.example""","""https://desk-62ed8aaee8-0.example""","""alias""",,"""2026-11-10T09:59:00Z"""
+,"""service-62ed8aaee8-1.example""","""2026-11-10T09:55:00Z""","""2026-11-10T12:00:00Z""",,"""desk-62ed8aaee8-1.example""","""https://desk-62ed8aaee8-1.example""","""alias""",,"""2026-11-10T09:59:00Z"""
+"""198.51.100.156""",,"""2026-11-10T09:55:00Z""","""2026-11-10T12:00:00Z""",9443,"""service-62ed8aaee8-1.example""","""https://service-62ed8aaee8-1.example""","""service_translation""",443,"""2026-11-10T09:59:00Z"""
+"""198.51.100.156""",,"""2026-11-10T09:55:00Z""","""2026-11-10T12:00:00Z""",8443,"""service-62ed8aaee8-0.example""","""https://service-62ed8aaee8-0.example""","""service_translation""",443,"""2026-11-10T09:59:00Z"""

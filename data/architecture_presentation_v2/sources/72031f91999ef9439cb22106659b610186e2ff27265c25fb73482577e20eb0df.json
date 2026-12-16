@@ -1,0 +1,116 @@
+[
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-09-01T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "payroll-services.example"
+      ]
+    },
+    "https_endpoint": "https://payroll-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "payroll-services.example",
+    "binding_valid_until": "2026-09-01T10:00:00Z",
+    "binding_valid_from": "2026-09-01T08:55:00Z",
+    "address": "198.51.100.2"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-25T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "payroll-services.example"
+      ]
+    },
+    "https_endpoint": "https://payroll-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "payroll-services.example",
+    "binding_valid_until": "2026-08-25T10:00:00Z",
+    "binding_valid_from": "2026-08-25T08:55:00Z",
+    "address": "198.51.100.1"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-25T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "payroll-documents.example"
+      ]
+    },
+    "https_endpoint": "https://payroll-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "payroll-documents.example",
+    "binding_valid_until": "2026-08-25T10:00:00Z",
+    "binding_valid_from": "2026-08-25T08:55:00Z",
+    "address": "198.51.100.2"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-09-01T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "payroll-documents.example"
+      ]
+    },
+    "https_endpoint": "https://payroll-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "payroll-documents.example",
+    "binding_valid_until": "2026-09-01T10:00:00Z",
+    "binding_valid_from": "2026-09-01T08:55:00Z",
+    "address": "198.51.100.1"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-02T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "payroll-services.example"
+      ]
+    },
+    "https_endpoint": "https://payroll-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "payroll-services.example",
+    "binding_valid_until": "2026-08-02T10:00:00Z",
+    "binding_valid_from": "2026-08-02T08:55:00Z",
+    "address": "198.51.100.2"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-02T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "payroll-documents.example"
+      ]
+    },
+    "https_endpoint": "https://payroll-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "payroll-documents.example",
+    "binding_valid_until": "2026-08-02T10:00:00Z",
+    "binding_valid_from": "2026-08-02T08:55:00Z",
+    "address": "198.51.100.1"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.34",
+    "method": "POST",
+    "path": "/workspace/training/review",
+    "request": "POST /workspace/training/review",
+    "response_status": 403,
+    "source_ip": "192.0.2.18",
+    "submitted_fields": [
+      "session_export"
+    ],
+    "timestamp": "2026-09-09T09:02:00Z",
+    "user_id": "employee39"
+  }
+]

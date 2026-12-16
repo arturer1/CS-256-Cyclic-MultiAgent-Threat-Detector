@@ -1,0 +1,24 @@
+{
+  "version": "configuration_grid_v2",
+  "dataset_id": "DS_CONFIGURATION",
+  "factors": {
+    "identity_structure": ["direct", "deep_alias", "shared_gateway", "alias_translation", "historical_reassignment", "replicated_bindings"],
+    "native_formats": ["json_array", "pipe_key_json_value", "csv_json_cells"],
+    "log_records": [1, 8]
+  },
+  "cells": 36,
+  "contrasts_per_cell_instance": 8,
+  "instances_per_cell": 3,
+  "cases": 864,
+  "session_groups": 108,
+  "selection": "Complete prespecified configuration grid in every split. No model-outcome-driven case selection or architecture-specific inputs.",
+  "split": "Development, validation and test EACH contain all 36 cells and 288 cases. Every cell has a separate session identity, source records and ancestry in each split. Conditions and grammar are deliberately shared; this is not unseen-factor generalization.",
+  "endpoint": "Within each scored split, average positive/negative all-attempt correctness within each cell, then weight all 36 cells equally. Cyclic minus independent revision is the communication contrast.",
+  "analysis": "Separate component and cell/topology/format/load results, retaining all failures and abstentions. Run variability and cell sensitivity are conditional on the stated grid; no independent-incident population inference or pooled component score.",
+  "scope": "Association under the explicit synthetic credential-threat policy across the named configurations. Activity labels are all positive, so balanced detection is not assessed.",
+  "independent_incident_sample_size": null,
+  "expert_validity_established": false,
+  "excluded_claims": ["deployment accuracy", "unseen attacks", "independent expert validity", "multi-agent necessity", "host safety", "CVE applicability", "live collection accuracy", "analyst benefit"],
+  "superseded_draft": "Configuration v1 had only 12 of the 36 cells per split. It is retained and not pooled or silently replaced. Revision followed offline design review before any model evaluation.",
+  "paid_execution_authorized": false
+}

@@ -1,0 +1,11 @@
+# Versions present during offline regression verification, Python 3.14 on Windows.
+# Optional: pip install -r requirements.txt -c constraints-tested.txt
+langgraph==1.2.12
+langchain==1.4.2
+langchain-core==1.7.3
+langchain-community==0.4.2
+langchain-openai==1.7.3
+sentence-transformers==6.1.0
+tiktoken==0.14.0
+faiss-cpu==1.15.1
+pydantic==2.13.5

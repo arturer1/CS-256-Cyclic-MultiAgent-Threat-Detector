@@ -1,0 +1,3 @@
+address,binding_valid_from,binding_valid_until,destination_port,dns_name,https_endpoint,record_type,service_port,timestamp
+"""198.51.100.116""","""2026-10-21T09:55:00Z""","""2026-10-21T12:00:00Z""",9443,"""desk-d15f4bbb11-1.example""","""https://desk-d15f4bbb11-1.example""","""service_translation""",443,"""2026-10-21T09:59:00Z"""
+"""198.51.100.116""","""2026-10-21T09:55:00Z""","""2026-10-21T12:00:00Z""",8443,"""desk-d15f4bbb11-0.example""","""https://desk-d15f4bbb11-0.example""","""service_translation""",443,"""2026-10-21T09:59:00Z"""

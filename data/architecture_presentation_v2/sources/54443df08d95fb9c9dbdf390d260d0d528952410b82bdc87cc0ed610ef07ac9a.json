@@ -1,0 +1,116 @@
+[
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-09-05T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "legal-documents.example"
+      ]
+    },
+    "https_endpoint": "https://legal-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "legal-documents.example",
+    "binding_valid_until": "2026-09-05T10:00:00Z",
+    "binding_valid_from": "2026-09-05T08:55:00Z",
+    "address": "198.51.100.17"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-29T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "legal-services.example"
+      ]
+    },
+    "https_endpoint": "https://legal-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "legal-services.example",
+    "binding_valid_until": "2026-08-29T10:00:00Z",
+    "binding_valid_from": "2026-08-29T08:55:00Z",
+    "address": "198.51.100.17"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-29T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "legal-documents.example"
+      ]
+    },
+    "https_endpoint": "https://legal-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "legal-documents.example",
+    "binding_valid_until": "2026-08-29T10:00:00Z",
+    "binding_valid_from": "2026-08-29T08:55:00Z",
+    "address": "198.51.100.18"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-09-05T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "legal-services.example"
+      ]
+    },
+    "https_endpoint": "https://legal-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "legal-services.example",
+    "binding_valid_until": "2026-09-05T10:00:00Z",
+    "binding_valid_from": "2026-09-05T08:55:00Z",
+    "address": "198.51.100.18"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-06T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "legal-documents.example"
+      ]
+    },
+    "https_endpoint": "https://legal-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "legal-documents.example",
+    "binding_valid_until": "2026-08-06T10:00:00Z",
+    "binding_valid_from": "2026-08-06T08:55:00Z",
+    "address": "198.51.100.17"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-06T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "legal-services.example"
+      ]
+    },
+    "https_endpoint": "https://legal-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "legal-services.example",
+    "binding_valid_until": "2026-08-06T10:00:00Z",
+    "binding_valid_from": "2026-08-06T08:55:00Z",
+    "address": "198.51.100.18"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.20",
+    "destination_port": 443,
+    "method": "POST",
+    "path": "/documents/parking/access",
+    "request": "POST /documents/parking/access",
+    "response_status": 429,
+    "source_ip": "192.0.2.3",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-10-03T10:02:00Z",
+    "user_id": "participant_667b32f3c0"
+  }
+]

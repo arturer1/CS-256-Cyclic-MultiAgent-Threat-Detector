@@ -1,0 +1,17 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.9",
+    "method": "POST",
+    "path": "/workspace/invoice/review",
+    "request": "POST /workspace/invoice/review",
+    "response_status": 403,
+    "source_ip": "192.0.2.12",
+    "submitted_fields": [
+      "otp",
+      "password"
+    ],
+    "timestamp": "2026-09-03T09:02:00Z",
+    "user_id": "other2"
+  }
+]

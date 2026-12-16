@@ -1,0 +1,9 @@
+action,destination_ip,destination_port,method,path,request,response_status,source_ip,submitted_fields,timestamp,user_id
+"""http_request""","""198.51.100.229""",443,"""POST""","""/records/access""","""POST /records/access""",200,"""192.0.2.107""","[""password"",""mfa_code""]","""2026-12-16T10:02:00Z""","""member_d38df7d95b"""
+"""http_request""","""198.51.100.229""",443,"""POST""","""/records/access""","""POST /records/access""",200,"""192.0.2.107""","[""password"",""mfa_code""]","""2026-12-16T10:02:00Z""","""other_d38df7d95b_6"""
+"""http_request""","""198.51.100.229""",443,"""POST""","""/records/access""","""POST /records/access""",403,"""192.0.2.107""","[""password"",""mfa_code""]","""2026-12-16T10:02:00Z""","""other_d38df7d95b_3"""
+"""http_request""","""198.51.100.229""",443,"""POST""","""/records/access""","""POST /records/access""",429,"""192.0.2.107""","[""password"",""mfa_code""]","""2026-12-16T09:56:00Z""","""member_d38df7d95b"""
+"""http_request""","""198.51.100.229""",443,"""POST""","""/records/access""","""POST /records/access""",429,"""192.0.2.107""","[""password"",""mfa_code""]","""2026-12-16T10:02:00Z""","""other_d38df7d95b_0"""
+"""http_request""","""198.51.100.229""",443,"""POST""","""/records/access""","""POST /records/access""",429,"""192.0.2.107""","[""password"",""mfa_code""]","""2026-12-16T09:53:00Z""","""member_d38df7d95b"""
+"""http_request""","""198.51.100.229""",443,"""POST""","""/other/1""","""POST /other/1""",429,"""192.0.2.107""","[""password"",""mfa_code""]","""2026-12-16T10:02:00Z""","""member_d38df7d95b"""
+"""http_request""","""198.51.100.229""",443,"""POST""","""/other/4""","""POST /other/4""",200,"""192.0.2.107""","[""password"",""mfa_code""]","""2026-12-16T10:02:00Z""","""member_d38df7d95b"""

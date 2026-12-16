@@ -19,7 +19,7 @@ def validate_and_classify(input_data: str) -> str:
 
     # 2. Log File Classification
     # Checks for completeness and proper formatting by verifying supported file extensions.
-    supported_log_extensions = ['.log', '.txt', '.json', '.csv']
+    supported_log_extensions = ['.log', '.txt', '.json', '.csv', '.jsonl', '.ndjson']
     _, ext = os.path.splitext(input_data.strip())
     if ext.lower() in supported_log_extensions:
         return "log"

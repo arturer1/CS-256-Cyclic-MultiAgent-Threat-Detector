@@ -1,0 +1,3 @@
+address,binding_valid_from,binding_valid_until,dns_name,https_endpoint,record_type,timestamp
+"""198.51.100.40""","""2026-09-13T09:55:00Z""","""2026-09-13T12:00:00Z""","""desk-815644b7b0-0.example""","""https://desk-815644b7b0-0.example""","""address_binding""","""2026-09-13T09:59:00Z"""
+"""198.51.100.41""","""2026-09-13T09:55:00Z""","""2026-09-13T12:00:00Z""","""desk-815644b7b0-1.example""","""https://desk-815644b7b0-1.example""","""address_binding""","""2026-09-13T09:59:00Z"""

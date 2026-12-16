@@ -1,0 +1,242 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.5",
+    "method": "POST",
+    "path": "/workspace/roster/review",
+    "request": "POST /workspace/roster/review",
+    "response_status": 500,
+    "source_ip": "192.0.2.11",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "timestamp": "2026-09-02T09:02:00Z",
+    "user_id": "employee144"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.5",
+    "method": "POST",
+    "path": "/workspace/roster/review",
+    "request": "POST /workspace/roster/review",
+    "response_status": 500,
+    "source_ip": "192.0.2.11",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "timestamp": "2026-09-02T09:02:00Z",
+    "user_id": "employee32"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.5",
+    "method": "POST",
+    "path": "/workspace/roster/review",
+    "request": "POST /workspace/roster/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.11",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "timestamp": "2026-09-02T09:02:10Z",
+    "user_id": "employee32"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.6",
+    "method": "POST",
+    "path": "/workspace/roster/review",
+    "request": "POST /workspace/roster/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.11",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "timestamp": "2026-09-02T09:02:00Z",
+    "user_id": "employee143"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.5",
+    "method": "POST",
+    "path": "/workspace/roster/review",
+    "request": "POST /workspace/roster/review",
+    "response_status": 403,
+    "source_ip": "192.0.2.11",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "timestamp": "2026-09-02T09:02:00Z",
+    "user_id": "employee132"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.5",
+    "method": "POST",
+    "path": "/workspace/roster/review",
+    "request": "POST /workspace/roster/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.11",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "timestamp": "2026-08-25T09:02:00Z",
+    "user_id": "employee32"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.5",
+    "method": "POST",
+    "path": "/workspace/roster/review/section-13",
+    "request": "POST /workspace/roster/review/section-13",
+    "response_status": 500,
+    "source_ip": "192.0.2.11",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "timestamp": "2026-09-02T09:02:00Z",
+    "user_id": "employee32"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.5",
+    "method": "POST",
+    "path": "/workspace/roster/review/section-1",
+    "request": "POST /workspace/roster/review/section-1",
+    "response_status": 403,
+    "source_ip": "192.0.2.11",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "timestamp": "2026-09-02T09:02:00Z",
+    "user_id": "employee32"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.5",
+    "method": "POST",
+    "path": "/workspace/roster/review",
+    "request": "POST /workspace/roster/review",
+    "response_status": 500,
+    "source_ip": "192.0.2.11",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "timestamp": "2026-08-29T09:02:00Z",
+    "user_id": "employee32"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.6",
+    "method": "POST",
+    "path": "/workspace/roster/review",
+    "request": "POST /workspace/roster/review",
+    "response_status": 403,
+    "source_ip": "192.0.2.11",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "timestamp": "2026-09-02T09:02:00Z",
+    "user_id": "employee139"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.5",
+    "method": "POST",
+    "path": "/workspace/roster/review",
+    "request": "POST /workspace/roster/review",
+    "response_status": 200,
+    "source_ip": "192.0.2.11",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "timestamp": "2026-08-21T09:02:00Z",
+    "user_id": "employee32"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.5",
+    "method": "POST",
+    "path": "/workspace/roster/review",
+    "request": "POST /workspace/roster/review",
+    "response_status": 200,
+    "source_ip": "192.0.2.11",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "timestamp": "2026-09-02T09:02:00Z",
+    "user_id": "employee140"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.5",
+    "method": "POST",
+    "path": "/workspace/roster/review/section-9",
+    "request": "POST /workspace/roster/review/section-9",
+    "response_status": 500,
+    "source_ip": "192.0.2.11",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "timestamp": "2026-09-02T09:02:00Z",
+    "user_id": "employee32"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.5",
+    "method": "POST",
+    "path": "/workspace/roster/review",
+    "request": "POST /workspace/roster/review",
+    "response_status": 403,
+    "source_ip": "192.0.2.11",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "timestamp": "2026-09-02T09:02:00Z",
+    "user_id": "employee136"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.6",
+    "method": "POST",
+    "path": "/workspace/roster/review",
+    "request": "POST /workspace/roster/review",
+    "response_status": 500,
+    "source_ip": "192.0.2.11",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "timestamp": "2026-09-02T09:02:00Z",
+    "user_id": "employee135"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.5",
+    "method": "POST",
+    "path": "/workspace/roster/review/section-5",
+    "request": "POST /workspace/roster/review/section-5",
+    "response_status": 403,
+    "source_ip": "192.0.2.11",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "timestamp": "2026-09-02T09:02:00Z",
+    "user_id": "employee32"
+  }
+]

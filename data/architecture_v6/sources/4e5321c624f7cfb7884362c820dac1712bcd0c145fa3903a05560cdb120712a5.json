@@ -1,0 +1,16 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.13",
+    "method": "POST",
+    "path": "/workspace/travel/review",
+    "request": "POST /workspace/travel/review",
+    "response_status": 403,
+    "source_ip": "192.0.2.13",
+    "submitted_fields": [
+      "session_cookie"
+    ],
+    "timestamp": "2026-09-04T09:02:00Z",
+    "user_id": "other3"
+  }
+]

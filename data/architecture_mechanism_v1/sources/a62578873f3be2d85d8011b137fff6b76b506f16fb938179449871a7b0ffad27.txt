@@ -1,0 +1,18 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.46",
+    "destination_port": 9443,
+    "method": "POST",
+    "path": "/documents/workshop/access",
+    "request": "POST /documents/workshop/access",
+    "response_status": 403,
+    "source_ip": "192.0.2.16",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-10-16T10:02:00Z",
+    "user_id": "participant_9ef4e4eae5"
+  }
+]

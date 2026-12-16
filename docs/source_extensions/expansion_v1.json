@@ -1,0 +1,27 @@
+{
+  "version": "source_extension_intake_v1",
+  "candidate_id": "independent_coverage_expansion_v1",
+  "status": "uncollected_preparation",
+  "sampling_frame": {
+    "unit": "A source-documented incident/campaign or independently specified measured configuration; derivative rows are not new units.",
+    "frame": null,
+    "selection_rule": null,
+    "exclusion_rule": "Do not import records with untraceable originals or reinterpret spam/ham, flow-class or FTP-property labels as incident-association/whole-host truth.",
+    "group_definition": "Keep shared source/campaign/session/image/parent ancestry in the same split; document which boundaries are actually observed.",
+    "independence_justification": null
+  },
+  "sources": [],
+  "records": [],
+  "unmet_requirements": [
+    "Explicit sampling frame and selection rule chosen independently of architecture results.",
+    "New source observations or independently specified mechanism designs, with original artifacts and provenance.",
+    "Source-specific endpoint definitions and licenses/documentation.",
+    "Semantic checking and runtime/reference adapters for any newly scored target.",
+    "Independent review evidence for broader claims; none is currently available.",
+    "Prospective splits, precision/cost review and declared study version before scoring."
+  ],
+  "independent_coverage_established": false,
+  "human_review_available": false,
+  "collection_performed": false,
+  "model_calls": 0
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "user_id": "employee47",
+    "timestamp": "2026-09-17T09:02:10Z",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "source_ip": "192.0.2.26",
+    "response_status": 403,
+    "request": "POST /workspace/access/review",
+    "path": "/workspace/access/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.65",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee159",
+    "timestamp": "2026-09-17T09:02:00Z",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "source_ip": "192.0.2.26",
+    "response_status": 500,
+    "request": "POST /workspace/access/review",
+    "path": "/workspace/access/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.65",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee47",
+    "timestamp": "2026-09-17T09:02:00Z",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "source_ip": "192.0.2.26",
+    "response_status": 200,
+    "request": "POST /workspace/access/review/section-1",
+    "path": "/workspace/access/review/section-1",
+    "method": "POST",
+    "destination_ip": "198.51.100.65",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee151",
+    "timestamp": "2026-09-17T09:02:00Z",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "source_ip": "192.0.2.26",
+    "response_status": 403,
+    "request": "POST /workspace/access/review",
+    "path": "/workspace/access/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.65",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee47",
+    "timestamp": "2026-09-05T09:02:00Z",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "source_ip": "192.0.2.26",
+    "response_status": 500,
+    "request": "POST /workspace/access/review",
+    "path": "/workspace/access/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.65",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee47",
+    "timestamp": "2026-09-13T09:02:00Z",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "source_ip": "192.0.2.26",
+    "response_status": 500,
+    "request": "POST /workspace/access/review",
+    "path": "/workspace/access/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.65",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee158",
+    "timestamp": "2026-09-17T09:02:00Z",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "source_ip": "192.0.2.26",
+    "response_status": 403,
+    "request": "POST /workspace/access/review",
+    "path": "/workspace/access/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.66",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee47",
+    "timestamp": "2026-09-09T09:02:00Z",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "source_ip": "192.0.2.26",
+    "response_status": 403,
+    "request": "POST /workspace/access/review",
+    "path": "/workspace/access/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.65",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee47",
+    "timestamp": "2026-09-17T09:02:00Z",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "source_ip": "192.0.2.26",
+    "response_status": 403,
+    "request": "POST /workspace/access/review/section-9",
+    "path": "/workspace/access/review/section-9",
+    "method": "POST",
+    "destination_ip": "198.51.100.65",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee47",
+    "timestamp": "2026-09-17T09:02:00Z",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "source_ip": "192.0.2.26",
+    "response_status": 429,
+    "request": "POST /workspace/access/review/section-5",
+    "path": "/workspace/access/review/section-5",
+    "method": "POST",
+    "destination_ip": "198.51.100.65",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee150",
+    "timestamp": "2026-09-17T09:02:00Z",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "source_ip": "192.0.2.26",
+    "response_status": 403,
+    "request": "POST /workspace/access/review",
+    "path": "/workspace/access/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.66",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee47",
+    "timestamp": "2026-09-17T09:02:00Z",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "source_ip": "192.0.2.26",
+    "response_status": 403,
+    "request": "POST /workspace/access/review/section-13",
+    "path": "/workspace/access/review/section-13",
+    "method": "POST",
+    "destination_ip": "198.51.100.65",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee47",
+    "timestamp": "2026-09-17T09:02:00Z",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "source_ip": "192.0.2.26",
+    "response_status": 429,
+    "request": "POST /workspace/access/review",
+    "path": "/workspace/access/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.65",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee147",
+    "timestamp": "2026-09-17T09:02:00Z",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "source_ip": "192.0.2.26",
+    "response_status": 429,
+    "request": "POST /workspace/access/review",
+    "path": "/workspace/access/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.65",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee155",
+    "timestamp": "2026-09-17T09:02:00Z",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "source_ip": "192.0.2.26",
+    "response_status": 403,
+    "request": "POST /workspace/access/review",
+    "path": "/workspace/access/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.65",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee154",
+    "timestamp": "2026-09-17T09:02:00Z",
+    "submitted_fields": [
+      "password",
+      "recovery_code"
+    ],
+    "source_ip": "192.0.2.26",
+    "response_status": 429,
+    "request": "POST /workspace/access/review",
+    "path": "/workspace/access/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.66",
+    "action": "http_request"
+  }
+]

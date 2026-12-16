@@ -1,0 +1,2 @@
+address="198.51.100.31"|binding_valid_from="2026-09-08T09:55:00Z"|binding_valid_until="2026-09-08T12:00:00Z"|dns_name="desk-aada164233-0.example"|https_endpoint="https://desk-aada164233-0.example"|record_type="address_binding"|timestamp="2026-09-08T09:59:00Z"
+address="198.51.100.30"|binding_valid_from="2026-09-08T09:55:00Z"|binding_valid_until="2026-09-08T12:00:00Z"|dns_name="desk-aada164233-1.example"|https_endpoint="https://desk-aada164233-1.example"|record_type="address_binding"|timestamp="2026-09-08T09:59:00Z"

@@ -1,0 +1,18 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.66",
+    "destination_port": 443,
+    "method": "POST",
+    "path": "/documents/library/access",
+    "request": "POST /documents/library/access",
+    "response_status": 500,
+    "source_ip": "192.0.2.26",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-10-26T10:02:00Z",
+    "user_id": "participant_d5b5ce4f22"
+  }
+]

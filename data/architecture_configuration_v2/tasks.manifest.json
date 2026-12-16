@@ -1,0 +1,38 @@
+{
+  "annotation_policy": "source_identity_policy_v1",
+  "balanced_detection_assessed": false,
+  "cases": 864,
+  "cohort": "configuration",
+  "configuration_grid": {
+    "identity_structure": [
+      "direct",
+      "deep_alias",
+      "shared_gateway",
+      "alias_translation",
+      "historical_reassignment",
+      "replicated_bindings"
+    ],
+    "log_records": [
+      1,
+      8
+    ],
+    "native_formats": [
+      "json_array",
+      "pipe_key_json_value",
+      "csv_json_cells"
+    ]
+  },
+  "dataset_sha256": "7f778e565342bddd83190013e5847a7bbcc6461b7c7a81197dbcefcaceb3f020",
+  "design": "Complete 6x3x2 grid in EACH split with separate source instances; eight dependent counterfactuals per cell. No unseen-factor or representative-population claim.",
+  "families": 108,
+  "grid_revision": 2,
+  "independence": "Finite designed cell census; no independent incident/mechanism sampling inferred.",
+  "schema_version": 12,
+  "scope": "Separately scored association across the named configuration grid only; all activity labels positive.",
+  "source_kind": "synthetic",
+  "splits": {
+    "development": 288,
+    "test": 288,
+    "validation": 288
+  }
+}

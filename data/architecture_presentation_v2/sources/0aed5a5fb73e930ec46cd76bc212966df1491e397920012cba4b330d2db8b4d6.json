@@ -1,0 +1,15 @@
+[
+  {
+    "user_id": "assessment1",
+    "timestamp": "2026-09-02T09:02:00Z",
+    "submitted_fields": [],
+    "source_ip": "192.0.2.11",
+    "response_status": 403,
+    "request": "GET /workspace/roster/review?id=1 UNION SELECT username,password FROM accounts",
+    "path": "/workspace/roster/review",
+    "method": "GET",
+    "destination_ip": "198.51.100.5",
+    "authorization_id": "CHG-4101",
+    "action": "http_request"
+  }
+]

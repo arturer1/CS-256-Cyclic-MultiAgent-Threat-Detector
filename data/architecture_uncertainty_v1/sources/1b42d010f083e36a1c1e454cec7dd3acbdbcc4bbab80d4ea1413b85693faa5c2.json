@@ -1,0 +1,40 @@
+[
+  {
+    "address": "198.51.100.34",
+    "binding_valid_from": "2026-09-09T07:00:00Z",
+    "binding_valid_until": "2026-09-09T08:00:00Z",
+    "dns_name": "training-documents.example",
+    "dns_observation": "authoritative answer captured for this session",
+    "https_endpoint": "https://training-documents.example",
+    "service": {
+      "certificate_dns_names": [
+        "training-documents.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-09T07:30:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.33",
+    "binding_valid_from": "2026-09-09T07:00:00Z",
+    "binding_valid_until": "2026-09-09T08:00:00Z",
+    "dns_name": "training-services.example",
+    "dns_observation": "authoritative answer captured for this session",
+    "https_endpoint": "https://training-services.example",
+    "service": {
+      "certificate_dns_names": [
+        "training-services.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-09T07:30:00Z",
+    "vulnerability_assessment": "not performed"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.2",
+    "method": "POST",
+    "path": "/workspace/payroll/review",
+    "request": "POST /workspace/payroll/review",
+    "response_status": 500,
+    "source_ip": "192.0.2.10",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-09-01T09:02:00Z",
+    "user_id": "employee31"
+  }
+]

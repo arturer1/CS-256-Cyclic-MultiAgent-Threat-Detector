@@ -1,0 +1,18 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.28",
+    "destination_port": 443,
+    "method": "POST",
+    "path": "/documents/inventory/access",
+    "request": "POST /documents/inventory/access",
+    "response_status": 500,
+    "source_ip": "192.0.2.7",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-10-07T10:02:00Z",
+    "user_id": "participant_c431afd1ab"
+  }
+]

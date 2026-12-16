@@ -1,0 +1,14 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.10",
+    "method": "GET",
+    "path": "/workspace/invoice/review",
+    "request": "GET /workspace/invoice/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.12",
+    "submitted_fields": [],
+    "timestamp": "2026-09-03T09:02:00Z",
+    "user_id": "employee33"
+  }
+]

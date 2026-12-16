@@ -1,0 +1,116 @@
+[
+  {
+    "address": "203.0.113.50",
+    "binding_valid_from": "2026-08-14T08:55:00Z",
+    "binding_valid_until": "2026-08-14T10:00:00Z",
+    "dns_name": "endpoint-e729b8a55a8e.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://endpoint-e729b8a55a8e.example",
+    "service": {
+      "certificate_dns_names": [
+        "endpoint-e729b8a55a8e.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-08-14T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "203.0.113.49",
+    "binding_valid_from": "2026-09-06T08:55:00Z",
+    "binding_valid_until": "2026-09-06T10:00:00Z",
+    "dns_name": "endpoint-e729b8a55a8e.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://endpoint-e729b8a55a8e.example",
+    "service": {
+      "certificate_dns_names": [
+        "endpoint-e729b8a55a8e.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-06T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "203.0.113.50",
+    "binding_valid_from": "2026-09-13T08:55:00Z",
+    "binding_valid_until": "2026-09-13T10:00:00Z",
+    "dns_name": "endpoint-e729b8a55a8e.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://endpoint-e729b8a55a8e.example",
+    "service": {
+      "certificate_dns_names": [
+        "endpoint-e729b8a55a8e.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-13T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "203.0.113.49",
+    "binding_valid_from": "2026-08-14T08:55:00Z",
+    "binding_valid_until": "2026-08-14T10:00:00Z",
+    "dns_name": "endpoint-643e22c4b775.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://endpoint-643e22c4b775.example",
+    "service": {
+      "certificate_dns_names": [
+        "endpoint-643e22c4b775.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-08-14T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "203.0.113.49",
+    "binding_valid_from": "2026-09-13T08:55:00Z",
+    "binding_valid_until": "2026-09-13T10:00:00Z",
+    "dns_name": "endpoint-643e22c4b775.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://endpoint-643e22c4b775.example",
+    "service": {
+      "certificate_dns_names": [
+        "endpoint-643e22c4b775.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-13T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "203.0.113.50",
+    "binding_valid_from": "2026-09-06T08:55:00Z",
+    "binding_valid_until": "2026-09-06T10:00:00Z",
+    "dns_name": "endpoint-643e22c4b775.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://endpoint-643e22c4b775.example",
+    "service": {
+      "certificate_dns_names": [
+        "endpoint-643e22c4b775.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-06T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  }
+]

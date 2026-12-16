@@ -1,0 +1,14 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.62",
+    "method": "GET",
+    "path": "/workspace/onboarding/review",
+    "request": "GET /workspace/onboarding/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.25",
+    "submitted_fields": [],
+    "timestamp": "2026-09-16T09:02:00Z",
+    "user_id": "employee46"
+  }
+]

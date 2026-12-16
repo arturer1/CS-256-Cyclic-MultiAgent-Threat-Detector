@@ -1,0 +1,14 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.54",
+    "method": "GET",
+    "path": "/workspace/equipment/review",
+    "request": "GET /workspace/equipment/review",
+    "response_status": 200,
+    "source_ip": "192.0.2.23",
+    "submitted_fields": [],
+    "timestamp": "2026-09-12T09:00:00Z",
+    "user_id": "employee44"
+  }
+]

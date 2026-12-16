@@ -1,0 +1,2 @@
+address="198.51.100.80"|binding_valid_from="2026-11-02T09:55:00Z"|binding_valid_until="2026-11-02T12:00:00Z"|dns_name="membership-1c4c493ecc-0.example"|https_endpoint="https://membership-1c4c493ecc-0.example"|record_type="address_binding"|timestamp="2026-11-02T09:59:00Z"
+address="198.51.100.81"|binding_valid_from="2026-11-02T09:55:00Z"|binding_valid_until="2026-11-02T12:00:00Z"|dns_name="membership-1c4c493ecc-1.example"|https_endpoint="https://membership-1c4c493ecc-1.example"|record_type="address_binding"|timestamp="2026-11-02T09:59:00Z"

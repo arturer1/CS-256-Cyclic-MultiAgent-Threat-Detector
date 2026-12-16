@@ -55,6 +55,12 @@ def build_threat_analyzer_graph():
     return workflow.compile()
 
 
+def build_baseline_scenario_graph():
+    """Independent paper-style specialists followed by one central synthesis."""
+    from tools.workflow import build_investigation_graph
+    return build_investigation_graph(communication_enabled=False)
+
+
 # Initialize the architecture
 app = build_threat_analyzer_graph()
 

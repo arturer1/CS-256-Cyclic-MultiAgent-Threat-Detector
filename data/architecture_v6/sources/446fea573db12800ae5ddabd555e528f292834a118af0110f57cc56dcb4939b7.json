@@ -1,0 +1,17 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.61",
+    "method": "POST",
+    "path": "/workspace/onboarding/review",
+    "request": "POST /workspace/onboarding/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.25",
+    "submitted_fields": [
+      "otp",
+      "password"
+    ],
+    "timestamp": "2026-09-14T09:00:00Z",
+    "user_id": "employee46"
+  }
+]

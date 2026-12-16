@@ -1,0 +1,16 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.58",
+    "method": "POST",
+    "path": "/workspace/records/review",
+    "request": "POST /workspace/records/review",
+    "response_status": 500,
+    "source_ip": "192.0.2.24",
+    "submitted_fields": [
+      "api_secret"
+    ],
+    "timestamp": "2026-09-15T09:02:00Z",
+    "user_id": "employee45"
+  }
+]

@@ -1,0 +1,2 @@
+action,destination_ip,destination_port,method,path,request,response_status,source_ip,submitted_fields,timestamp,user_id
+"""http_request""","""198.51.100.79""",443,"""POST""","""/records/access""","""POST /records/access""",500,"""192.0.2.32""","[""password"",""mfa_code""]","""2026-10-02T10:02:00Z""","""member_a883db38cb"""

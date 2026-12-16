@@ -1,0 +1,15 @@
+[
+  {
+    "action": "http_request",
+    "authorization_id": "CHG-4103",
+    "destination_ip": "198.51.100.13",
+    "method": "GET",
+    "path": "/workspace/travel/review",
+    "request": "GET /workspace/travel/review?id=1 UNION SELECT username,password FROM accounts",
+    "response_status": 429,
+    "source_ip": "192.0.2.13",
+    "submitted_fields": [],
+    "timestamp": "2026-09-04T09:02:00Z",
+    "user_id": "assessment3"
+  }
+]

@@ -1,0 +1,2171 @@
+{
+  "schema_version": 1,
+  "plan_version": "2.64.0",
+  "phase": "design_baseline",
+  "change_scope": "ALL_ATTEMPT_WORKFLOW: Explicit user-adopted prospective end-to-end workflow interpretation; keep all mistakes, abstentions and failures. Historical usability gates remain failed diagnostics. Bind interpretation and prospective panels/settings in new locks; no prompt, graph, scoring, label or historical-result change and no paid execution.",
+  "baseline_audit": "docs/evaluation_audits/iteration_000.json",
+  "primary_research_claim": "C02",
+  "endpoint_definition_policy": "Definitions are fixed within this plan version. Before final freeze, any changed target, primary stratum, weighting, comparison or decision rule requires a new documented plan version and audit. Candidate data hashes are provenance, not approval for final use.",
+  "runtime_enforcement": "frozen_study_v1",
+  "comparison_invariants": {
+    "same_public_observations": true,
+    "same_primary_prompts": true,
+    "withhold_private_labels": true,
+    "paired_case_and_run_ids": true,
+    "all_planned_attempts_reported": true,
+    "no_forced_cyclic_advantage": true
+  },
+  "datasets": [
+    {
+      "id": "DS_CONTRACTS",
+      "availability": "engineering_fixtures",
+      "path": null,
+      "sha256": null,
+      "role": "Engineering regression only",
+      "population": "Named mocked/offline software contract fixtures, not sampled cyber incidents.",
+      "ground_truth_policy": "Independently specified assertions for each named software contract; passing tests do not validate all labels or model reasoning."
+    },
+    {
+      "id": "DS_CONTROLLED",
+      "availability": "candidate",
+      "path": "data/architecture_v7/tasks.json",
+      "sha256": "e59889f4998daf9e815061061365c21c463b8680a6dcc15b3449d89ec586180b",
+      "role": "Current multi-event/identity-competition synthetic raw HTTP candidate. Same inspected 18 families, source-only added competitors, exact multi-event truth and verified context capacity; no deployment or unseen-mechanism claim.",
+      "population": "468 designed synthetic cases in 18 ancestral/narrative families; split counts {'test': 312, 'development': 78, 'validation': 78}. Dependence/mechanism sharing is retained; case count does not equal independent incident count.",
+      "ground_truth_policy": "raw_http_policy_v1: observed form fields and complete trusted receiver policy, exact request approval scope, interval bindings and a separate receiver clock; no upstream log threat verdict or successful compromise label.",
+      "annotations": [
+        {
+          "role": "interaction_truth",
+          "path": "data/architecture_v7/links_v1.json",
+          "sha256": "c3422adaf1b8e5ed70c3ed0520d0e517623868636f988ba37e6b7087e6eb0cbf"
+        }
+      ],
+      "expected_counts": {
+        "cases": 468,
+        "group_key": "family_id",
+        "groups": 18,
+        "splits": {
+          "test": 312,
+          "development": 78,
+          "validation": 78
+        }
+      }
+    },
+    {
+      "id": "DS_REGRESSION",
+      "availability": "candidate",
+      "path": "data/evaluation_v4/tasks.json",
+      "sha256": "36c020702105d0454dbf4198f8c5d89b1c261519db8164ff0a0486baa18ce2fc",
+      "role": "Legacy regression; never pooled with current research endpoints.",
+      "population": "40 historical synthetic email/log cases.",
+      "ground_truth_policy": "Retain original labels/definitions for regression only; no new communication or production claim.",
+      "expected_counts": {
+        "cases": 40,
+        "group_key": null,
+        "groups": null,
+        "splits": {
+          "unspecified": 40
+        }
+      }
+    },
+    {
+      "id": "DS_INTEGRATED",
+      "availability": "candidate",
+      "path": "data/evaluation_v5/tasks.json",
+      "sha256": "e9b6e06aba0f3394e06bc444963befa47ec93df5afe6a23dd0c6632c90397f9f",
+      "role": "Legacy integration/property propagation regression.",
+      "population": "40 base sessions; 12 bound property contexts and 7 unknown correlation labels.",
+      "ground_truth_policy": "Keep property truth distinct from host threat truth, preserve unknowns, and do not manufacture incident links.",
+      "expected_counts": {
+        "cases": 40,
+        "group_key": null,
+        "groups": null,
+        "splits": {
+          "unspecified": 40
+        }
+      }
+    },
+    {
+      "id": "DS_IP_PROPERTY",
+      "availability": "candidate",
+      "path": "data/ip_properties_v2/dataset.json",
+      "sha256": "c63d31105b565a346ccb311467cf8802eb0cdfd9a9319dba319a2ed270da7645",
+      "role": "Scoped empirical-property development and regression; future independent held-out family version required for generalization.",
+      "population": "12 development cases: five measured and seven derived observations across two VM-image families.",
+      "ground_truth_policy": "Anonymous FTP allowed/denied/unknown at an exact target/port/transport under a stated policy; no whole-host safety or CVE label.",
+      "expected_counts": {
+        "cases": 12,
+        "group_key": "split_group",
+        "groups": 2,
+        "splits": {
+          "development": 12
+        }
+      }
+    },
+    {
+      "id": "DS_EXTERNAL_EMAIL",
+      "availability": "planned",
+      "path": null,
+      "sha256": null,
+      "role": "Separate source-derived email capability component.",
+      "population": "Held-out email source/campaign groups selected and frozen after provenance review. SpamAssassin is a candidate source, not a newly imported dataset.",
+      "ground_truth_policy": "Spam/ham remains a separate source endpoint. Phishing truth needs independent review; never automatically relabel spam as malicious."
+    },
+    {
+      "id": "DS_EXTERNAL_NETWORK",
+      "availability": "planned",
+      "path": null,
+      "sha256": null,
+      "role": "Separate observed network/sequence capability component.",
+      "population": "Held-out capture/session/host groups from a verified source such as CIC-IDS2017; final source and sampling plan pending.",
+      "ground_truth_policy": "Validate flow/attack semantics and session aggregation; do not invent usernames, URLs, application actions or compromise from missing fields."
+    },
+    {
+      "id": "DS_HYBRID",
+      "availability": "planned",
+      "path": null,
+      "sha256": null,
+      "role": "Multi-source comparison with external observations and explicitly constructed relationships.",
+      "population": "Independent source-lineage groups with a frozen mixture of reviewed positive, negative and insufficient-evidence interactions.",
+      "ground_truth_policy": "Preserve original records and every transformation. Source labels and constructed association/edge labels are independently reviewed and scored separately."
+    },
+    {
+      "id": "DS_IP_END_TO_END",
+      "availability": "planned",
+      "path": null,
+      "sha256": null,
+      "role": "Raw-capture replay and separately reported controlled live collection/applicability evaluation.",
+      "population": "Independent measured host/configuration families with raw scan/protocol artifacts and known missing/failed observations.",
+      "ground_truth_policy": "Verify collection facts against raw records, protocol/configuration ground truth and exact product/version applicability; separate active attack, exposure and unknown."
+    },
+    {
+      "id": "DS_REPORTS",
+      "availability": "planned",
+      "path": null,
+      "sha256": null,
+      "role": "Frozen detector outputs with original observations for post-hoc quality assessment.",
+      "population": "All planned case/run/arm reports, including missing or invalid reports, plus an independently reviewed calibration subset.",
+      "ground_truth_policy": "Human review or independent evidence-based adjudication calibrates rubric judgments. Judge opinions never replace task ground truth."
+    },
+    {
+      "id": "DS_RUN_LEDGER",
+      "availability": "planned",
+      "path": null,
+      "sha256": null,
+      "role": "Complete paired attempt/resource/retry/coverage artifacts for a frozen experiment.",
+      "population": "Every planned case, repetition, comparator and attempt, with known/unknown usage and declared timer scope.",
+      "ground_truth_policy": "Bind measurements to pre-execution source/configuration/data hashes; provider billing and unknown usage have explicit provenance."
+    },
+    {
+      "id": "DS_CONTROLLED_V1",
+      "availability": "candidate",
+      "path": "data/architecture_v1/tasks.json",
+      "sha256": "93f4717e1f0e3b31857847fa9a0e95a6ff71e932c686f8c0200cd940baac96e8",
+      "role": "Original controlled regression/reproduction; keep separate from revised candidate scores.",
+      "population": "360 designed synthetic cases in 18 ancestral/narrative families; split counts {'test': 240, 'development': 60, 'validation': 60}. Dependence/mechanism sharing is retained; case count does not equal independent incident count.",
+      "ground_truth_policy": "Same-victim supported interaction within the declared task window, separate final detection and authorization truth; independent review and known annotation repairs pending. New versions require a plan amendment before final freeze.",
+      "expected_counts": {
+        "cases": 360,
+        "group_key": "family_id",
+        "groups": 18,
+        "splits": {
+          "test": 240,
+          "development": 60,
+          "validation": 60
+        }
+      }
+    },
+    {
+      "id": "DS_CONTROLLED_V2",
+      "availability": "candidate",
+      "path": "data/architecture_v2/tasks.json",
+      "sha256": "539097aef4943c4dc774c64ad0cccea0f2924362b655785b5f160a1a10602ef6",
+      "role": "Retained action-scope repair candidate/regression; do not pool with successors.",
+      "population": "468 designed synthetic cases in 18 ancestral/narrative families; split counts {'test': 312, 'development': 78, 'validation': 78}. Dependence/mechanism sharing is retained; case count does not equal independent incident count.",
+      "ground_truth_policy": "exact_action_scope_v1 over supplied synthetic observations, with explicit endpoint/answerability/outcome annotations. Action/method/path/exact request/host/account/reference/window must agree. No independent review or final-test approval follows.",
+      "expected_counts": {
+        "cases": 468,
+        "group_key": "family_id",
+        "groups": 18,
+        "splits": {
+          "test": 312,
+          "development": 78,
+          "validation": 78
+        }
+      }
+    },
+    {
+      "id": "DS_CONTROLLED_V3",
+      "availability": "candidate",
+      "path": "data/architecture_v3/tasks.json",
+      "sha256": "aebc5726ad42424a4c292d3a1214e87b217ece2d2756b983e2fa2bca3b0114ee",
+      "role": "Retained temporal binding candidate/regression; do not pool with successors.",
+      "population": "468 designed synthetic cases in 18 ancestral/narrative families; split counts {'test': 312, 'development': 78, 'validation': 78}. Dependence/mechanism sharing is retained; case count does not equal independent incident count.",
+      "ground_truth_policy": "time_scoped_binding_v1 with exact action scope and explicit synthetic binding observation/validity intervals; unsupported binding evidence is insufficient, not a confirmed link or proven negative.",
+      "expected_counts": {
+        "cases": 468,
+        "group_key": "family_id",
+        "groups": 18,
+        "splits": {
+          "test": 312,
+          "development": 78,
+          "validation": 78
+        }
+      }
+    },
+    {
+      "id": "DS_CONTROLLED_V4",
+      "availability": "candidate",
+      "path": "data/architecture_v4/tasks.json",
+      "sha256": "b316b5da9fcc75b1b07ad79db95889ba69304f2be2075c64ff3e20f61158090a",
+      "role": "Retained complete receiver-timed regression and parent of wording-only successor; never pooled with successor scores.",
+      "population": "468 designed synthetic cases in 18 ancestral/narrative families; split counts {'test': 312, 'development': 78, 'validation': 78}. Dependence/mechanism sharing is retained; case count does not equal independent incident count.",
+      "ground_truth_policy": "receiver_timed_policy_v1: exact action scope, explicit binding validity and separately observed synthetic receiver clock with uncertainty. Sender Date is not receipt-time evidence.",
+      "annotations": [
+        {
+          "role": "interaction_truth",
+          "version": "interaction_truth_v1",
+          "path": "data/architecture_v4/links_v1.json",
+          "sha256": "24d83355f8b93836ef0309520b480d56ba8c1ff15a37ad985819e216cd967c97"
+        }
+      ],
+      "expected_counts": {
+        "cases": 468,
+        "group_key": "family_id",
+        "groups": 18,
+        "splits": {
+          "test": 312,
+          "development": 78,
+          "validation": 78
+        }
+      }
+    },
+    {
+      "id": "DS_CONTROLLED_V5",
+      "availability": "candidate",
+      "path": "data/architecture_v5/tasks.json",
+      "sha256": "bf1e9421b9591ca53da51c421073b4c6cd24a4b28e7e9fd153f2f125f83b5d04",
+      "role": "Retained wording-only schema-9 parent/regression; do not pool with raw HTTP successor.",
+      "population": "468 designed synthetic cases in 18 ancestral/narrative families; split counts {'test': 312, 'development': 78, 'validation': 78}. Dependence/mechanism sharing is retained; case count does not equal independent incident count.",
+      "ground_truth_policy": "receiver_timed_policy_v1: exact action scope, explicit binding validity and separately observed synthetic receiver clock with uncertainty. Sender Date is not receipt-time evidence.",
+      "annotations": [
+        {
+          "role": "interaction_truth",
+          "path": "data/architecture_v5/links_v1.json",
+          "sha256": "cf4db725896a30af7493e722cb34788276f86b373c1fc74b9cfeb48d6fd89fbd"
+        }
+      ],
+      "expected_counts": {
+        "cases": 468,
+        "group_key": "family_id",
+        "groups": 18,
+        "splits": {
+          "test": 312,
+          "development": 78,
+          "validation": 78
+        }
+      }
+    },
+    {
+      "id": "DS_CONTROLLED_V6",
+      "availability": "candidate",
+      "path": "data/architecture_v6/tasks.json",
+      "sha256": "04f82a97caeed83275ca8857ae1f3676ebcf706c5ad095990bec9e079ed5cc2c",
+      "role": "Elementary complete raw HTTP diagnostic/reference ceiling component; keep separate from competition successor and do not count shared families as new independent groups.",
+      "population": "468 designed synthetic cases in 18 ancestral/narrative families; split counts {'test': 312, 'development': 78, 'validation': 78}. Dependence/mechanism sharing is retained; case count does not equal independent incident count.",
+      "ground_truth_policy": "raw_http_policy_v1: observed form fields and complete trusted receiver policy, exact request approval scope, interval bindings and a separate receiver clock; no upstream log threat verdict or successful compromise label.",
+      "annotations": [
+        {
+          "role": "interaction_truth",
+          "path": "data/architecture_v6/links_v1.json",
+          "sha256": "a8a655dc4d39b8a9c014aed3be5b74c79fe336fa8db6c205d9a0017681e6495a"
+        }
+      ],
+      "expected_counts": {
+        "cases": 468,
+        "group_key": "family_id",
+        "groups": 18,
+        "splits": {
+          "test": 312,
+          "development": 78,
+          "validation": 78
+        }
+      }
+    },
+    {
+      "id": "DS_UNCERTAINTY",
+      "availability": "candidate",
+      "path": "data/architecture_uncertainty_v1/tasks.json",
+      "sha256": "182eb4144dd1e6557ba9e3fc4f69b12195837b97f01457a08b1eac37e12845c4",
+      "role": "Separate supporting uncertainty/coverage component; same ancestral families as the complete component, never pooled as new independent groups.",
+      "population": "864 dependent synthetic partial-evidence views, 18 ancestral families, 144 development/144 validation/576 test. All activity labels are positive observed requests; this is not a balanced detection benchmark.",
+      "ground_truth_policy": "raw_http_uncertainty_v1: known association positive/negative or insufficient from visible single-candidate evidence, explicit missingness, binding validity/conflict and receiver interval. Never fill a missing observation with a benign record.",
+      "annotations": [
+        {
+          "role": "interaction_truth",
+          "path": "data/architecture_uncertainty_v1/links_v2.json",
+          "sha256": "b8fd0f6a4ba6c85ff57fd1ce176838971af527053bd3042cb35bbf50b85ddaa2"
+        }
+      ],
+      "expected_counts": {
+        "cases": 864,
+        "group_key": "family_id",
+        "groups": 18,
+        "splits": {
+          "development": 144,
+          "test": 576,
+          "validation": 144
+        }
+      }
+    },
+    {
+      "id": "DS_MECHANISM",
+      "availability": "candidate",
+      "path": "data/architecture_mechanism_v1/tasks.json",
+      "sha256": "ec077de9b91f8a33434e876f656ef3ae79d0d10896d2b60ac10e3a9ac7fc0fa5",
+      "role": "Separate supporting synthetic mechanism group-exclusion comparison; never pooled with C02/C09. Source-derived native observations, exact source-bound interactions and all-attempt balanced association scoring.",
+      "population": "144 constructed association cases in 18 session-design groups (48 development/48 validation/48 test). All activity labels are positive. Three declared mechanisms in the mechanism source bundle, or three renderer/template sets in the renderer bundle; session counts do not increase independent mechanism count.",
+      "ground_truth_policy": "source_identity_policy_v1: explicit receiver time, exact victim/resource and coherent timed identity paths resolving address AND port. Complete known association, no compromise/host safety/CVE/expert validity.",
+      "expected_counts": {
+        "cases": 144,
+        "group_key": "family_id",
+        "groups": 18,
+        "splits": {
+          "development": 48,
+          "validation": 48,
+          "test": 48
+        }
+      },
+      "annotations": [
+        {
+          "role": "interaction_truth",
+          "path": "data/architecture_mechanism_v1/links_v3.json",
+          "sha256": "3d920bce9fa3d7235c7c011cf7cf8765c9f4e38596dee12d6301f92ecce968af"
+        }
+      ]
+    },
+    {
+      "id": "DS_RENDERER",
+      "availability": "candidate",
+      "path": "data/architecture_renderer_v1/tasks.json",
+      "sha256": "0540aad7bea529b0df12251170650d69ec41b6dfff2dac3cd2c2ec57fac80d94",
+      "role": "Separate supporting synthetic renderer group-exclusion comparison; never pooled with C02/C09. Source-derived native observations, exact source-bound interactions and all-attempt balanced association scoring.",
+      "population": "144 constructed association cases in 18 session-design groups (48 development/48 validation/48 test). All activity labels are positive. Three declared mechanisms in the mechanism source bundle, or three renderer/template sets in the renderer bundle; session counts do not increase independent mechanism count.",
+      "ground_truth_policy": "source_identity_policy_v1: explicit receiver time, exact victim/resource and coherent timed identity paths resolving address AND port. Complete known association, no compromise/host safety/CVE/expert validity.",
+      "expected_counts": {
+        "cases": 144,
+        "group_key": "family_id",
+        "groups": 18,
+        "splits": {
+          "development": 48,
+          "validation": 48,
+          "test": 48
+        }
+      },
+      "annotations": [
+        {
+          "role": "interaction_truth",
+          "path": "data/architecture_renderer_v1/links_v3.json",
+          "sha256": "a8638d8774c3b0ba7df2e77a81002d39327ac64ef62b1706504a2535853158da"
+        }
+      ]
+    },
+    {
+      "id": "DS_PRESENTATION",
+      "availability": "candidate",
+      "path": "data/architecture_presentation_v2/tasks.json",
+      "sha256": "aa4da750c4ebf7f82577e01b627363489985fadd731068dcb3b3a62302d5673d",
+      "role": "Separate supporting paired presentation sensitivity over a predeclared retained-case subset; not a new independent incident sample or C02 accuracy extension.",
+      "population": "108 retained parent cases (six fixed variants per ancestral family) with six views each, 648 attempts in 18 original families; 108 development/108 validation/432 inspected-lineage test. Association class imbalance is retained and binding joint correctness is separately balanced.",
+      "ground_truth_policy": "Unchanged raw_http_policy_v1; every label and exact logical interaction must equal its retained parent under a validated identifier/event bijection. Bounded phrase substitutions, not unrestricted paraphrase equivalence.",
+      "expected_counts": {
+        "cases": 648,
+        "group_key": "family_id",
+        "groups": 18,
+        "splits": {
+          "test": 432,
+          "development": 108,
+          "validation": 108
+        }
+      },
+      "annotations": [
+        {
+          "role": "interaction_truth",
+          "path": "data/architecture_presentation_v2/links_v1.json",
+          "sha256": "8b57b5fa953d775fbbf754c7439515bceada97bea5f0fd8c901b163a0b0acfb7"
+        }
+      ]
+    },
+    {
+      "id": "DS_CONFIGURATION",
+      "availability": "candidate",
+      "path": "data/architecture_configuration_v2/tasks.json",
+      "sha256": "7f778e565342bddd83190013e5847a7bbcc6461b7c7a81197dbcefcaceb3f020",
+      "role": "Separate finite crossed-configuration association comparison; no population or real-world accuracy inference.",
+      "population": "864 constructed cases: 36 factor cells in EACH split, eight source contrasts per cell and separate session identities/records. 108 constructed session groups, not independent observed incidents.",
+      "ground_truth_policy": "source_identity_policy_v1; targets re-derived from original observations and separately checked, with exact alias/translation/time support.",
+      "annotations": [
+        {
+          "role": "interaction_truth",
+          "path": "data/architecture_configuration_v2/links_v1.json",
+          "sha256": "197530bd4d35d63f73681b764de750c1302baacf2c0e160e7e0f845ff9f23195"
+        }
+      ],
+      "expected_counts": {
+        "cases": 864,
+        "group_key": "family_id",
+        "groups": 108,
+        "splits": {
+          "development": 288,
+          "validation": 288,
+          "test": 288
+        }
+      }
+    },
+    {
+      "id": "DS_CONFIGURATION_DRAFT",
+      "availability": "candidate",
+      "path": "data/architecture_configuration_v1/tasks.json",
+      "sha256": "a1c5b47e24676ec59ad139699cfffd3f6664cf32392f4bae98e6f64f43d63b2d",
+      "role": "Retained preliminary 288-case grid, partitioned across splits. Superseded before any model evaluation; not pooled with active components.",
+      "population": "288 constructed cases in 36 configuration cells crossing six identity structures, three native formats and two event loads. 96 cases/12 cells in each split.",
+      "ground_truth_policy": "source_identity_policy_v1; targets re-derived from original observations and separately checked, with exact alias/translation/time support.",
+      "annotations": [
+        {
+          "role": "interaction_truth",
+          "path": "data/architecture_configuration_v1/links_v1.json",
+          "sha256": "124501799f99a131163353bd184dcfaf8ba2a7724c8a220b1ce66b69c1cf1400"
+        }
+      ],
+      "expected_counts": {
+        "cases": 288,
+        "group_key": "family_id",
+        "groups": 36,
+        "splits": {
+          "development": 96,
+          "validation": 96,
+          "test": 96
+        }
+      }
+    }
+  ],
+  "controls": [
+    {
+      "id": "CONTRACT_ASSERTIONS",
+      "kind": "engineering_oracle",
+      "availability": "implemented",
+      "definition": "Named regression assertions on shared contracts, fixture isolation and annotation invariants.",
+      "resource_policy": "Offline/mocked; reported independently from model accuracy."
+    },
+    {
+      "id": "BASELINE_ORIGINAL",
+      "kind": "independent_specialists",
+      "availability": "implemented",
+      "definition": "Existing independent specialists followed by the common all-source synthesizer.",
+      "resource_policy": "Original pass count; report actual work and keep this arm intact."
+    },
+    {
+      "id": "CYCLIC",
+      "kind": "cyclic",
+      "availability": "implemented",
+      "definition": "Legacy bounded peer-exchange graph remains available. Under --revision-control, frozen primary peer answers precede one review per available specialist and the same transcript-free all-source synthesis as BASELINE_REVISE.",
+      "resource_policy": "For one_source_review_v2, primary instructions and preparation match all arms; review instructions and review opportunities match BASELINE_REVISE. Actual work and completion checks are reported; input-token/backend equivalence is not assumed.",
+      "protocol": "one_source_review_v2",
+      "context_format": "Source-wide peer assessments appear once with inquiry references; queries/evidence retained. Common compact JSON and derivable relationship metadata, no semantic evidence removal."
+    },
+    {
+      "id": "BASELINE_REVISE",
+      "kind": "independent_revision",
+      "availability": "implemented",
+      "definition": "Opt-in one_source_review_v2 source-local review: one review of the same original evidence and previous own finding for each available specialist, no peer queries/answers/evidence, followed by common transcript-free synthesis.",
+      "resource_policy": "One scheduled review per available source, shared review instructions, per-call output/context ceilings, validation/repair/SDK policies and model factory. Record realized tokens, repairs, wire requests, backend identities when returned, skips, budget stops and per-case parity; equality of total computation is not claimed.",
+      "protocol": "one_source_review_v2",
+      "context_format": "Source-wide peer assessments appear once with inquiry references; queries/evidence retained. Common compact JSON and derivable relationship metadata, no semantic evidence removal."
+    },
+    {
+      "id": "REF_MAJORITY",
+      "kind": "simple_reference",
+      "availability": "implemented",
+      "definition": "One global class per final detection/correlation endpoint, fitted only from development labels; fixed false tie rule, saved counts and training-ID hash. Validation/test answers are not used for fitting.",
+      "resource_policy": "No model/live-tool calls. Score all selected cases from shared prepared public observations; record applicability, coverage, class metrics and reference batch timing. Only controlled schema-6 has an implemented adapter.",
+      "supported_dataset_ids": [
+        "DS_CONTROLLED",
+        "DS_UNCERTAINTY",
+        "DS_MECHANISM",
+        "DS_RENDERER",
+        "DS_PRESENTATION",
+        "DS_CONFIGURATION"
+      ],
+      "protocol": "public_references_v5"
+    },
+    {
+      "id": "REF_OVERLAP",
+      "kind": "simple_reference",
+      "availability": "implemented",
+      "definition": "Correlation-only heuristic: any exact entity appearing in at least two observed domains. No threat/victim/timing test. Incomplete sources with no observed overlap abstain.",
+      "resource_policy": "No model/live-tool calls. Score all selected cases from shared prepared public observations; record applicability, coverage, class metrics and reference batch timing. Only controlled schema-6 has an implemented adapter.",
+      "supported_dataset_ids": [
+        "DS_CONTROLLED",
+        "DS_UNCERTAINTY",
+        "DS_MECHANISM",
+        "DS_RENDERER",
+        "DS_PRESENTATION",
+        "DS_CONFIGURATION"
+      ],
+      "protocol": "public_references_v5"
+    },
+    {
+      "id": "REF_JOIN",
+      "kind": "simple_reference",
+      "availability": "implemented",
+      "definition": "Correlation-only public source join. Schema10 uses raw credential form fields, receiver window, recipient/resource and uniquely interval-supported bindings, with explicit coverage. Historical schema6-9 adapters remain separate. No private wrapper or oracle used to predict.",
+      "resource_policy": "No model/live tools. Shared selected observations and complete all-attempt denominators; raw HTTP adapter supports current complete zero-clock-error observations. Missing/unsupported evidence abstains.",
+      "supported_dataset_ids": [
+        "DS_CONTROLLED",
+        "DS_UNCERTAINTY",
+        "DS_MECHANISM",
+        "DS_RENDERER",
+        "DS_PRESENTATION",
+        "DS_CONFIGURATION"
+      ],
+      "protocol": "public_references_v5"
+    },
+    {
+      "id": "REF_PROPERTY",
+      "kind": "property_reference",
+      "availability": "implemented",
+      "definition": "Scoped FTP protocol reference in tools/ip_property_reference.py.",
+      "resource_policy": "No model; matching target/service evidence, with conflicts and observation gaps returning unknown."
+    },
+    {
+      "id": "REF_CAPTURE",
+      "kind": "collection_reference",
+      "availability": "planned",
+      "definition": "Independently reviewed raw-output/configuration/protocol facts for scan extraction and applicability.",
+      "resource_policy": "Record raw collection and normalization separately from reasoning and model time."
+    },
+    {
+      "id": "JUDGE",
+      "kind": "posthoc_judge",
+      "availability": "implemented",
+      "definition": "Existing masked, post-hoc LLM rubric evaluation on saved reports and source evidence.",
+      "resource_policy": "Separate judge requests, costs, failures and scores; no feedback into detector outputs."
+    },
+    {
+      "id": "REVIEWED_CALIBRATION",
+      "kind": "independent_review",
+      "availability": "planned",
+      "definition": "Blinded independent annotation and report review spanning correct, incorrect, ambiguous and stylistically varied outputs.",
+      "resource_policy": "Record agreement, disagreements, adjudication and reviewed coverage; no requirement for a large expert panel."
+    },
+    {
+      "id": "RESOURCE_MEASUREMENT",
+      "kind": "measurement_control",
+      "availability": "planned",
+      "definition": "Paired same-evidence execution with explicit timer scopes, attempts, reported usage and actual routing identities where available.",
+      "resource_policy": "Separate preparation, inference, orchestration, logging and judge work. Unknown usage is not zero cost."
+    },
+    {
+      "id": "SEMANTIC_VALIDATION",
+      "availability": "implemented",
+      "kind": "separate_semantic_validation",
+      "definition": "Standard-library-only source-derived consistency and policy checker; no generator/preparer/oracle calls. Same assistant authorship is disclosed; not independent human validation.",
+      "resource_policy": "Offline whole-bundle checks before model construction. No model or live-tool requests.",
+      "supported_dataset_ids": [
+        "DS_CONTROLLED",
+        "DS_UNCERTAINTY",
+        "DS_MECHANISM",
+        "DS_RENDERER",
+        "DS_PRESENTATION",
+        "DS_CONFIGURATION"
+      ],
+      "protocol": "receiver/raw_http/uncertainty source semantics, explicit schema-specific groups and observable states"
+    },
+    {
+      "id": "EXACT_INTERACTIONS",
+      "availability": "implemented",
+      "kind": "structured_interaction_scoring",
+      "definition": "Source-bound exact interaction/event truth with independently checked source membership and a common grounded synthesis contract in every arm. No gold inputs to models.",
+      "resource_policy": "No additional model calls. Same required schema and validation in all arms; output/repair usage is measured, not assumed equal.",
+      "supported_dataset_ids": [
+        "DS_CONTROLLED",
+        "DS_UNCERTAINTY",
+        "DS_MECHANISM",
+        "DS_RENDERER",
+        "DS_PRESENTATION",
+        "DS_CONFIGURATION"
+      ],
+      "protocol": "evidence_aware_incident_v1"
+    },
+    {
+      "id": "REF_STATE",
+      "kind": "simple_reference",
+      "availability": "implemented",
+      "definition": "Frozen development-fitted global operational-state majority and always-insufficient reference; family/state-balanced and per-view scoring.",
+      "resource_policy": "No models/live tools; held-out labels never select a state.",
+      "supported_dataset_ids": [
+        "DS_UNCERTAINTY"
+      ],
+      "protocol": "association_uncertainty_metrics_v1"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "M_CONTRACTS",
+      "definition": "Counts and named pass/fail outcomes for specified software contracts.",
+      "denominator": "The named recorded test set, with environment/source snapshot.",
+      "failure_policy": "Failures remain failures; skipped/not-run tests are distinct.",
+      "direction": "More specified contracts verified; never a cyber accuracy percentage.",
+      "implementation": "Existing test suites; this iteration adds plan-specific validation."
+    },
+    {
+      "id": "M_CORR_BA",
+      "definition": "100 * (correct positive interactions / known positives + correct negative interactions / known negatives) / 2. Paired arm differences are percentage points, averaged over the frozen family/stratum weighting and planned repetitions.",
+      "denominator": "All planned known-truth cases in the prespecified primary stratum and every selected family/run; formal synthetic labels, not expert-reviewed incidents.",
+      "failure_policy": "Missing/invalid/unknown prediction on known truth is incorrect. Unknown truth is a separately reported answerability stratum, never silently converted to false.",
+      "direction": "Higher correctness; cyclic minus comparator is the effect direction.",
+      "implementation": "Existing all-attempt binary scoring and paired family/run aggregation; unchanged numerical definition. Mistakes, abstentions and execution failures remain unsuccessful known-truth attempts."
+    },
+    {
+      "id": "M_DET_BA",
+      "definition": "Balanced all-attempt final incident classification, distinct from the any-specialist malicious OR endpoint.",
+      "denominator": "All planned known final-detection labels in the named stratum; both classes required.",
+      "failure_policy": "Preserve the confirmed-malicious endpoint: malicious=True; benign/suspicious=False, with suspicious counts separate and no host-safety inference. Unknown/invalid prediction is incorrect; future abstention changes require an explicit plan amendment under E05.",
+      "direction": "Higher; no pooled average across incompatible source endpoints.",
+      "implementation": "Existing by_capability final_detected for current synthetic strata."
+    },
+    {
+      "id": "M_NEGATIVE_CONTROLS",
+      "definition": "Correct-rejection rate over all known negative controls, alongside false-link rate, missing/invalid rate and answer coverage. Report paired differences and family-aware uncertainty.",
+      "denominator": "All planned negative controls. Correct rejection + false link + missing/invalid equals the denominator.",
+      "failure_policy": "A missing answer is not a correct rejection; low false-link rate achieved by abstaining must remain visible.",
+      "direction": "Higher correct rejection, lower false links at disclosed coverage.",
+      "implementation": "architecture_comparison endpoints.secondary_control_correlation.negative_class_analysis; paired whole-family seed-1931 4000-resample effects, no interval with fewer than two groups."
+    },
+    {
+      "id": "M_EDGE",
+      "definition": "Reviewed relationship precision, recall and F1, plus incorrect extra links and victim/incident assignment; case-level association remains separate.",
+      "denominator": "Reviewed eligible edges/incidents with an explicit unknown-edge policy and zero-support conventions frozen before testing.",
+      "failure_policy": "Omitted output links count as misses for known positive edges; invalid/unknown outputs remain visible. Do not score unknown truth as a known negative.",
+      "direction": "More supported correct links; fewer invented links.",
+      "implementation": "Not implemented; requires L08."
+    },
+    {
+      "id": "M_DOMAIN",
+      "definition": "Source-specific balanced all-attempt classification, class precision/recall and coverage; preserve spam, phishing, flow attack and source-unit distinctions.",
+      "denominator": "Each source-specific reviewed target, independently; never one pooled email/network accuracy.",
+      "failure_policy": "Report unreviewed labels, missing fields, invalid predictions and source-level exclusions explicitly.",
+      "direction": "Higher per-target correctness with class support disclosed.",
+      "implementation": "External-source dataset adapters and verified mappings pending."
+    },
+    {
+      "id": "M_PROPERTY",
+      "definition": "Mean per-supported-class all-attempt correctness for allowed/denied/unknown, with three-way confusion, definitive coverage and measured/derived breakdowns.",
+      "denominator": "Every planned scoped property case, grouped by independent host/image/configuration lineage; report any absent class.",
+      "failure_policy": "Correct unknown is a legitimate property answer; execution failure is distinct and incorrect. Denied access never proves a safe host.",
+      "direction": "Higher class-balanced correctness.",
+      "implementation": "Existing balanced_correct_fraction_all_attempts_percent; current data has no independent held-out families."
+    },
+    {
+      "id": "M_COLLECTION",
+      "definition": "Field-level raw-to-normalized correctness and collection coverage, plus reviewed applicability precision/recall when vulnerability truth exists.",
+      "denominator": "All planned targets/fields/properties in separately declared collection, replay and applicability strata.",
+      "failure_policy": "Distinguish closed, filtered, unreachable, timeout, unverified candidate and verified applicability.",
+      "direction": "Higher extraction/applicability correctness at disclosed coverage.",
+      "implementation": "Independent broad raw-replay/live/applicability component pending."
+    },
+    {
+      "id": "M_RESOURCES",
+      "definition": "A vector: paired correctness, complete outcome coverage, known tokens, unknown-usage attempts, calls/retries, timer-scope distributions and provider-reported cost where available. No invented unified efficiency score.",
+      "denominator": "All planned attempts and declared timer scopes under the same frozen service/routing policies.",
+      "failure_policy": "Failed attempts retain known cost/time; missing usage remains unknown. Judge cost/time is separate.",
+      "direction": "Tradeoff description; no practical-superiority claim without an agreed effect/resource target.",
+      "implementation": "Some existing call/time/token artifacts; completeness, scope distributions and full ledger pending."
+    },
+    {
+      "id": "M_RUBRIC",
+      "definition": "Criterion-specific ordinal score distributions, paired case/family effects, calibration agreement and assessment coverage.",
+      "denominator": "All planned report candidates and each criterion's eligible/failed/null counts, with source/group pairing preserved.",
+      "failure_policy": "Missing reports, judge failures and null criteria remain visible. No success-only result is called accuracy.",
+      "direction": "Better calibrated ratings with uncertainty; not analyst time saved or expert truth.",
+      "implementation": "Existing uncalibrated ordinal means and coverage; J01/J04 remain open."
+    },
+    {
+      "id": "M_LINKS",
+      "definition": "Grounded exact structured-link set accuracy and balanced case accuracy, with micro link precision/recall/F1 and canonical-support diagnostics.",
+      "denominator": "Every planned selected case; exact link sets and positive/negative classes shown separately; micro counts use unique edges.",
+      "failure_policy": "Missing/failed outputs earn no exact-set/correct-rejection credit and miss positive gold links. Unanswered negatives and partial completion remain visible. Unsupported annotation protocols fail before spending.",
+      "direction": "Higher grounded exact/balanced accuracy is better; false-link and missingness diagnostics must accompany it."
+    },
+    {
+      "id": "M_ASSOC_STATE",
+      "definition": "Equal-family within observable-state correctness, then equal positive/negative/insufficient state weights; per-view coverage, over-abstention, unsupported definite answers and failure counts.",
+      "denominator": "Every planned in-scope attempt; binary metrics use only determinate truth and disclose all insufficient targets.",
+      "failure_policy": "Failed/unavailable/malformed output earns no uncertainty credit; an unanswerable empty graph is never a correct rejection.",
+      "direction": "Higher state correctness and appropriate abstention; lower unsupported definite answers and over-abstention at explicit coverage."
+    },
+    {
+      "id": "M_PRESENTATION",
+      "definition": "Balanced parent-class correctness on binding cases requiring every planned view to be correct; report base/per-view accuracy, paired definite agreement and privately aligned exact logical graphs separately. Activity robustness is secondary. Stable wrong answers do not earn joint correctness.",
+      "denominator": "All selected original binding parents with every planned view retained, including failed/missing outputs. Within each original parent views are dependent; inference groups are original ancestral families.",
+      "failure_policy": "Missing/invalid/unknown predictions are not definite agreements or robust correct answers. Conditional both-answered agreement carries coverage; all-planned agreement and joint quality remain visible.",
+      "direction": "Higher joint correctness and paired agreement with maintained base accuracy are preferable; neither agreement alone nor a zero false-link count establishes useful accuracy."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C00",
+      "statement": "Specified software contracts pass the recorded regression checks.",
+      "population": "Named offline/mocked contracts in the recorded code/runtime environment.",
+      "inference_unit": "Named contract or independently specified mutation fixture.",
+      "dataset_ids": [
+        "DS_CONTRACTS"
+      ],
+      "control_ids": [
+        "CONTRACT_ASSERTIONS"
+      ],
+      "primary_metric": "M_CONTRACTS",
+      "secondary_metrics": [],
+      "uncertainty": "Report named outcomes and not-run checks; no sampling/generalization interval inferred from a pass count.",
+      "decision_rule": "Conclude only that the named checks passed on the recorded snapshot; any known failure remains documented.",
+      "minimum_evidence": [
+        "Recorded test outcomes and source/runtime identifiers",
+        "Explicit scope of contracts, skips and mutation expectations"
+      ],
+      "excluded_inferences": [
+        "Model threat-detection accuracy",
+        "All-label validity",
+        "Production correctness"
+      ],
+      "blocking_issues": []
+    },
+    {
+      "id": "C01",
+      "statement": "Within the fixed synthetic policy panel and observed serving conditions, baseline and cyclic have the reported signed difference in all-attempt end-to-end association correctness, with mistakes, abstentions, failures and resource coverage retained.",
+      "population": "Synthetic controlled cases satisfying explicit operational-policy axioms and separately implemented consistency checks; not observed incidents or expert-validated security labels.",
+      "inference_unit": "Constructed ancestral family grouping crossed with planned repetitions; independence/exchangeability are conditional resampling assumptions, not facts established by unique IDs.",
+      "dataset_ids": [
+        "DS_CONTROLLED"
+      ],
+      "control_ids": [
+        "BASELINE_ORIGINAL",
+        "CYCLIC",
+        "REF_MAJORITY",
+        "REF_OVERLAP",
+        "REF_JOIN",
+        "SEMANTIC_VALIDATION",
+        "EXACT_INTERACTIONS"
+      ],
+      "primary_metric": "M_CORR_BA",
+      "secondary_metrics": [
+        "M_DET_BA",
+        "M_NEGATIVE_CONTROLS",
+        "M_RESOURCES",
+        "M_LINKS"
+      ],
+      "uncertainty": "Paired family-aware intervals for one run; final study must also account for planned run variability without treating runs or variants as new independent incidents.",
+      "decision_rule": "Report signed effect, interval and all strata. Positive evidence needs an interval above zero; an interval crossing zero is inconclusive. This comparison never identifies communication as the cause.",
+      "minimum_evidence": [
+        "Explicit synthetic labels checked by a separate executable validator, with repaired annotation rules",
+        "Frozen primary stratum and family/stratum weighting",
+        "Complete paired attempts and scored transparent references",
+        "Predeclared repetitions and uncertainty analysis"
+      ],
+      "excluded_inferences": [
+        "Communication causality",
+        "Unseen attack-mechanism or production accuracy",
+        "Vulnerability scanning correctness",
+        "Human-independent semantic validity: no reviewer is available; label correctness is conditional on the synthetic operational policy.",
+        "Authentication of arbitrary real approval/receiver/binding evidence or classification of real operator intent.",
+        "Isolated reasoning quality or communication benefit conditional on successful/definite outputs.",
+        "A passing historical usability gate, or pure model/API speed from client wall time."
+      ],
+      "blocking_issues": [
+        "L01",
+        "L02",
+        "L04",
+        "L06",
+        "R03",
+        "R06",
+        "R08",
+        "D03",
+        "D05",
+        "E02",
+        "E05",
+        "E07",
+        "E08",
+        "E09",
+        "E13",
+        "E17",
+        "D13",
+        "E18",
+        "E12"
+      ],
+      "control_policy_note": "Default two-arm runs use legacy cyclic behavior. The revision-control profile nests an original-baseline comparison against profiled cyclic behavior; keep policy identities separate and do not pool them.",
+      "accepted_limitations": [
+        "L05",
+        "L03",
+        "D12",
+        "E16"
+      ],
+      "scope_conditions": "Labels are conditional on the declared synthetic operational policy and separate executable checks; no human-independent semantic validation, deployment accuracy or expert equivalence is claimed. Approval authenticity, authoritative binding intervals and gateway clock source are explicit simulation axioms; real authentication and operator intent are excluded. Initial scope is a fixed, prespecified controlled panel/grid; no independently sampled incident or real-world applicability claim. D12 is accepted only for this initial scope. User-adopted all-attempt workflow interpretation: the old usability gate remains failed, not a successful-case filter. No isolated reasoning-quality or universal communication attribution; realized failures remain outcomes. No result is claimed for an unrun component.",
+      "estimand": "end_to_end_all_attempt_workflow_correctness"
+    },
+    {
+      "id": "C02",
+      "statement": "Within the fixed synthetic policy panel and observed serving conditions, bounded peer-informed revision and independent source-local revision have the reported signed difference in all-attempt workflow association correctness. Realized completion, repairs and retry behavior are part of this workflow comparison.",
+      "population": "Synthetic controlled cases satisfying explicit operational-policy axioms and separately implemented consistency checks; not observed incidents or expert-validated security labels.",
+      "inference_unit": "Family and planned repetition; dependent variants remain together.",
+      "dataset_ids": [
+        "DS_CONTROLLED"
+      ],
+      "control_ids": [
+        "BASELINE_ORIGINAL",
+        "BASELINE_REVISE",
+        "CYCLIC",
+        "REF_MAJORITY",
+        "REF_OVERLAP",
+        "REF_JOIN",
+        "SEMANTIC_VALIDATION",
+        "EXACT_INTERACTIONS"
+      ],
+      "primary_metric": "M_CORR_BA",
+      "secondary_metrics": [
+        "M_DET_BA",
+        "M_NEGATIVE_CONTROLS",
+        "M_RESOURCES",
+        "M_LINKS"
+      ],
+      "uncertainty": "Paired inference across independent families and planned complete repetitions. Method and precision target must be reviewed under R06/E08 before final-test freeze.",
+      "decision_rule": "Estimate and report the signed cyclic-minus-independent-revision all-attempt workflow effect and conditional family/run uncertainty. Report every failure, unmatched invocation and protocol deviation. An interval crossing zero is inconclusive, never equivalence. Directional interpretation requires verified design/source identity and disclosed serving assumptions; no isolated reasoning-quality claim.",
+      "minimum_evidence": [
+        "Identical planned policy, original observations and primary/review/synthesis rules, with actual source/instruction mismatches and missing invocations reported.",
+        "All planned case/arm/repetition units retained, including unfinished/error/abstaining/wrong outputs; no completed-only primary comparison.",
+        "Versioned formal synthetic labels and a separately implemented executable semantic check, not independent human review.",
+        "Prespecified panels, repetitions, order, endpoints, analysis and limits; actual repeated results and resource coverage required before conclusions."
+      ],
+      "excluded_inferences": [
+        "Equal physical computation from equal call counts",
+        "A causal claim about arbitrary autonomous agents or all cyclic topologies",
+        "Production superiority or practical benefit without separate evidence",
+        "Human-independent semantic validity: no reviewer is available; label correctness is conditional on the synthetic operational policy.",
+        "Authentication of arbitrary real approval/receiver/binding evidence or classification of real operator intent.",
+        "Isolated reasoning quality or communication benefit conditional on successful/definite outputs.",
+        "A passing historical usability gate, or pure model/API speed from client wall time."
+      ],
+      "blocking_issues": [
+        "R02",
+        "R03",
+        "R05",
+        "R06",
+        "R08",
+        "L01",
+        "L02",
+        "L04",
+        "L06",
+        "D03",
+        "D05",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E13",
+        "E17",
+        "D13",
+        "E18",
+        "E12"
+      ],
+      "tests_communication_beyond_revisions": true,
+      "resource_matching_limit": "one_source_review_v2 implements and verifies equal scheduled review opportunities, shared instructions, per-call limits and retry policy. Peer information changes prompt contents/length and realized input/output work. The conclusion is about supplied peer information under this declared policy, not equal physical computation; backend and repeated-run constraints remain E02/E03 work.",
+      "accepted_limitations": [
+        "L05",
+        "L03",
+        "D12",
+        "E16"
+      ],
+      "scope_conditions": "Labels are conditional on the declared synthetic operational policy and separate executable checks; no human-independent semantic validation, deployment accuracy or expert equivalence is claimed. Approval authenticity, authoritative binding intervals and gateway clock source are explicit simulation axioms; real authentication and operator intent are excluded. Initial scope is a fixed, prespecified controlled panel/grid; no independently sampled incident or real-world applicability claim. D12 is accepted only for this initial scope. User-adopted all-attempt workflow interpretation: the old usability gate remains failed, not a successful-case filter. No isolated reasoning-quality or universal communication attribution; realized failures remain outcomes. No result is claimed for an unrun component.",
+      "estimand": "end_to_end_all_attempt_workflow_correctness"
+    },
+    {
+      "id": "C03",
+      "statement": "Domain specialists achieve the reported performance on independently held-out external observations for explicitly defined source-specific targets.",
+      "population": "Selected source/campaign/session/host groups, outside any retrieval or development lineage.",
+      "inference_unit": "Source-defined email/campaign or network session/capture group, never arbitrary duplicated rows.",
+      "dataset_ids": [
+        "DS_EXTERNAL_EMAIL",
+        "DS_EXTERNAL_NETWORK"
+      ],
+      "control_ids": [
+        "BASELINE_ORIGINAL",
+        "REF_MAJORITY"
+      ],
+      "primary_metric": "M_DOMAIN",
+      "secondary_metrics": [
+        "M_RESOURCES"
+      ],
+      "uncertainty": "Group-aware source-specific intervals and independent source/format strata; no pooled multi-domain percentage.",
+      "decision_rule": "Report source-specific target results, class support and provenance. A specialist result does not establish an architecture communication effect.",
+      "minimum_evidence": [
+        "Verified source version and label semantics",
+        "Reviewed phishing labels where the source only labels spam",
+        "Faithful preservation of observed fields",
+        "Lineage-aware holdout and retrieval isolation",
+        "Source-specific sampling and uncertainty plan"
+      ],
+      "excluded_inferences": [
+        "Spam equals phishing",
+        "Network flow labels prove an associated email or compromise",
+        "Standalone specialist success establishes cyclic advantage"
+      ],
+      "blocking_issues": [
+        "D01",
+        "D02",
+        "D07",
+        "D12",
+        "R06",
+        "R08",
+        "L04",
+        "L05",
+        "L07",
+        "X02",
+        "X04"
+      ]
+    },
+    {
+      "id": "C04",
+      "statement": "Architecture differences persist on a separately scored hybrid component using external observations and explicitly constructed interaction truth.",
+      "population": "Reviewed held-out source-lineage groups with preserved originals and declared transformations.",
+      "inference_unit": "Original source/campaign/session lineage group crossed with constructed variants and repetitions.",
+      "dataset_ids": [
+        "DS_HYBRID"
+      ],
+      "control_ids": [
+        "BASELINE_ORIGINAL",
+        "BASELINE_REVISE",
+        "CYCLIC",
+        "REF_MAJORITY",
+        "REF_OVERLAP",
+        "REF_JOIN"
+      ],
+      "primary_metric": "M_CORR_BA",
+      "secondary_metrics": [
+        "M_EDGE",
+        "M_DET_BA",
+        "M_NEGATIVE_CONTROLS",
+        "M_RESOURCES"
+      ],
+      "uncertainty": "Paired source-lineage/run-aware intervals with constructed-variant dependence preserved; original and hybrid results remain separate.",
+      "decision_rule": "Treat replication of the signed effect as supporting conditional transfer only when provenance, label review and comparator requirements pass. Constructed relations are never described as naturally observed incidents.",
+      "minimum_evidence": [
+        "Traceable transformations and preserved source records",
+        "Independent edge/incident and answerability review",
+        "Frozen hybrid sampling/weighting and validated controls",
+        "All planned attempts and per-source/capability reports"
+      ],
+      "excluded_inferences": [
+        "Observed real-world email-to-network incidents",
+        "Direct paper reproduction",
+        "Pooling original and constructed truth without distinction"
+      ],
+      "blocking_issues": [
+        "D01",
+        "D02",
+        "D06",
+        "D08",
+        "R02",
+        "R03",
+        "R06",
+        "R08",
+        "L04",
+        "L05",
+        "L08",
+        "X02",
+        "X03",
+        "X04",
+        "E02",
+        "E08"
+      ]
+    },
+    {
+      "id": "C05",
+      "statement": "The IP agent correctly assesses the specified configuration property at the stated host/service scope.",
+      "population": "Recorded property cases, with current development observations reported separately from any future independent held-out image/configuration families.",
+      "inference_unit": "Measured host/image/configuration group; derived variants are dependent.",
+      "dataset_ids": [
+        "DS_IP_PROPERTY"
+      ],
+      "control_ids": [
+        "BASELINE_ORIGINAL",
+        "CYCLIC",
+        "REF_PROPERTY"
+      ],
+      "primary_metric": "M_PROPERTY",
+      "secondary_metrics": [
+        "M_RESOURCES"
+      ],
+      "uncertainty": "Report measured/derived and class support separately; broader intervals require independent held-out families, not twelve nominal independent hosts.",
+      "decision_rule": "Report exact scoped allowed/denied/unknown results and coverage. No cyclic communication advantage is inferred from this IP-only component.",
+      "minimum_evidence": [
+        "Independent configuration/protocol verification",
+        "Measured-versus-derived lineage",
+        "All expected classes and known-case definitive coverage",
+        "Held-out host/configuration families before generalization claims"
+      ],
+      "excluded_inferences": [
+        "Denied anonymous FTP means safe host",
+        "Whole-host maliciousness",
+        "CVE applicability or multi-domain communication ability"
+      ],
+      "blocking_issues": [
+        "IP01",
+        "IP06",
+        "L05",
+        "L07",
+        "R06",
+        "R08"
+      ]
+    },
+    {
+      "id": "C06",
+      "statement": "The collection/normalization pipeline faithfully extracts observed host/service facts and identifies only independently verified applicable vulnerabilities within tested configurations.",
+      "population": "Independent controlled measured configurations and raw capture/replay sources; current synthetic HTTPS bindings do not satisfy this population.",
+      "inference_unit": "Host/configuration/capture family and raw field/property with explicit observation status.",
+      "dataset_ids": [
+        "DS_IP_END_TO_END"
+      ],
+      "control_ids": [
+        "BASELINE_ORIGINAL",
+        "CYCLIC",
+        "REF_CAPTURE"
+      ],
+      "primary_metric": "M_COLLECTION",
+      "secondary_metrics": [
+        "M_PROPERTY",
+        "M_RESOURCES"
+      ],
+      "uncertainty": "Configuration-family and target/field coverage with independently verified applicability; separate live collection variation from frozen reasoning variation.",
+      "decision_rule": "Support only the tested fields/configurations and measured collection status. Keyword CVE candidates never count as verified applicability.",
+      "minimum_evidence": [
+        "Immutable raw tool/protocol artifacts",
+        "Independent configuration and applicability verification",
+        "Negative, vulnerable, exposed, missing and failed-observation controls",
+        "Separate replay, collection, normalization and reasoning endpoints"
+      ],
+      "excluded_inferences": [
+        "Current synthetic mappings validate scanning",
+        "Open port alone proves attack",
+        "External flow labels establish host vulnerability"
+      ],
+      "blocking_issues": [
+        "IP01",
+        "IP02",
+        "IP03",
+        "IP04",
+        "IP06",
+        "L02",
+        "L04",
+        "L05",
+        "L07",
+        "E11",
+        "X02"
+      ]
+    },
+    {
+      "id": "C07",
+      "statement": "The compared implementations exhibit the reported quality, reliability and resource tradeoffs under the declared execution conditions.",
+      "population": "Every planned arm/case/run/attempt in the same frozen experiment, including failures and interrupted work.",
+      "inference_unit": "Paired case/run and family for outcome measures; declared timer scopes for runtime measurements.",
+      "dataset_ids": [
+        "DS_CONTROLLED",
+        "DS_RUN_LEDGER"
+      ],
+      "control_ids": [
+        "BASELINE_ORIGINAL",
+        "BASELINE_REVISE",
+        "CYCLIC",
+        "RESOURCE_MEASUREMENT"
+      ],
+      "primary_metric": "M_RESOURCES",
+      "secondary_metrics": [
+        "M_CORR_BA",
+        "M_NEGATIVE_CONTROLS"
+      ],
+      "uncertainty": "Report paired differences/distributions across repetitions and service conditions; relate correctness and completion to known resource usage and unknown-usage rates.",
+      "decision_rule": "Describe measured tradeoffs. Practical superiority, monetary savings or equal-compute causality require agreed effect/resource targets and complete relevant measurement.",
+      "minimum_evidence": [
+        "Complete planned-case ledger",
+        "Named timer scopes and actual routing where known",
+        "Known versus unknown usage and retry/repair accounting",
+        "Separate judge cost and preserved quality/coverage outcomes",
+        "R06 practical-effect and precision review before practical-benefit claims"
+      ],
+      "excluded_inferences": [
+        "Partial token totals are exact billing",
+        "Model-only timing is end-to-end scan latency",
+        "Lower usage obtained by failed/abstaining output is better efficiency"
+      ],
+      "blocking_issues": [
+        "R02",
+        "R06",
+        "R08",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E09",
+        "E10",
+        "E11",
+        "E12",
+        "E13"
+      ]
+    },
+    {
+      "id": "C08",
+      "statement": "Saved reports achieve the reported calibrated evidence-grounded rubric ratings at the disclosed assessment coverage.",
+      "population": "Frozen report candidates from every planned arm/case/run plus an independently reviewed calibration sample.",
+      "inference_unit": "Source family and paired case/run/report candidate; individual extracted claims are not independent trials.",
+      "dataset_ids": [
+        "DS_REPORTS"
+      ],
+      "control_ids": [
+        "BASELINE_ORIGINAL",
+        "CYCLIC",
+        "JUDGE",
+        "REVIEWED_CALIBRATION"
+      ],
+      "primary_metric": "M_RUBRIC",
+      "secondary_metrics": [
+        "M_EDGE",
+        "M_RESOURCES"
+      ],
+      "uncertainty": "Criterion-specific paired family-aware comparisons, ordinal distributions, calibration disagreement and sensitivity to missing/failed assessments.",
+      "decision_rule": "Keep judge scores auxiliary. Interpret a rating difference as calibrated rubric evidence only within reviewed coverage; never replace binary/edge ground truth or infer human benefit.",
+      "minimum_evidence": [
+        "Independent reviewed calibration and adjudication",
+        "Evidence/quote and material-claim extraction checks",
+        "Blinded/style-sensitivity assessment",
+        "Criterion-specific failures, nulls, coverage and uncertainty",
+        "Detector/judge source-semantics preservation"
+      ],
+      "excluded_inferences": [
+        "LLM scores are expert-validated detection accuracy",
+        "Analyst time saved, confidence or decision improvement",
+        "Judge-selected claims exhaust all factual errors"
+      ],
+      "blocking_issues": [
+        "J01",
+        "J02",
+        "J03",
+        "J04",
+        "J05",
+        "L05",
+        "L08",
+        "E14"
+      ]
+    },
+    {
+      "id": "C09",
+      "statement": "On the separately selected synthetic partial-evidence component, workflows have the reported all-attempt positive/negative/insufficient-state correctness and execution outcomes; no initial-study result is claimed if this component is unrun.",
+      "population": "The frozen separately scored uncertainty views of inspected binding families; not additional independent incidents or production partial-data accuracy.",
+      "inference_unit": "Ancestral family with dependent base contrasts/views, crossed with declared repetitions.",
+      "dataset_ids": [
+        "DS_UNCERTAINTY"
+      ],
+      "control_ids": [
+        "BASELINE_ORIGINAL",
+        "CYCLIC",
+        "BASELINE_REVISE",
+        "REF_MAJORITY",
+        "REF_OVERLAP",
+        "REF_JOIN",
+        "REF_STATE",
+        "SEMANTIC_VALIDATION",
+        "EXACT_INTERACTIONS"
+      ],
+      "primary_metric": "M_ASSOC_STATE",
+      "secondary_metrics": [
+        "M_LINKS",
+        "M_RESOURCES"
+      ],
+      "uncertainty": "Paired family-aware diagnostic intervals; repeated frozen runs/provider variation must be evaluated before empirical conclusions.",
+      "decision_rule": "Supporting/exploratory, separate from C02 primary hypothesis; no equivalence claim from an interval crossing zero. Always report per-state/view counts and execution failures.",
+      "minimum_evidence": [
+        "Independent executable source/answerability checks, not human review",
+        "Shared evidence-aware output contract and complete planned attempts",
+        "No unknown graph scored as a known negative",
+        "Frozen repetitions/resource/provider settings and actual outcomes"
+      ],
+      "excluded_inferences": [
+        "Balanced activity-detection accuracy on this all-positive component",
+        "Complete graph truth with mixed known-positive and unknown additional edges",
+        "Unseen mechanism/real-world accuracy or expert validity",
+        "Isolated reasoning quality or communication benefit conditional on successful/definite outputs.",
+        "A passing historical usability gate, or pure model/API speed from client wall time."
+      ],
+      "blocking_issues": [
+        "D08",
+        "E02",
+        "E03",
+        "E04",
+        "E06",
+        "E08",
+        "E17",
+        "D13",
+        "E18",
+        "E12"
+      ],
+      "accepted_limitations": [
+        "L03",
+        "L05",
+        "D12",
+        "E16"
+      ],
+      "scope_conditions": "Synthetic credential/authorization/clock/binding axioms and same-assistant separate executable validation; no independent human/expert review. Single candidate event per partial graph, no pooling with complete primary results. Initial scope is a fixed, prespecified controlled panel/grid; no independently sampled incident or real-world applicability claim. D12 is accepted only for this initial scope. User-adopted all-attempt workflow interpretation: the old usability gate remains failed, not a successful-case filter. No isolated reasoning-quality or universal communication attribution; realized failures remain outcomes. No result is claimed for an unrun component.",
+      "tests_communication_beyond_revisions": true,
+      "resource_matching_limit": "Matched review opportunity and request policy, not equal physical computation, realized tokens or backend internals.",
+      "estimand": "end_to_end_all_attempt_workflow_correctness"
+    },
+    {
+      "id": "C10",
+      "statement": "On separately selected synthetic mechanism/renderer components, workflows have the reported all-attempt association correctness and coverage under the declared group exclusions; no unrun or external transfer is inferred.",
+      "population": "Separately constructed mechanism and renderer exclusion cohorts; no pristine inspected holdout or unseen real attack inference.",
+      "inference_unit": "Ancestral design group and declared mechanism/renderer groups, with dependent contrasts and prespecified repetitions.",
+      "dataset_ids": [
+        "DS_MECHANISM",
+        "DS_RENDERER"
+      ],
+      "control_ids": [
+        "BASELINE_ORIGINAL",
+        "CYCLIC",
+        "BASELINE_REVISE",
+        "REF_MAJORITY",
+        "REF_OVERLAP",
+        "REF_JOIN",
+        "SEMANTIC_VALIDATION",
+        "EXACT_INTERACTIONS"
+      ],
+      "primary_metric": "M_CORR_BA",
+      "secondary_metrics": [
+        "M_ASSOC_STATE",
+        "M_LINKS",
+        "M_RESOURCES"
+      ],
+      "uncertainty": "Paired family-aware diagnostic intervals; repeated frozen runs/provider variation must be evaluated before empirical conclusions.",
+      "decision_rule": "Exploratory supporting comparisons kept separate from C02. Report each declared cohort, split and group, coverage and paired effects; crossing-zero intervals are inconclusive, not equivalence.",
+      "minimum_evidence": [
+        "Constructed and separately checked cohort sources and exact interactions",
+        "Zero declared-group overlap and no cross-split ancestral derivatives",
+        "All arms receive native observations and the same public policy",
+        "Disclosed public reference ceilings, frozen repetitions and actual user-run outcomes"
+      ],
+      "excluded_inferences": [
+        "Unseen real attack or external source generalization",
+        "Independent expert annotation validity",
+        "Necessity of multi-agent reasoning",
+        "Pooling dependent cohorts into an independent sample",
+        "Isolated reasoning quality or communication benefit conditional on successful/definite outputs.",
+        "A passing historical usability gate, or pure model/API speed from client wall time."
+      ],
+      "blocking_issues": [
+        "D02",
+        "D09",
+        "A02",
+        "A03",
+        "R06",
+        "E02",
+        "E03",
+        "E08",
+        "E17",
+        "D13",
+        "E18",
+        "E12"
+      ],
+      "accepted_limitations": [
+        "L03",
+        "L05",
+        "D12",
+        "E16"
+      ],
+      "scope_conditions": "Planned supporting synthetic mechanism/renderer comparisons with same-assistant separate executable validation and explicit construction inspection. Source/group exclusion and native-format access require verification before use. Initial scope is a fixed, prespecified controlled panel/grid; no independently sampled incident or real-world applicability claim. D12 is accepted only for this initial scope. User-adopted all-attempt workflow interpretation: the old usability gate remains failed, not a successful-case filter. No isolated reasoning-quality or universal communication attribution; realized failures remain outcomes. No result is claimed for an unrun component.",
+      "tests_communication_beyond_revisions": true,
+      "resource_matching_limit": "Matched review opportunity and request policy, not equal physical computation, realized tokens or backend internals.",
+      "estimand": "end_to_end_all_attempt_workflow_correctness"
+    },
+    {
+      "id": "C11",
+      "statement": "On a separately selected finite presentation component, workflows have the reported all-attempt joint/per-view correctness, agreement and graph stability; dependent views and failures remain included.",
+      "population": "The fixed six-variant-per-family subset of inspected architecture_v7 cases and its five nonbase presentation views; no new independent incidents or universal invariance claim.",
+      "inference_unit": "Original parent case nested in its original ancestral family, crossed with prespecified repetitions; all views retained together.",
+      "dataset_ids": [
+        "DS_PRESENTATION"
+      ],
+      "control_ids": [
+        "BASELINE_ORIGINAL",
+        "CYCLIC",
+        "BASELINE_REVISE",
+        "REF_MAJORITY",
+        "REF_OVERLAP",
+        "REF_JOIN",
+        "SEMANTIC_VALIDATION",
+        "EXACT_INTERACTIONS"
+      ],
+      "primary_metric": "M_PRESENTATION",
+      "secondary_metrics": [
+        "M_CORR_BA",
+        "M_DET_BA",
+        "M_LINKS",
+        "M_RESOURCES"
+      ],
+      "uncertainty": "Paired family-aware diagnostic intervals; repeated frozen runs/provider variation must be evaluated before empirical conclusions.",
+      "decision_rule": "Report paired all-planned changes and family-aware intervals alongside base accuracy and all-view joint correctness. Conditional agreement alone is insufficient; no equivalence claim from crossing-zero intervals.",
+      "minimum_evidence": [
+        "Independent executable preservation of parent labels AND exact event meaning",
+        "All planned base/view pairs retained with private identifier/event alignment",
+        "Native changed field/header/record order reaches all architectures",
+        "Joint quality and per-view accuracy accompany agreement and coverage",
+        "Frozen identical protocol/resource/provider settings and actual user-run outputs"
+      ],
+      "excluded_inferences": [
+        "Universal wording/presentation invariance",
+        "Independent semantic/human validation of arbitrary paraphrases",
+        "Counting derivatives as independent incidents or pooling with C02/C09/C10",
+        "Empirical architecture robustness from mocked or deterministic tests",
+        "Isolated reasoning quality or communication benefit conditional on successful/definite outputs.",
+        "A passing historical usability gate, or pure model/API speed from client wall time."
+      ],
+      "blocking_issues": [
+        "D09",
+        "A02",
+        "A03",
+        "R06",
+        "E02",
+        "E03",
+        "E08",
+        "E12"
+      ],
+      "accepted_limitations": [
+        "L03",
+        "L05",
+        "E16"
+      ],
+      "scope_conditions": "Supporting paired finite synthetic-policy sensitivity. Same-assistant independent executable checking; no human reviewer. Bounded whitelisted phrases and bijective identifiers preserve stated operational targets, not every possible real-world interpretation. User-adopted all-attempt workflow interpretation: the old usability gate remains failed, not a successful-case filter. No isolated reasoning-quality or universal communication attribution; realized failures remain outcomes. No result is claimed for an unrun component.",
+      "tests_communication_beyond_revisions": true,
+      "resource_matching_limit": "Matched review opportunity and request policy, not equal physical computation, realized tokens or backend internals.",
+      "estimand": "end_to_end_all_attempt_workflow_correctness"
+    },
+    {
+      "id": "C12",
+      "statement": "On the complete finite crossed configuration test grid, workflows have the reported all-attempt association correctness, false links, abstentions, failures and resource coverage across identity structure, source format and event load.",
+      "population": "864 constructed cases: 36 factor cells in EACH split, eight source contrasts per cell and separate session identities/records. 108 constructed session groups, not independent observed incidents.",
+      "inference_unit": "Within each split, the complete 36-cell finite configuration census, each with eight dependent contrasts; paired serving repetitions. Source-instance IDs do not establish independent incident sampling.",
+      "dataset_ids": [
+        "DS_CONFIGURATION"
+      ],
+      "control_ids": [
+        "BASELINE_ORIGINAL",
+        "CYCLIC",
+        "BASELINE_REVISE",
+        "REF_MAJORITY",
+        "REF_OVERLAP",
+        "REF_JOIN",
+        "SEMANTIC_VALIDATION",
+        "EXACT_INTERACTIONS"
+      ],
+      "primary_metric": "M_CORR_BA",
+      "secondary_metrics": [
+        "M_ASSOC_STATE",
+        "M_LINKS",
+        "M_RESOURCES"
+      ],
+      "uncertainty": "Paired family-aware diagnostic intervals; repeated frozen runs/provider variation must be evaluated before empirical conclusions.",
+      "decision_rule": "Report the separate component and every factor/cell, with all-attempt denominators. No pooling, preferred winner, equivalence or representative-population inference.",
+      "minimum_evidence": [
+        "Complete prespecified 6x3x2 grid and source-derived balanced contrasts",
+        "Separate semantic/mutation validation, exact links and zero ancestral/source-copy leakage",
+        "Identical source access and prospective model-interface/capacity checks",
+        "Prespecified repetitions and actual outcomes before empirical conclusions"
+      ],
+      "excluded_inferences": [
+        "Unseen real attack or external source generalization",
+        "Independent expert annotation validity",
+        "Necessity of multi-agent reasoning",
+        "Pooling dependent cohorts into an independent sample",
+        "Isolated reasoning quality or communication benefit conditional on successful/definite outputs.",
+        "A passing historical usability gate, or pure model/API speed from client wall time."
+      ],
+      "blocking_issues": [
+        "D02",
+        "D09",
+        "A02",
+        "A03",
+        "R06",
+        "E02",
+        "E03",
+        "E08",
+        "E17",
+        "D13",
+        "E18",
+        "E12"
+      ],
+      "accepted_limitations": [
+        "L03",
+        "L05",
+        "D12",
+        "E16"
+      ],
+      "scope_conditions": "Each split contains the entire specified grid, with distinct source instances and zero source-copy/ancestor crossing. Conditions and grammar are deliberately shared. Same-assistant separate executable validation; balanced detection, expert validity and real-world accuracy remain excluded. Initial scope is a fixed, prespecified controlled panel/grid; no independently sampled incident or real-world applicability claim. D12 is accepted only for this initial scope. User-adopted all-attempt workflow interpretation: the old usability gate remains failed, not a successful-case filter. No isolated reasoning-quality or universal communication attribution; realized failures remain outcomes. No result is claimed for an unrun component.",
+      "tests_communication_beyond_revisions": true,
+      "resource_matching_limit": "Matched review opportunity and request policy, not equal physical computation, realized tokens or backend internals.",
+      "estimand": "end_to_end_all_attempt_workflow_correctness"
+    }
+  ],
+  "statistics_policy": {
+    "primary_contrast": "CYCLIC minus BASELINE_REVISE on C02/M_CORR_BA, interpreted as all-attempt end-to-end workflow correctness. Original-baseline and configuration contrasts are supporting/descriptive.",
+    "current_primary_stratum": "binding in the candidate controlled component; all variants of every selected family. Current test has 96 binding cases in 12 families, not 96 independent incidents.",
+    "weighting": "Equal family weight within each truth class, then equal positive/negative class weights for the binding primary endpoint; equal planned-repetition weight. Other capabilities/components separate. Case-pooled aggregates are descriptive, never deployment prevalence.",
+    "planned_repetitions": 3,
+    "repetition_status": "Three repetitions prespecified for the initial workflow study before final execution. This is a variability floor, not a precision guarantee; no final-result-driven extension.",
+    "counterfactuals_are_independent": false,
+    "non_significance_proves_equivalence": false,
+    "uncertainty": "Frozen paired crossed family/run resampling with single-factor and leave-one-out sensitivities is implemented. Nominal ranges are conditional finite synthetic-panel sensitivities, not exact coverage or production confidence. E08 independent sampling and actual repeated model evidence remain unmet.",
+    "reporting": "Report all planned runs, strata, class support, stop reasons, unknown truth, unknown predictions and failures. A completed-case sensitivity analysis is secondary and cannot replace all-attempt results. Realized failures, abstentions and repairs are workflow outcomes; the historical usability thresholds are diagnostics and do not select runs or cases.",
+    "decision_rules": [
+      "An interval above zero supports only the prespecified directional contrast under its sampling/execution assumptions.",
+      "An interval crossing zero is inconclusive; it does not establish equal performance.",
+      "An interval below zero supports a comparator-favoring difference, which must be reported.",
+      "A confidence interval without source diversity does not establish production generalization.",
+      "The objective estimates differences, with a configurable 20-point engineering half-width reporting target. No useful-effect or equivalence margin is supplied; practical significance/equivalence claims remain excluded."
+    ],
+    "multiplicity": "C02 is the single intended primary research contrast. C01 and other endpoints are supporting/descriptive unless a new plan explicitly specifies additional confirmatory hypotheses and multiplicity handling before final test.",
+    "prevalence_sensitivity": "Explicit hypothetical positive prevalence 1%,10%,50%,90% with fixed family-macro class correctness; no deployment prevalence or transportability inferred.",
+    "precision_target_half_width_points": 20
+  },
+  "minimum_final_evidence": [
+    "Explicit synthetic operational labels and separate executable semantic/mutation checks. No independent human reviewer is available; formal-policy scope and accepted limits remain.",
+    "Implemented comparison controls with trace-level fairness and resource checks.",
+    "Lineage-preserving development/validation/test separation; final test remains outside performance-driven tuning.",
+    "Pre-execution code/configuration/data/source manifest and complete planned-attempt ledger.",
+    "Predeclared repetitions, sampling/precision analysis, failure policies, endpoint definitions and uncertainty implementation.",
+    "All planned outcomes, failures, nulls and baseline-favoring findings retained.",
+    "User-adopted workflow scope and unchanged failed historical usability assessment; no forced accuracy, cyclic win or successful-output subset."
+  ],
+  "excluded_claims": [
+    {
+      "claim": "Production or universal cybersecurity superiority",
+      "reason": "No representative longitudinal naturally occurring incident population is supplied by the current suite.",
+      "required_new_evidence": "A separate population/sampling/annotation study and validated deployment pipeline."
+    },
+    {
+      "claim": "Reproduction or direct numerical comparison of the paper's reported accuracy",
+      "reason": "The authors' exact private tasks, subsets, prompts and scoring are not available; sharing source corpora or a model name does not recreate the experiment.",
+      "required_new_evidence": "A separately specified reproduction with the original or adequately matched artifacts and denominators."
+    },
+    {
+      "claim": "Multiple agents are necessary or outperform a direct all-source model",
+      "reason": "A direct all-source single-model comparator is absent; R04 remains open.",
+      "required_new_evidence": "An equal-evidence, declared-resource direct-model experiment and corresponding claim/endpoint addition."
+    },
+    {
+      "claim": "Analyst time saved, human confidence or operational decision improvement",
+      "reason": "LLM rubric ratings do not measure human task outcomes; J06 remains open.",
+      "required_new_evidence": "A separately designed human task study with a manual baseline, measured outcomes and uncertainty."
+    },
+    {
+      "claim": "Isolated reasoning-quality, successful-case-only architecture benefit or pure model/API latency",
+      "reason": "The user selected end-to-end all-attempt workflow behavior, including repairs, abstentions, failures and client/serving conditions.",
+      "required_new_evidence": "A separately prespecified intervention/operational study with appropriate controls and validation; not post-hoc filtering of this study."
+    }
+  ],
+  "r01_closure_boundary": "A validated versioned mapping resolves missing experimental scope only. It does not resolve any other issue, perform independent review, establish statistical power, implement a study lock or support a positive result.",
+  "next_required_repairs": [
+    "E02/E08/E12: collect and analyze the prespecified repeated workflow studies only after separate paid authorization; retain serving/order/finite-panel uncertainty.",
+    "A06: keep arbitrary narrative truth and alternative semantic proof outside the exact structured endpoint.",
+    "Final sealing: verify source/configuration/data/interpretation locks and all planned attempt counts; no paid run from preparation."
+  ],
+  "revision_control_profile": {
+    "cli": "python evaluate_comparison.py --revision-control --dry-run",
+    "policy": "one_source_review_v2",
+    "arms": [
+      "baseline",
+      "baseline_revise",
+      "cyclic"
+    ],
+    "reviews_per_available_specialist": 1,
+    "source_unavailable": "Skip model calls explicitly in both review arms.",
+    "cyclic_exchange": "Frozen primary source findings/evidence answer bounded entity queries before one peer-informed review.",
+    "synthesis": "Same original evidence and latest specialist findings; peer transcripts are excluded in both controlled arms.",
+    "logical_calls_three_available_sources": {
+      "baseline": 4,
+      "baseline_revise": 7,
+      "cyclic": 7
+    },
+    "matching_scope": "Review opportunities, primary/review/synthesis instruction policy, model settings, per-call budgets and retry policy; measured per-case checks include failed/unmatched cases.",
+    "not_matched": [
+      "realized input/output tokens",
+      "physical computation",
+      "provider route or stochastic draws"
+    ],
+    "legacy_mode": "Without --revision-control the original two-arm graph policy and dataset default remain available. A profiled cyclic result must not be pooled with legacy cyclic results."
+  },
+  "reference_baselines": {
+    "protocol": "public_references_v6",
+    "free_cli": "python evaluate_comparison.py --references-only",
+    "normal_runs": "Automatic for registered controlled schema 6 through 12 protocols with their declared adapters; legacy protocols remain explicitly unsupported.",
+    "fitting": "Development-only global majority. Evaluation truth is joined after predictions; development-fit overlap is disclosed.",
+    "scope": "Correlation-only overlap/join; no detection prediction fabricated. Unknown/unsupported inputs abstain and remain in supported all-attempt denominators.",
+    "artifacts": [
+      "references/summary.json",
+      "references/metrics.csv",
+      "references/majority.jsonl",
+      "references/entity_overlap.jsonl",
+      "references/public_join.jsonl",
+      "reference_comparison.json"
+    ],
+    "limits": "Task-specific references, shared prepared evidence rather than token-selected views; descriptive all-attempt differences do not add significance/causal/generalization evidence."
+  },
+  "endpoint_ontology": {
+    "version": "evidence_targets_v1",
+    "definition": "docs/LABEL_ONTOLOGY.md",
+    "code": "state/label_ontology.py",
+    "scoring": "tools/ontology_metrics.py",
+    "scope": "Four explicit endpoints with supported positive/negative, insufficient evidence and out-of-scope truth; answerability and source availability are independent dimensions.",
+    "adapter": "Complete synthetic schema-6 compatibility only. New uncertain cases need explicit independently reviewed annotations; legacy missing predictions earn no uncertainty credit.",
+    "primary_metric_change": false
+  },
+  "observed_outcomes": {
+    "version": "controlled_outcomes_v1",
+    "code": "state/security_outcomes.py",
+    "definition": "docs/SECURITY_OUTCOMES.md",
+    "unit": "Case-level membership in overlapping observed-outcome strata; not independent outcome detector accuracy.",
+    "excluded": [
+      "successful compromise",
+      "causation",
+      "host safety",
+      "CVE applicability"
+    ],
+    "legacy_support": "No inferred typed outcomes for unsupported protocols."
+  },
+  "controlled_protocols": {
+    "architecture_v1": "Original complete synthetic regression; schema 6.",
+    "architecture_v2": "Exact action-scope repair candidate; schema 7; 468 cases in 18 families (78 development, 78 validation, 312 inspected-lineage test).",
+    "architecture_v3": "Complete temporal binding successor, schema 8; same 468 cases/18 inspected families as v2.",
+    "architecture_v4": "Separate synthetic receiver observation and clock uncertainty; schema 9; same 468 cases/18 inspected families as v3.",
+    "raw_http_policy_v1": "Complete raw HTTP policy, schema10, including the elementary and multi-event competition components.",
+    "raw_http_uncertainty_v1": "Supporting explicit partial-evidence component, schema11; never pooled with the complete comparison.",
+    "source_identity_policy_v1": "Supporting mechanism/native-renderer exclusion cohorts, schema12; source-bound exact event/port truth and separate component reporting.",
+    "raw_http_presentation_v1": "Schema13 paired derivatives using the unchanged raw HTTP policy; native source ordering, private event/identifier alignment and a portable retained parent corpus."
+  },
+  "independent_review_constraint": {
+    "availability": "unavailable_user_report",
+    "record": "docs/EVALUATION_PROGRESS.md",
+    "consequence": "Policy-conditional simulation study only; human semantic validation is absent, not replaced by automated tests.",
+    "required_alternative_evidence": [
+      "Separate executable policy/semantic checker",
+      "Adversarial/metamorphic mutations with specified expected behavior",
+      "Lineage and shortcut audits",
+      "Fair three-arm comparison and repeated frozen model evidence"
+    ],
+    "excluded_claims": [
+      "Independently human-reviewed cyber labels",
+      "Expert-equivalent explanation assessment",
+      "Real-world detection accuracy",
+      "Operational efficacy"
+    ]
+  },
+  "trust_policy_scope": "docs/TRUST_POLICY_SCOPE.md",
+  "semantic_validation": {
+    "code": "tools/semantic_validation.py",
+    "specification": "receiver_policy_semantics_v1",
+    "guide": "docs/SEPARATE_SEMANTIC_CHECKER.md",
+    "report": "docs/semantic_checks/architecture_v4.json",
+    "report_sha256": "b0cbf149195a1cede025ce32265804daeb95ed88717c37b5f0b3b0bfa8387b2e",
+    "independent_authorship": false,
+    "human_review": false,
+    "scope": "Complete schema-9 source grammar and named invariants only; does not repair D03/D04, expand capabilities or establish external validity."
+  },
+  "interaction_evaluation": {
+    "guide": "docs/EXACT_INTERACTION_EVALUATION.md",
+    "gold_annotation": "data/architecture_v4/links_v1.json",
+    "output_contract": "evidence_aware_incident_v1",
+    "selection": "Default registered interaction sidecars select the explicit association-answer contract in every architecture; legacy-output remains an explicit separate reproduction profile.",
+    "primary_endpoint_changed": false,
+    "uncertainty": "Descriptive link summaries until predeclared paired analysis is implemented; no free-text/causal claim.",
+    "answerability_policy": "Unknown activity does not suppress a definite association; explicit insufficient_evidence remains unanswered on answerable binary tasks and receives no correctness credit. No legacy false values are reinterpreted.",
+    "public_target": "The defined credential-threat link, independently of generic record association and approval/execution relationships. Apply explicit three-valued conditions and bounded source coverage."
+  },
+  "suite_identity": {
+    "protocol": "evaluation_identity_v1",
+    "code": "tools/evaluation_suites.py",
+    "guide": "docs/SUITE_IDENTITY.md",
+    "default_component": "DS_CONTROLLED",
+    "legacy_component_path": "data/evaluation_v5/tasks.json",
+    "reference_only_is_not_agent_evaluation": true,
+    "source_and_selection_hashes_distinct": true,
+    "metadata_is_model_input": false
+  },
+  "handoff_scope": "Plan 2.39 public-rule alignment requires local verification; prior paid outputs remain immutable. No paid evaluation, final-study execution or changed scientific claim is approved by this repair.",
+  "study_enforcement": {
+    "entry_point": "freeze_study.py freeze/check/run",
+    "access_history": "Original and successor families inspected; final protocol comparisons require explicit acknowledgement and do not claim an unseen holdout.",
+    "unlocked_run_policy": "Ordinary evaluation commands remain candidate/diagnostic runs with scientific_claim_authorized false.",
+    "snapshot_policy": "Pre-execution allowlisted exact source text, dependency versions, model/routing/budgets and all consumed dataset hashes. No .env or credentials.",
+    "resume_policy": "Complete upfront ledger; only planned units execute. Interrupted requests retained as failures with unknown remote usage. Completed artifact changes or lock/config drift reject resume."
+  },
+  "decision_policy": {
+    "version": "all_attempt_decisions_v3",
+    "primary_artifact": "summary.json primary_metrics; summary.csv",
+    "legacy_conditional_fields": "detection/final_classification/correlation retained with explicit conditional labels in summary metric_policy",
+    "uncertainty": "Explicit valid unknown differs from execution failure; neither earns binary correctness on a determinate target.",
+    "judge": "Ordinal means conditional on scored ratings with candidate/scored/unscored coverage; never detector accuracy."
+  },
+  "observation_origin_policy": "Export origin from source structured_data; never infer empirical measurement from captured wording. Synthetic bindings, clocks and certificate metadata remain simulated assertions. Unknown remains unknown.",
+  "communication_protocol": {
+    "version": "frozen_entity_observation_v2",
+    "definition": "tools/communication_protocol.py DEFINITION",
+    "query_policy": "Sorted exact source entity lookups, no model-selected question or new acquisition.",
+    "interpretation": "Peer-informed review versus source-local review under a bounded scripted protocol. No arbitrary autonomous investigation claim.",
+    "answer_policy": "Exact occurrence lookup plus explicitly scoped source-wide primary finding. Native network replies also carry the complete unchanged frozen identity source, including historical, conflicting and intermediate alias records; context is not a resolved path or association decision."
+  },
+  "construction_feature_policy": {
+    "protocol": "superficial_features_v1",
+    "fit": "Development labels only; one categorical closing/action/method/status feature at a time, frozen majority fallback.",
+    "reporting": "All-attempt overall/capability metrics; diagnostic only, not proof every shortcut is absent."
+  },
+  "context_information_policy": {
+    "review_profile": "one_source_review_v2",
+    "peers": "Lossless repeated-assessment deduplication, every inquiry retained.",
+    "relationships": "Identity/support/time/kind retained; shared entities and roles remain reconstructable from source records. Full proposals remain in audit state.",
+    "evidence": "Same complete frozen source observations for every arm; selected/omitted IDs recorded, no omissions on any current competition case.",
+    "capacity": "Named maximum-output mock fixtures for largest-source families and approval control, not empirical accuracy or a promise of native tokenizer/backend behavior."
+  },
+  "uncertainty_component_policy": "DS_UNCERTAINTY is supporting/exploratory, kept separate from complete primary DS_CONTROLLED. Unknown source truth is not negative; default complete commands/primary endpoint remain unchanged.",
+  "generalization_policy": {
+    "status": "native_cohorts_integrated_offline_checks_recorded_before_model_use",
+    "diagnostic": "generalization_groups_v1",
+    "implementation": "tools/generalization.py",
+    "design_file": "docs/GENERALIZATION_STUDY.json",
+    "design_sha256": "d9a890ddc7b5ffd8bb37267a8da270d84721f425abd99320f0aeba27c4a01949",
+    "planned_dataset_ids": [],
+    "existing_component_scope": "Narrative-family separation only, shared generation grammar and resolution rules. No generalization conclusion from diagnostic agreement or case count.",
+    "source_candidates": [
+      {
+        "dataset_id": "DS_MECHANISM",
+        "path": "data/architecture_mechanism_v1/tasks.json",
+        "sha256": "ec077de9b91f8a33434e876f656ef3ae79d0d10896d2b60ac10e3a9ac7fc0fa5",
+        "manifest_path": "data/architecture_mechanism_v1/tasks.manifest.json",
+        "manifest_sha256": "6c2ed87df1114573138de34212f27a7238882afe84ce45916f67b8a3bf6dd0f3",
+        "semantic_check_path": "docs/semantic_checks/architecture_mechanism_v1_validation_005.json",
+        "semantic_check_sha256": "a8af428954ef6128fe006414ef8b1abb80f8b43a6c117a9d93e48545a4b3085c",
+        "cases": 144,
+        "families": 18,
+        "runtime_adapter": "source_identity_policy_v1",
+        "reference_adapter": "public_references_v6",
+        "exact_interactions": "interaction_truth_v3_native_identity"
+      },
+      {
+        "dataset_id": "DS_RENDERER",
+        "path": "data/architecture_renderer_v1/tasks.json",
+        "sha256": "0540aad7bea529b0df12251170650d69ec41b6dfff2dac3cd2c2ec57fac80d94",
+        "manifest_path": "data/architecture_renderer_v1/tasks.manifest.json",
+        "manifest_sha256": "c2e2bf017165fd2bf306cabb33f78b6ca6dc087976570921d3af7db4492d695f",
+        "semantic_check_path": "docs/semantic_checks/architecture_renderer_v1_validation_005.json",
+        "semantic_check_sha256": "ec996f462764b06dfa818ed124258601619de82459cc22a651dd38a91ae18328",
+        "cases": 144,
+        "families": 18,
+        "runtime_adapter": "source_identity_policy_v1",
+        "reference_adapter": "public_references_v6",
+        "exact_interactions": "interaction_truth_v3_native_identity"
+      },
+      {
+        "dataset_id": "DS_CONFIGURATION",
+        "path": "data/architecture_configuration_v2/tasks.json",
+        "sha256": "7f778e565342bddd83190013e5847a7bbcc6461b7c7a81197dbcefcaceb3f020",
+        "manifest_path": "data/architecture_configuration_v2/tasks.manifest.json",
+        "manifest_sha256": "fa91d3af1afead0114258a3e45cd54cf593ebcb5488f4312e7861efc57bf03da",
+        "semantic_check_path": "docs/semantic_checks/architecture_configuration_v2_validation_001.json",
+        "semantic_check_sha256": "1aea0c01c410ce4939f1e845ff3e0312a48ed3328557b30313d4472f35722229",
+        "cases": 864,
+        "families": 108,
+        "runtime_adapter": "source_identity_policy_v1",
+        "reference_adapter": "public_references_v6",
+        "exact_interactions": "interaction_truth_v3_native_identity"
+      },
+      {
+        "dataset_id": "DS_CONFIGURATION_DRAFT",
+        "path": "data/architecture_configuration_v1/tasks.json",
+        "sha256": "a1c5b47e24676ec59ad139699cfffd3f6664cf32392f4bae98e6f64f43d63b2d",
+        "manifest_path": "data/architecture_configuration_v1/tasks.manifest.json",
+        "manifest_sha256": "f6a76a1a050555606dcb0cbeb2801e188cd3d511a07ea1d9ad944ee1eaded408",
+        "semantic_check_path": "docs/semantic_checks/architecture_configuration_v1_validation_001.json",
+        "semantic_check_sha256": "5a76dceff4d22b2f2d3c57ccf3b6f964ff1bf2a6b06e4e6d4c358e3485dfb7d8",
+        "cases": 288,
+        "families": 36,
+        "runtime_adapter": "source_identity_policy_v1",
+        "reference_adapter": "public_references_v6",
+        "exact_interactions": "interaction_truth_v3_native_identity"
+      }
+    ],
+    "candidate_dataset_ids": [
+      "DS_MECHANISM",
+      "DS_RENDERER",
+      "DS_CONFIGURATION",
+      "DS_CONFIGURATION_DRAFT"
+    ]
+  },
+  "presentation_policy": {
+    "version": "paired_presentation_v1",
+    "dataset_id": "DS_PRESENTATION",
+    "parent_component": "DS_CONTROLLED",
+    "selection": "Predeclared b000,b001,a00,a01,benign_shared,log_only per family, chosen without model outcomes.",
+    "views": [
+      "base",
+      "record_order",
+      "field_order",
+      "identifiers",
+      "phrasing",
+      "extra_identity"
+    ],
+    "scope": "Source parent hashes preserved; retain all derivatives in original families. Paired robustness is supporting, never substituted for C02 primary accuracy."
+  },
+  "investigation_budget_policy": {
+    "version": "investigation_budget_v1",
+    "default": {
+      "max_iterations": 12,
+      "max_inquiries": 26
+    },
+    "iteration_unit": "One specialist graph-node execution, including a target answering batch without inference; dispatcher and synthesis excluded. Not a token/compute budget.",
+    "inquiry_unit": "Distinct source/target/entity/observe_entity identity; not an extra model call.",
+    "supporting_sensitivity_profiles": {
+      "short_iterations": {
+        "max_iterations": 3,
+        "max_inquiries": 26
+      },
+      "no_peer_queries": {
+        "max_iterations": 12,
+        "max_inquiries": 0
+      },
+      "declared_default": {
+        "max_iterations": 12,
+        "max_inquiries": 26
+      },
+      "expanded_iterations": {
+        "max_iterations": 18,
+        "max_inquiries": 26
+      },
+      "expanded_inquiries": {
+        "max_iterations": 12,
+        "max_inquiries": 96
+      }
+    },
+    "pairing": "Same dataset, selected family/cases, repetitions, model/source/request policy and seed within each configuration; counterbalanced architecture/case order. Each supporting profile changes one limit relative to default.",
+    "reporting": "Retain all planned attempts, missing primaries/reviews, explicit unavailable skips, pending and unconsumed inquiries, enumerated unissued queries, stop reasons, source omissions and all-attempt correctness. Unknown completion/candidate coverage is not a pass.",
+    "inference_limit": "Offline scheduling fixtures validate implementation only. Actual budget sensitivity is user-run supporting evidence, separate from C02 default-policy results; no pooling or compute-equivalence claim."
+  },
+  "evidence_access_policy": {
+    "version": "full_public_records_v1",
+    "selection_tokens": 6000,
+    "require_full_unique_public_union": true,
+    "before_model_construction": "Reject controlled studies when any validated source union cannot fit the common complete-record allowance. This also guarantees every deduplicated subset fits regardless of order.",
+    "runtime": "Shared selector rejects omissions in controlled primary/review/synthesis requests. Exact selected IDs, omissions, domain counts and source-record hashes accompany captured prompts. Captured records are checked against frozen source facts; synthesis retains every public record.",
+    "scoring": "Altered or omitted frozen evidence invalidates predictions for correctness metrics. Missing/no request witnesses remain unverified, never reported as verified access. Failure/missing completion stays in all-attempt denominators.",
+    "scope": "Full source retention preserves the existing typed answerability state; it does not make intrinsically unknown labels answerable, certify citation semantics, guarantee every possible output fits the full request ceiling, or equalize realized tokens/computation. Total request estimates, local rejections and provider errors remain separate."
+  },
+  "proposal_policy": {
+    "version": "cooccurrence_coverage_v1",
+    "validation": "grounded_interactions_without_required_cooccurrences_v1",
+    "supported_entities": [
+      "valid_ipv4_literal",
+      "hostname_in_http_https_url"
+    ],
+    "candidate_window_seconds": 3600,
+    "unsupported_completeness": [
+      "bare_hostname",
+      "user_identity",
+      "ipv6",
+      "alias_translation_semantics",
+      "authoritative_temporal_resolution",
+      "causation"
+    ],
+    "semantics": "Shared-entity/time co-occurrence leads only. Presence is not association truth; absence cannot prohibit a source-supported grounded interaction. Legacy case-level output retains its prior citation requirement.",
+    "evaluation": "Private source-bound canonical interaction annotations, independently executable synthetic policy checks, no human review. Report log-event candidate recall/relevance, email-to-log paths within canonical support, known-negative candidate rates and unanswerable exclusions separately from final interaction accuracy. Canonical support need not enumerate every valid alternative proof.",
+    "scope": "Finite synthetic policy diagnostics, not detector accuracy, complete semantic/causal coverage, expert validation or independent incident samples."
+  },
+  "advice_stress_policy": {
+    "version": "advice_stress_v1",
+    "default": "none",
+    "profiles": {
+      "none": "No perturbation; record original primary findings for review tracing.",
+      "email_verdict_flip": "For an available definite email finding, swap benign/malicious only. Preserve confidence, summary, recommendations and evidence. This is a deliberately conflicting verdict field, not necessarily an error if the original was wrong.",
+      "peer_false_negative": "Change the first resolved observed answer for each requesting source to not_found. Retain truthful supporting records/IDs and all findings. At most one contradictory peer reply per requester; unavailable/no-hit replies are not changed."
+    },
+    "injection_inputs": "Only validated findings, query identities and public source evidence; no labels, architecture outcome, model score or judge.",
+    "visibility": "Profiles, original findings and mutation events are private evaluation traces, excluded from model contexts. Persist before later requests so interruptions retain known delivery.",
+    "evaluation": "All planned task outcomes plus source-original/effective/reviewed verdicts and confidences. Source error correction is scored only for declared binary domain truth and definite available findings. Missing source labels are unscored. Profile flips that remove an existing error are distinguished from newly created errors.",
+    "scope": "Supporting stress/replay evidence separate from default C02. Controlled contradictions approximate selected failure modes, not natural error rates or proof that a model explicitly noticed/repaired a textual error. Matched case/repetition reports include failures and source-event coverage; actual effects require user-run model repetitions."
+  },
+  "sample_precision_policy": {
+    "version": "precision_design_v1",
+    "objective": "estimate_prespecified_paired_difference",
+    "default_half_width_target_points": 20,
+    "target_origin": "Coarse engineering reporting target; configurable before final sealing, not a professor-approved practical-effect threshold.",
+    "minimum_useful_effect_points": null,
+    "equivalence_margin_points": null,
+    "variants_independent": false,
+    "repetitions_multiply_families": false,
+    "working_repetitions": 3,
+    "repetition_rationale": "Minimum feasible serving-variability check on the same panel; no power or stable-variance guarantee. Review development feasibility before final sealing.",
+    "sample_rationale": "All 12 available primary test families, retaining 96 dependent binding cases and all other strata. Convenience simulation panel, not an independent population sample.",
+    "target_rule": "Publish interval and achieved half-width; flag target miss as imprecise. Never extend final cases/runs in response to final effects or intervals.",
+    "bounds": "Conditional Hoeffding planning sensitivity for independent bounded family-average paired effects only; no independence, observed precision, power, drift coverage or practical-benefit claim.",
+    "actual_pilot_and_results": "User-run after offline handoff; required before empirical conclusions.",
+    "implementation": "tools/statistical_design.py",
+    "documentation": "docs/STATISTICAL_DESIGN.md",
+    "objective_authorization": "User explicitly selected estimate differences with uncertainty; no minimum useful improvement/equivalence margin requested."
+  },
+  "construction_coverage_policy": {
+    "version": "construction_coverage_v1",
+    "implementation": "tools/coverage_inventory.py",
+    "documentation": "docs/DATASET_COVERAGE_LIMITS.md",
+    "current_cases": 2268,
+    "distinct_constructed_family_ids": 54,
+    "independent_observed_incidents": 0,
+    "independent_population_sample_size": null,
+    "pool_components_for_primary_inference": false,
+    "primary_test_family_groups": 12,
+    "primary_test_binding_cases": 96,
+    "overlap": "Primary/uncertainty/presentation share 18 ancestors. Mechanism and renderer have distinct constructed sessions but shared code/policy, not independently sampled incidents or mechanisms.",
+    "inference": "Finite policy contrasts and conditional group/run sensitivity. IDs, seeds, views and repetitions do not establish sampling independence or production representativeness.",
+    "remaining_D12_requirement": "Genuinely independent source/mechanism sampling frame, provenance and review for broader population generalization; no new collection authorized or performed."
+  },
+  "backend_provenance_policy": {
+    "version": "backend_provenance_v1",
+    "implementation": "tools/backend_metrics.py",
+    "documentation": "docs/BACKEND_PROVENANCE.md",
+    "requested_endpoint_is_observed_identity": false,
+    "missing_identity": "unknown",
+    "scope": "Reported wire provider/model/fingerprint, not verified quantization/weights/hardware/determinism. Error provider metadata is separate.",
+    "comparison": "All planned cases retained; matched fully reported provider / mixed provider / incomplete identity cohorts are descriptive post-routing sensitivities, never a replacement primary effect.",
+    "common_routing": "Same declared request policy and model across all arms. Existing single-provider environment setting may be chosen before a separately locked supporting sensitivity.",
+    "additional_metadata_api_requests": false
+  },
+  "output_quality_policy": {
+    "version": "output_quality_v1",
+    "implementation": "tools/output_quality.py",
+    "documentation": "docs/OUTPUT_QUALITY.md",
+    "schema_repair_is_specialist_revision": false,
+    "invalid_output_gets_correctness_credit": false,
+    "source_truth": "Only existing declared binary domain labels; missing IP/source labels unscored.",
+    "synthesis_truth": "Observable endpoint states, including intentional insufficiency; errors cannot earn abstention credit.",
+    "denominators": "All declared fixed-profile slots and planned cases, including not-started work; unavailable skips explicit. Legacy/dynamic histories are observed-invocation-only and grouping may be unverified.",
+    "inference": "Stage-output diagnostics, not an end-to-end no-repair counterfactual or replacement family-weighted primary endpoint.",
+    "physical_retries": "Wire events separate from schema attempts and source revisions; missing capture cannot imply no physical retries."
+  },
+  "resource_usage_policy": {
+    "version": "resource_usage_v1",
+    "implementation": "tools/resource_usage.py",
+    "documentation": "docs/RESOURCE_USAGE.md",
+    "missing_usage_is_zero": false,
+    "sum_logical_and_wire_tokens": false,
+    "token_fields": "Known-only native token counts, missing per-field coverage explicit; derive totals only from known input/output when total absent.",
+    "cost_fields": "Captured usage.cost with source; OpenRouter credits, other units unverified. No guessed prices, currency conversion, upstream-cost addition or extra metadata API requests.",
+    "coverage": "Interruptions, duplicate/conflicting/unmatched events and missing request/response usage prevent complete-total claims.",
+    "comparisons": "Only complete paired totals produce total-resource deltas; partial known-only arm sums remain labelled.",
+    "judge_usage": "Separate from detector usage and charges; accounting does not calibrate judge quality."
+  },
+  "runtime_timing_policy": {
+    "version": "runtime_timing_v1",
+    "implementation": "tools/runtime_timing.py",
+    "documentation": "docs/RUNTIME_TIMING.md",
+    "missing_duration_is_zero": false,
+    "client_orchestration_concurrency": 1,
+    "timers_are_additive": false,
+    "session_scope": "Evaluation function excluding interpreter/import startup and its own final timing writes; includes shared preflight/reference/preparation, arm work, ledger/checkpoints, reports and optional judge.",
+    "attempt_scope": "Before per-arm verification/setup through final agent export; final timing checkpoint/ledger commit remain in session overhead.",
+    "interrupted_scope": "Progress is a partial observation; missing completion times unknown. Resume sessions preserve original trials and do not add model repetitions.",
+    "inference": "Descriptive serial client/runtime distributions with known/missing counts, not pure inference, independent hardware work, live scan-to-report or concurrent throughput."
+  },
+  "completion_strata_policy": {
+    "version": "completion_strata_v1",
+    "implementation": "tools/completion_metrics.py",
+    "documentation": "docs/COMPLETION_STRATA.md",
+    "completed_only_is_primary": false,
+    "missing_sources_are_negative": false,
+    "dimensions": [
+      "overall",
+      "scheduled_work",
+      "source_availability",
+      "budget",
+      "scripted_query_coverage",
+      "incident_status"
+    ],
+    "scoring": "Same predictions and all-attempt endpoint rules in every stratum; intentional insufficiency follows observable targets, unknown/out-of-scope truth stays explicit.",
+    "paired_cohorts": "Selected descriptive outcomes over matched cases, not causal subgroups or a replacement primary comparison.",
+    "legacy_and_recovery": "Absent completion telemetry unverified; interrupted recovery refreshes disposition without restoring answers or rerunning models."
+  },
+  "artifact_redaction_policy": {
+    "version": "artifact_redaction_v2",
+    "implementation": "tools/redaction.py",
+    "documentation": "docs/ARTIFACT_REDACTION.md",
+    "research_field_names_are_credentials": false,
+    "configured_credentials_in_controlled_sources": "reject_before_model_calls",
+    "transport": "Explicit hooks/recorder protect HTTP headers and credential URLs; research bodies are not field-name filtered. Configured credential values masked in all channels.",
+    "provenance": "Event path/reason manifests and byte-bound sidecars when research values change; redaction history retained on rewrites.",
+    "judge": "Masked values disclosed without architecture/trace/labels; historical logger fidelity unverified, not reconstructed or certified.",
+    "source_changes": "No dataset/source/label edits. Safe facts and raw outputs roundtrip unchanged apart from explicitly disclosed credential masking."
+  },
+  "repeated_analysis_policy": {
+    "version": "crossed_study_analysis_v2",
+    "samples": 4000,
+    "seed": 1931,
+    "interval": "paired_crossed_family_run_percentile_95",
+    "stability_configurations": [
+      [
+        1000,
+        1931
+      ],
+      [
+        4000,
+        1948
+      ],
+      [
+        4000,
+        2028
+      ],
+      [
+        16000,
+        1931
+      ]
+    ],
+    "weighting": "Equal family weight within each declared class/state, equal class/state weight, equal planned-run weight.",
+    "scope": "Conditional resampling sensitivity under family/run exchangeability. For the fixed observed panel, family resampling measures composition sensitivity. Constructed groups are not independent population samples; three runs do not guarantee coverage or precision. No equivalence or practical-benefit claim."
+  },
+  "execution_order_policy": {
+    "version": "study_order_diagnostics_v1",
+    "schedule": "Seeded case shuffle and seeded offset of all six arm permutations within each repetition.",
+    "blocks": "Three consecutive, approximately equal scheduled-case blocks per repetition; fixed before outputs.",
+    "scope": "Descriptive order/time/backend sensitivity, never a correction for provider drift or a randomized causal estimate within postexecution subsets."
+  },
+  "uncertainty_scope": {
+    "population_coverage_established": false,
+    "family_exchangeability_verified": false,
+    "actual_repeated_model_variability_measured": false,
+    "simulation_stability_is_coverage_validation": false,
+    "fixed_panel_family_resampling": "composition sensitivity, not independent empirical sampling"
+  },
+  "persistence_policy": {
+    "version": "atomic_replace_retry_v1",
+    "maximum_replace_attempts": 8,
+    "backoff_seconds": [
+      0.025,
+      0.05,
+      0.1,
+      0.2,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "retry_winerrors": [
+      5,
+      32,
+      33
+    ],
+    "scope": "Retry the same staged bytes only. Never rerun a model, truncate the old artifact, change permissions or hide permanent failure. On exhaustion the last valid destination and staged file are retained."
+  },
+  "task_interface_policy": {
+    "version": "controlled_task_interface_v9",
+    "trusted_policy": "Exact match to runtime-owned raw/uncertainty/native protocol definitions only; never promote arbitrary artifact text.",
+    "grounding": "Typed source citations checked before explicit-only aggregate union; no selected/invented citations, oracle feedback or relaxed semantic scoring.",
+    "repair_attempts": 1,
+    "increase_output_allowance": false,
+    "controlled_synthesis_contract": "evidence_aware_incident_v1",
+    "synthesis_wire_contract": {
+      "version": "association_assessment_v2",
+      "canonical_contract": "evidence_aware_incident_v1",
+      "decision": "correlated = (explicit association_answer == supported_positive)",
+      "citations": "Typed source citations validated before flattening; aggregate evidence is the union of explicitly cited IDs only.",
+      "relationships": "No heuristic relationship ID required or inferred; compatibility relationship_ids is [].",
+      "link_witness_guidance": "Recipient, solicitation/URL, separate receiver, exact execution and complete applicable identity chain per link; role diagnostics never repair or decide semantic truth.",
+      "no_semantic_repair": true,
+      "historical_migration": false
+    },
+    "association_certainty_independent_of_activity": true,
+    "specialist_facts": "Report concrete source facts and limitations independently of the activity verdict, including supported network identity when activity is unknown; no invented peer facts.",
+    "proposal_interpretation": "optional_cooccurrence_leads_v2; source-supported interactions never require heuristic proposal IDs and record-time pair filters do not decide endpoint/receipt validity.",
+    "schema_repair_feedback": "bounded_constraint_messages_without_inputs_v2",
+    "rejected_answer_context": "bounded_rejected_answer_v1; include untrusted prior answer or disclosed token-bounded prefix, preserve original records and full raw audit, one repair only.",
+    "public_association_target": {
+      "version": "observed_credential_threat_link_v1",
+      "target": "Credential-threat link only, not generic association or approval/execution. Require an external email soliciting work authentication disclosure; routine mail and assessment approvals fail this gate. Unrecognized/unavailable content is unknown.",
+      "candidate_requirements": "HTTP submission of a protected field outside TASK POLICY receiver allowlist; matching recipient/account and URL path; whole receiver interval in [execution-3600s, execution], inclusive; matching destination identity (port only when TASK POLICY requires it). SQL column text is not a submitted field.",
+      "per_candidate": "Any known false requirement excludes a candidate despite other unknowns. All true supports it; otherwise unresolved.",
+      "over_candidates": "Any supported candidate => supported_positive. Otherwise all candidates excluded with complete relevant coverage => supported_negative; unresolved viable candidate or unavailable log coverage => insufficient_evidence. A false email gate excludes the target despite other missing sources.",
+      "identity": "Apply TASK POLICY hostname/event-time and alias/translation/port rules. Historical or other-host rows are not current conflicts; never select the last row blindly.",
+      "activity": "Independent: exact approved assessments are permitted; out-of-scope actions may be malicious without this link. Routine access does not universally require approval.",
+      "citations": "Own missing citations are not withheld observations. Reinspect sources; never fabricate. Join facts, not equal evidence ID strings.",
+      "coverage": "Only this bounded replay. Missing/partial sources are not empty complete sets. Preserve uncertainty and out-of-scope handling."
+    },
+    "system_policy_rendering": "Preserve every canonical policy clause verbatim. The common target specifies eligible associations; protocol-specific identity, timing and authorization requirements remain mandatory.",
+    "repair_prompt_compaction": "Omit optional ID examples and repeated guidance when needed; preserve diagnostics, schema and observations.",
+    "scope": "Shared interface across all arms. Offline checks establish instruction/feedback mechanics, not model compliance or improved accuracy."
+  },
+  "development_readiness_policy": {
+    "version": "development_readiness_v2",
+    "minimum_final_valid_fraction_per_arm": 0.9,
+    "maximum_primary_invalid_weight_points_per_arm": 10,
+    "minimum_complete_resource_coverage_fraction": 0.95,
+    "terminal_truncation_cases_allowed": 0,
+    "accuracy_is_a_pass_threshold": false,
+    "require_cyclic_advantage": false,
+    "require_canonical_policy_clause_delivery": true,
+    "require_declared_schedule_and_query_completion": true,
+    "scope": "Engineering usability targets selected before confirmation, not professor-approved utility margins, population guarantees or rules for discarding failures. All-attempt workflow results remain reportable when gates fail."
+  },
+  "research_priority": "Defensible operational labels, controlled architecture attribution and honest uncertainty take precedence over matching the motivating paper's private benchmark or reported accuracy. No target cyclic advantage; do not delete failures or tune final data to obtain a preferred result.",
+  "association_target_policy": {
+    "version": "observed_credential_threat_link_v1",
+    "target": "Credential-threat link only, not generic association or approval/execution. Require an external email soliciting work authentication disclosure; routine mail and assessment approvals fail this gate. Unrecognized/unavailable content is unknown.",
+    "candidate_requirements": "HTTP submission of a protected field outside TASK POLICY receiver allowlist; matching recipient/account and URL path; whole receiver interval in [execution-3600s, execution], inclusive; matching destination identity (port only when TASK POLICY requires it). SQL column text is not a submitted field.",
+    "per_candidate": "Any known false requirement excludes a candidate despite other unknowns. All true supports it; otherwise unresolved.",
+    "over_candidates": "Any supported candidate => supported_positive. Otherwise all candidates excluded with complete relevant coverage => supported_negative; unresolved viable candidate or unavailable log coverage => insufficient_evidence. A false email gate excludes the target despite other missing sources.",
+    "identity": "Apply TASK POLICY hostname/event-time and alias/translation/port rules. Historical or other-host rows are not current conflicts; never select the last row blindly.",
+    "activity": "Independent: exact approved assessments are permitted; out-of-scope actions may be malicious without this link. Routine access does not universally require approval.",
+    "citations": "Own missing citations are not withheld observations. Reinspect sources; never fabricate. Join facts, not equal evidence ID strings.",
+    "coverage": "Only this bounded replay. Missing/partial sources are not empty complete sets. Preserve uncertainty and out-of-scope handling."
+  },
+  "synthesis_wire_policy": {
+    "version": "association_assessment_v2",
+    "canonical_contract": "evidence_aware_incident_v1",
+    "decision": "correlated = (explicit association_answer == supported_positive)",
+    "citations": "Typed source citations validated before flattening; aggregate evidence is the union of explicitly cited IDs only.",
+    "relationships": "No heuristic relationship ID required or inferred; compatibility relationship_ids is [].",
+    "link_witness_guidance": "Recipient, solicitation/URL, separate receiver, exact execution and complete applicable identity chain per link; role diagnostics never repair or decide semantic truth.",
+    "no_semantic_repair": true,
+    "historical_migration": false
+  },
+  "source_extension_intake_policy": {
+    "version": "source_extension_intake_v1",
+    "preserve_originals": true,
+    "native_labels_only": true,
+    "cross_endpoint_mapping_implemented": false,
+    "lineage_grouping": "Connected declared source/ancestor and exact/whitespace-normalized record-content groups; never a proof of independent draws.",
+    "independent_sample_size_from_ids": false,
+    "automatic_scoring_admission": false,
+    "collection_or_model_calls": false
+  },
+  "source_extension_packet": {
+    "path": "docs/source_extensions/expansion_v1.json",
+    "sha256": "b7630d3c9f6112cd5263e1c6239553fe0df67d0406a20ad45d1bb977d3a5a179",
+    "status": "uncollected_preparation",
+    "independent_coverage_established": false
+  },
+  "configuration_study": {
+    "path": "docs/configuration_studies/configuration_grid_v2.json",
+    "sha256": "d6244ed1f34504a3a7745519d2ef685deefa7a532431ef322404bc0f52f28c21",
+    "dataset_id": "DS_CONFIGURATION"
+  },
+  "initial_controlled_scope": {
+    "target": "finite_prespecified_controlled_comparison",
+    "real_world_applicability_deferred": true,
+    "independent_incident_sampling_established": false,
+    "user_decision_date": "2026-12-13",
+    "user_decisions": [
+      "Broader controlled architecture comparison",
+      "Real world applicability can wait until after I have an initial evaluation pipeline"
+    ],
+    "D12_disposition": "Accepted limit for initial finite controlled claims; broader sampling evidence remains unmet."
+  },
+  "experimental_interpretation": {
+    "version": "all_attempt_workflow_v1",
+    "estimand": "end_to_end_all_attempt_workflow_correctness",
+    "primary_contrast": "cyclic_minus_baseline_revise",
+    "baseline_contrast_role": "supporting_descriptive",
+    "known_truth_failure_credit": 0,
+    "abstention_is_negative": false,
+    "intentional_insufficiency": "Correct explicit insufficiency on declared unanswerable targets remains correct under the separate state endpoint.",
+    "failure_inclusion": "Keep every planned case/arm/repetition, including wrong answers, abstentions, schema/transport/context failures, interrupted and unstarted units. No completed-only primary score.",
+    "realized_completion_and_repairs": "Outcomes of the workflow, not criteria for removing rows or choosing a rerun.",
+    "historical_development_gate": "Retain development_readiness_v2 and all failed assessments as diagnostics; no minimum definite-answer, accuracy or completion rate is an inclusion/continuation gate for this workflow study.",
+    "validity_requirements": "Frozen source/task/score identity and shared scheduled opportunity remain required. Protocol/source mismatches invalidate intended attribution, not the obligation to retain/report those attempts.",
+    "resources": "Report known-only usage/cost with coverage; no missing-as-zero imputation or complete cost contrast with incomplete coverage.",
+    "timing": "Observed serial workflow timing includes local overhead, delays and retries. Host/serving disruptions limit attribution; no pure model speed or deployment throughput claim.",
+    "inference": "Signed finite-panel difference with paired family/run uncertainty and negative controls; failures/abstentions are part of the estimand. No isolated reasoning-quality, universal communication benefit or equal-physical-compute claim.",
+    "stopping": "Fixed prospective panel and repetitions. No accuracy-dependent stopping, selective reruns or final-result-driven extension.",
+    "scientific_or_paid_execution_authorized": false
+  },
+  "workflow_scope_decision": {
+    "source": "explicit_user_instruction",
+    "date": "2026-12-13",
+    "instruction": "Let's adopt the all-attempt workflow performance approach. Update the experimental plan and prepare it for freezing, keeping all mistakes, abstentions, and failures in the results.",
+    "development_gate_disposition": "failed_preserved_diagnostic_only",
+    "historical_failed_assessment": {
+      "path": "reports/development_deep_audit_confirmation_20261213_001/readiness.json",
+      "sha256": "a325bcdf3d6293d9db555514427e391e7a86506d03a7b3670486f37a697cf8fd"
+    },
+    "prior_freeze_review": "docs/BOUNDED_INVESTIGATION_AND_FREEZE_REVIEW.md",
+    "paid_execution_authorized": false
+  },
+  "workflow_study_selection": {
+    "version": "workflow_selection_v1",
+    "component_ids": [
+      "DS_CONTROLLED",
+      "DS_CONFIGURATION"
+    ],
+    "selection_origin": "Preparation default: primary controlled plus complete configuration grid; no performance-selected cells or budget authorization.",
+    "split": "test",
+    "case_selection": "every_test_case_per_selected_component",
+    "repetitions": 3,
+    "seed": 1931,
+    "precision_target_half_width_points": 20,
+    "max_iterations": 12,
+    "max_inquiries": 26,
+    "configuration": {
+      "environment": {
+        "LLM_PROVIDER": null,
+        "OPENROUTER_MODEL": "meta-llama/llama-3.3-70b-instruct",
+        "GROQ_MODEL": null,
+        "OPENROUTER_PROVIDERS": null,
+        "ANALYSIS_CONTEXT_TOKENS": null,
+        "ANALYSIS_OUTPUT_TOKENS": null,
+        "ANALYSIS_TOKEN_MARGIN": null,
+        "ANALYSIS_PROMPT_TOKENS": null
+      },
+      "provider": "openrouter",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "token_policy": {
+        "context_tokens": 24000,
+        "output_tokens": 2048,
+        "margin_tokens": 1024,
+        "prompt_tokens": 16000,
+        "input_ceiling": 16000
+      },
+      "routing": {
+        "only": [
+          "parasail/fp8",
+          "coreweave/fp16"
+        ],
+        "order": [
+          "parasail/fp8",
+          "coreweave/fp16"
+        ],
+        "allow_fallbacks": true,
+        "require_parameters": true
+      },
+      "temperature": 0.1,
+      "timeout_seconds": 60,
+      "transport_retries": 2,
+      "schema_attempts": 2,
+      "judge": false
+    },
+    "primary_component_id": "DS_CONTROLLED",
+    "supporting_component_ids": [
+      "DS_CONFIGURATION"
+    ],
+    "unselected_components": "Remain intact; no initial-study claim for an unrun uncertainty/mechanism/renderer/presentation component.",
+    "paid_execution_authorized": false
+  }
+}

@@ -1,0 +1,5 @@
+address,binding_valid_from,binding_valid_until,dns_name,https_endpoint,record_type,timestamp
+"""198.51.100.221""","""2026-12-12T09:55:00Z""","""2026-12-12T12:00:00Z""","""desk-8afa0dbe60-0.example""","""https://desk-8afa0dbe60-0.example""","""address_binding""","""2026-12-12T09:59:00Z"""
+"""198.51.100.221""","""2026-12-12T09:55:00Z""","""2026-12-12T12:00:00Z""","""desk-8afa0dbe60-0.example""","""https://desk-8afa0dbe60-0.example""","""address_binding""","""2026-12-12T09:58:00Z"""
+"""198.51.100.220""","""2026-12-12T09:55:00Z""","""2026-12-12T12:00:00Z""","""desk-8afa0dbe60-1.example""","""https://desk-8afa0dbe60-1.example""","""address_binding""","""2026-12-12T09:59:00Z"""
+"""198.51.100.220""","""2026-12-12T09:55:00Z""","""2026-12-12T12:00:00Z""","""desk-8afa0dbe60-1.example""","""https://desk-8afa0dbe60-1.example""","""address_binding""","""2026-12-12T09:58:00Z"""

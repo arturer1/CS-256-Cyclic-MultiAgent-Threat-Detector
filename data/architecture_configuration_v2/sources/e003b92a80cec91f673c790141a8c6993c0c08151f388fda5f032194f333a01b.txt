@@ -1,0 +1,42 @@
+[
+  {
+    "alias_target": "service-f9d5ffa6d2-1.example",
+    "binding_valid_from": "2026-10-27T09:55:00Z",
+    "binding_valid_until": "2026-10-27T12:00:00Z",
+    "dns_name": "desk-f9d5ffa6d2-1.example",
+    "https_endpoint": "https://desk-f9d5ffa6d2-1.example",
+    "record_type": "alias",
+    "timestamp": "2026-10-27T09:59:00Z"
+  },
+  {
+    "alias_target": "service-f9d5ffa6d2-0.example",
+    "binding_valid_from": "2026-10-27T09:55:00Z",
+    "binding_valid_until": "2026-10-27T12:00:00Z",
+    "dns_name": "desk-f9d5ffa6d2-0.example",
+    "https_endpoint": "https://desk-f9d5ffa6d2-0.example",
+    "record_type": "alias",
+    "timestamp": "2026-10-27T09:59:00Z"
+  },
+  {
+    "address": "198.51.100.128",
+    "binding_valid_from": "2026-10-27T09:55:00Z",
+    "binding_valid_until": "2026-10-27T12:00:00Z",
+    "destination_port": 9443,
+    "dns_name": "service-f9d5ffa6d2-0.example",
+    "https_endpoint": "https://service-f9d5ffa6d2-0.example",
+    "record_type": "service_translation",
+    "service_port": 443,
+    "timestamp": "2026-10-27T09:59:00Z"
+  },
+  {
+    "address": "198.51.100.128",
+    "binding_valid_from": "2026-10-27T09:55:00Z",
+    "binding_valid_until": "2026-10-27T12:00:00Z",
+    "destination_port": 8443,
+    "dns_name": "service-f9d5ffa6d2-1.example",
+    "https_endpoint": "https://service-f9d5ffa6d2-1.example",
+    "record_type": "service_translation",
+    "service_port": 443,
+    "timestamp": "2026-10-27T09:59:00Z"
+  }
+]

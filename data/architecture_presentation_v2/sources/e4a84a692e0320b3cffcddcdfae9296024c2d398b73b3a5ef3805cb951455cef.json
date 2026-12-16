@@ -1,0 +1,135 @@
+[
+  {
+    "address": "198.51.100.49",
+    "binding_valid_from": "2026-09-13T08:55:00Z",
+    "binding_valid_until": "2026-09-13T10:00:00Z",
+    "dns_name": "conference-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://conference-services.example",
+    "service": {
+      "certificate_dns_names": [
+        "conference-services.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-13T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.49",
+    "binding_valid_from": "2026-08-14T08:55:00Z",
+    "binding_valid_until": "2026-08-14T10:00:00Z",
+    "dns_name": "conference-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://conference-services.example",
+    "service": {
+      "certificate_dns_names": [
+        "conference-services.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-08-14T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.49",
+    "binding_valid_from": "2026-09-06T08:55:00Z",
+    "binding_valid_until": "2026-09-06T10:00:00Z",
+    "dns_name": "conference-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://conference-documents.example",
+    "service": {
+      "certificate_dns_names": [
+        "conference-documents.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-06T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.50",
+    "binding_valid_from": "2026-09-06T08:55:00Z",
+    "binding_valid_until": "2026-09-06T10:00:00Z",
+    "dns_name": "conference-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://conference-services.example",
+    "service": {
+      "certificate_dns_names": [
+        "conference-services.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-06T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.50",
+    "binding_valid_from": "2026-08-14T08:55:00Z",
+    "binding_valid_until": "2026-08-14T10:00:00Z",
+    "dns_name": "conference-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://conference-documents.example",
+    "service": {
+      "certificate_dns_names": [
+        "conference-documents.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-08-14T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.50",
+    "binding_valid_from": "2026-09-13T08:55:00Z",
+    "binding_valid_until": "2026-09-13T10:00:00Z",
+    "dns_name": "conference-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://conference-documents.example",
+    "service": {
+      "certificate_dns_names": [
+        "conference-documents.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-13T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.49",
+    "binding_valid_from": "2026-09-13T08:55:00Z",
+    "binding_valid_until": "2026-09-13T10:00:00Z",
+    "dns_name": "context-d3e9f7d377a0.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "https_endpoint": "https://context-d3e9f7d377a0.example",
+    "service": {
+      "certificate_dns_names": [
+        "context-d3e9f7d377a0.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-13T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  }
+]

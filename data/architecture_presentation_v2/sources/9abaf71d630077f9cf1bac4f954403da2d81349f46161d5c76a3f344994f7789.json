@@ -1,0 +1,242 @@
+[
+  {
+    "user_id": "employee41",
+    "timestamp": "2026-09-11T09:02:00Z",
+    "submitted_fields": [
+      "authenticator_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.20",
+    "response_status": 429,
+    "request": "POST /workspace/insurance/review",
+    "path": "/workspace/insurance/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.41",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee41",
+    "timestamp": "2026-09-11T09:02:10Z",
+    "submitted_fields": [
+      "authenticator_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.20",
+    "response_status": 500,
+    "request": "POST /workspace/insurance/review",
+    "path": "/workspace/insurance/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.41",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee41",
+    "timestamp": "2026-09-11T09:02:00Z",
+    "submitted_fields": [
+      "authenticator_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.20",
+    "response_status": 500,
+    "request": "POST /workspace/insurance/review/section-1",
+    "path": "/workspace/insurance/review/section-1",
+    "method": "POST",
+    "destination_ip": "198.51.100.41",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee41",
+    "timestamp": "2026-09-11T09:02:00Z",
+    "submitted_fields": [
+      "authenticator_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.20",
+    "response_status": 403,
+    "request": "POST /workspace/insurance/review/section-5",
+    "path": "/workspace/insurance/review/section-5",
+    "method": "POST",
+    "destination_ip": "198.51.100.41",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee141",
+    "timestamp": "2026-09-11T09:02:00Z",
+    "submitted_fields": [
+      "authenticator_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.20",
+    "response_status": 429,
+    "request": "POST /workspace/insurance/review",
+    "path": "/workspace/insurance/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.41",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee152",
+    "timestamp": "2026-09-11T09:02:00Z",
+    "submitted_fields": [
+      "authenticator_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.20",
+    "response_status": 429,
+    "request": "POST /workspace/insurance/review",
+    "path": "/workspace/insurance/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.42",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee153",
+    "timestamp": "2026-09-11T09:02:00Z",
+    "submitted_fields": [
+      "authenticator_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.20",
+    "response_status": 200,
+    "request": "POST /workspace/insurance/review",
+    "path": "/workspace/insurance/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.41",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee145",
+    "timestamp": "2026-09-11T09:02:00Z",
+    "submitted_fields": [
+      "authenticator_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.20",
+    "response_status": 403,
+    "request": "POST /workspace/insurance/review",
+    "path": "/workspace/insurance/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.41",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee41",
+    "timestamp": "2026-09-11T09:02:00Z",
+    "submitted_fields": [
+      "authenticator_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.20",
+    "response_status": 429,
+    "request": "POST /workspace/insurance/review/section-9",
+    "path": "/workspace/insurance/review/section-9",
+    "method": "POST",
+    "destination_ip": "198.51.100.41",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee144",
+    "timestamp": "2026-09-11T09:02:00Z",
+    "submitted_fields": [
+      "authenticator_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.20",
+    "response_status": 500,
+    "request": "POST /workspace/insurance/review",
+    "path": "/workspace/insurance/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.42",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee41",
+    "timestamp": "2026-09-11T09:02:00Z",
+    "submitted_fields": [
+      "authenticator_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.20",
+    "response_status": 403,
+    "request": "POST /workspace/insurance/review/section-13",
+    "path": "/workspace/insurance/review/section-13",
+    "method": "POST",
+    "destination_ip": "198.51.100.41",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee41",
+    "timestamp": "2026-09-07T09:02:00Z",
+    "submitted_fields": [
+      "authenticator_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.20",
+    "response_status": 429,
+    "request": "POST /workspace/insurance/review",
+    "path": "/workspace/insurance/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.41",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee41",
+    "timestamp": "2026-09-03T09:02:00Z",
+    "submitted_fields": [
+      "authenticator_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.20",
+    "response_status": 429,
+    "request": "POST /workspace/insurance/review",
+    "path": "/workspace/insurance/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.41",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee149",
+    "timestamp": "2026-09-11T09:02:00Z",
+    "submitted_fields": [
+      "authenticator_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.20",
+    "response_status": 429,
+    "request": "POST /workspace/insurance/review",
+    "path": "/workspace/insurance/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.41",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee148",
+    "timestamp": "2026-09-11T09:02:00Z",
+    "submitted_fields": [
+      "authenticator_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.20",
+    "response_status": 429,
+    "request": "POST /workspace/insurance/review",
+    "path": "/workspace/insurance/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.42",
+    "action": "http_request"
+  },
+  {
+    "user_id": "employee41",
+    "timestamp": "2026-08-30T09:02:00Z",
+    "submitted_fields": [
+      "authenticator_code",
+      "password"
+    ],
+    "source_ip": "192.0.2.20",
+    "response_status": 403,
+    "request": "POST /workspace/insurance/review",
+    "path": "/workspace/insurance/review",
+    "method": "POST",
+    "destination_ip": "198.51.100.41",
+    "action": "http_request"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "clock_uncertainty_seconds": 0,
+  "message_handle": "message-e1c89ffd1f4c30cd",
+  "observation_origin": "synthetic",
+  "received_at": "2026-09-18T09:00:00Z",
+  "source": "simulated_mail_gateway"
+}

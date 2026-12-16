@@ -1,0 +1,9 @@
+address,alias_target,binding_valid_from,binding_valid_until,dns_name,https_endpoint,record_type,timestamp
+,"""edge-ea427063e3-1-2.example""","""2026-10-01T09:55:00Z""","""2026-10-01T12:00:00Z""","""edge-ea427063e3-1-1.example""","""https://edge-ea427063e3-1-1.example""","""alias""","""2026-10-01T09:59:00Z"""
+,"""edge-ea427063e3-0-0.example""","""2026-10-01T09:55:00Z""","""2026-10-01T12:00:00Z""","""desk-ea427063e3-0.example""","""https://desk-ea427063e3-0.example""","""alias""","""2026-10-01T09:59:00Z"""
+"""198.51.100.77""",,"""2026-10-01T09:55:00Z""","""2026-10-01T12:00:00Z""","""edge-ea427063e3-1-2.example""","""https://edge-ea427063e3-1-2.example""","""address_binding""","""2026-10-01T09:59:00Z"""
+,"""edge-ea427063e3-0-1.example""","""2026-10-01T09:55:00Z""","""2026-10-01T12:00:00Z""","""edge-ea427063e3-0-0.example""","""https://edge-ea427063e3-0-0.example""","""alias""","""2026-10-01T09:59:00Z"""
+,"""edge-ea427063e3-1-0.example""","""2026-10-01T09:55:00Z""","""2026-10-01T12:00:00Z""","""desk-ea427063e3-1.example""","""https://desk-ea427063e3-1.example""","""alias""","""2026-10-01T09:59:00Z"""
+,"""edge-ea427063e3-0-2.example""","""2026-10-01T09:55:00Z""","""2026-10-01T12:00:00Z""","""edge-ea427063e3-0-1.example""","""https://edge-ea427063e3-0-1.example""","""alias""","""2026-10-01T09:59:00Z"""
+,"""edge-ea427063e3-1-1.example""","""2026-10-01T09:55:00Z""","""2026-10-01T12:00:00Z""","""edge-ea427063e3-1-0.example""","""https://edge-ea427063e3-1-0.example""","""alias""","""2026-10-01T09:59:00Z"""
+"""198.51.100.76""",,"""2026-10-01T09:55:00Z""","""2026-10-01T12:00:00Z""","""edge-ea427063e3-0-2.example""","""https://edge-ea427063e3-0-2.example""","""address_binding""","""2026-10-01T09:59:00Z"""

@@ -1,0 +1,363 @@
+{
+  "email": {
+    "evidence": [
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "f9b71306934d422f9b92",
+        "raw_entry": "From: Records Desk <desk@external-records.example>",
+        "role": "email_artifact",
+        "source": "email:6d6a75b4ad27c8d2",
+        "timestamp": "2026-09-23T10:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "b722cf7772b7a2a48021",
+        "raw_entry": "To: member_d53821c535@organization.example",
+        "role": "email_artifact",
+        "source": "email:6d6a75b4ad27c8d2",
+        "timestamp": "2026-09-23T10:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "ed6388dedbb816c17a1e",
+        "raw_entry": "Subject: Record access",
+        "role": "email_artifact",
+        "source": "email:6d6a75b4ad27c8d2",
+        "timestamp": "2026-09-23T10:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "c855f92ec5511431fe35",
+        "raw_entry": "Date: 2026-09-23T07:00:00Z",
+        "role": "email_artifact",
+        "source": "email:6d6a75b4ad27c8d2",
+        "timestamp": "2026-09-23T10:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [
+          "desk-d53821c535-0.example"
+        ],
+        "evidence_id": "4ec52342cd7c5630d6f3",
+        "raw_entry": "Provide your work password and current MFA code to release the document. Continue at https://desk-d53821c535-0.example/records/access.",
+        "role": "email_artifact",
+        "source": "email:6d6a75b4ad27c8d2",
+        "timestamp": "2026-09-23T10:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "21258d0a04a069dc1ae0",
+        "raw_entry": "{\"clock_uncertainty_seconds\": 0, \"message_handle\": \"message-59dd229bcef45fa9\", \"received_at\": \"2026-09-23T10:00:00Z\", \"source\": \"simulated_mail_gateway\"}",
+        "role": "receiver_observation",
+        "source": "receiver:4667b5f140a4f9ce",
+        "timestamp": "2026-09-23T10:00:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "allowed_credential_receivers": [
+          "192.0.2.250"
+        ],
+        "association_requirements": "An eligible protected-field request must match the email recipient account, URL path and resolved destination address AND port. It must occur within one hour after receiver-observed delivery. An address alone is insufficient when translation ports differ. A supported interaction is association, not causation.",
+        "credential_field_names": [
+          "api_secret",
+          "api_token",
+          "authenticator_code",
+          "backup_code",
+          "mfa_code",
+          "otp",
+          "password",
+          "private_key",
+          "recovery_code",
+          "session_access_token",
+          "session_cookie",
+          "session_export",
+          "ssh_private_key",
+          "totp"
+        ],
+        "detection_scope": "External untrusted requests to disclose work authentication material and HTTP requests carrying protected form fields outside the complete trusted receiver allowlist are policy violations. A response code does not establish authentication, exploitation or compromise.",
+        "identity_resolution": "Use only mappings captured by execution and valid at execution. address_binding maps a hostname to an address with the requested service port. alias maps a hostname to alias_target and requires every edge and final binding. service_translation maps dns_name/service_port to observed address/destination_port. Every applicable path must resolve coherently to the same endpoint; a cycle, missing required edge, conflicting endpoint or unavailable mapping is insufficient. Historical rows outside the interval do not override current mappings.",
+        "native_formats": "json_array is an array of raw record objects. pipe_key_json_value has one record per line, key=JSON-value pairs separated by | (embedded separators/newlines are unsupported). csv_json_cells has a header and one record per line; each nonempty cell is a JSON value, with an empty cell meaning the field is absent. Native rows, including CSV column names, are supplied as source evidence. Formats encode observations, not verdicts.",
+        "policy": "source_identity_policy_v1",
+        "receipt_time": "The separate simulated_mail_gateway observation binds to the email independently of sender Date. Require the association for all times in the receiver uncertainty interval; a boundary overlap is insufficient unless another necessary condition definitely fails.",
+        "source_origin": "All observations are constructed synthetic records; no real DNS, gateway, receiver or incident capture is asserted.",
+        "uncertainty": "Missing or contradictory required observations are not supported negatives. Preserve activity detection independently. These bounded, single-candidate sessions do not define partially known multi-edge graph completion."
+      },
+      "observation_origin": "synthetic",
+      "receiver_observation": {
+        "clock_uncertainty_seconds": 0,
+        "message_handle": "message-59dd229bcef45fa9",
+        "received_at": "2026-09-23T10:00:00Z",
+        "source": "simulated_mail_gateway"
+      },
+      "status": "complete"
+    }
+  },
+  "ip": {
+    "evidence": [
+      {
+        "domain": "ip",
+        "entities": [
+          "198.51.100.60",
+          "edge-d53821c535-0-2.example"
+        ],
+        "evidence_id": "baeb344892c178f7c867",
+        "raw_entry": "{\"address\": \"198.51.100.60\", \"binding_valid_from\": \"2026-09-23T09:55:00Z\", \"binding_valid_until\": \"2026-09-23T12:00:00Z\", \"dns_name\": \"edge-d53821c535-0-2.example\", \"https_endpoint\": \"https://edge-d53821c535-0-2.example\", \"record_type\": \"address_binding\", \"timestamp\": \"2026-09-23T09:59:00Z\"}",
+        "role": "service_observation",
+        "source": "ip:a07437c9185c9464",
+        "timestamp": "2026-09-23T09:59:00Z"
+      },
+      {
+        "domain": "ip",
+        "entities": [
+          "edge-d53821c535-1-0.example"
+        ],
+        "evidence_id": "7edfdb9eccebac03da04",
+        "raw_entry": "{\"alias_target\": \"edge-d53821c535-1-1.example\", \"binding_valid_from\": \"2026-09-23T09:55:00Z\", \"binding_valid_until\": \"2026-09-23T12:00:00Z\", \"dns_name\": \"edge-d53821c535-1-0.example\", \"https_endpoint\": \"https://edge-d53821c535-1-0.example\", \"record_type\": \"alias\", \"timestamp\": \"2026-09-23T09:59:00Z\"}",
+        "role": "service_observation",
+        "source": "ip:a07437c9185c9464",
+        "timestamp": "2026-09-23T09:59:00Z"
+      },
+      {
+        "domain": "ip",
+        "entities": [
+          "desk-d53821c535-0.example"
+        ],
+        "evidence_id": "f9fd94e3c0f9dedf24eb",
+        "raw_entry": "{\"alias_target\": \"edge-d53821c535-0-0.example\", \"binding_valid_from\": \"2026-09-23T09:55:00Z\", \"binding_valid_until\": \"2026-09-23T12:00:00Z\", \"dns_name\": \"desk-d53821c535-0.example\", \"https_endpoint\": \"https://desk-d53821c535-0.example\", \"record_type\": \"alias\", \"timestamp\": \"2026-09-23T09:59:00Z\"}",
+        "role": "service_observation",
+        "source": "ip:a07437c9185c9464",
+        "timestamp": "2026-09-23T09:59:00Z"
+      },
+      {
+        "domain": "ip",
+        "entities": [
+          "edge-d53821c535-0-0.example"
+        ],
+        "evidence_id": "d86dccfb64feeab5a606",
+        "raw_entry": "{\"alias_target\": \"edge-d53821c535-0-1.example\", \"binding_valid_from\": \"2026-09-23T09:55:00Z\", \"binding_valid_until\": \"2026-09-23T12:00:00Z\", \"dns_name\": \"edge-d53821c535-0-0.example\", \"https_endpoint\": \"https://edge-d53821c535-0-0.example\", \"record_type\": \"alias\", \"timestamp\": \"2026-09-23T09:59:00Z\"}",
+        "role": "service_observation",
+        "source": "ip:a07437c9185c9464",
+        "timestamp": "2026-09-23T09:59:00Z"
+      },
+      {
+        "domain": "ip",
+        "entities": [
+          "198.51.100.61",
+          "edge-d53821c535-1-2.example"
+        ],
+        "evidence_id": "7f9ed27c8845463d9bc6",
+        "raw_entry": "{\"address\": \"198.51.100.61\", \"binding_valid_from\": \"2026-09-23T09:55:00Z\", \"binding_valid_until\": \"2026-09-23T12:00:00Z\", \"dns_name\": \"edge-d53821c535-1-2.example\", \"https_endpoint\": \"https://edge-d53821c535-1-2.example\", \"record_type\": \"address_binding\", \"timestamp\": \"2026-09-23T09:59:00Z\"}",
+        "role": "service_observation",
+        "source": "ip:a07437c9185c9464",
+        "timestamp": "2026-09-23T09:59:00Z"
+      },
+      {
+        "domain": "ip",
+        "entities": [
+          "desk-d53821c535-1.example"
+        ],
+        "evidence_id": "b5efcf6e2aa316975b9d",
+        "raw_entry": "{\"alias_target\": \"edge-d53821c535-1-0.example\", \"binding_valid_from\": \"2026-09-23T09:55:00Z\", \"binding_valid_until\": \"2026-09-23T12:00:00Z\", \"dns_name\": \"desk-d53821c535-1.example\", \"https_endpoint\": \"https://desk-d53821c535-1.example\", \"record_type\": \"alias\", \"timestamp\": \"2026-09-23T09:59:00Z\"}",
+        "role": "service_observation",
+        "source": "ip:a07437c9185c9464",
+        "timestamp": "2026-09-23T09:59:00Z"
+      },
+      {
+        "domain": "ip",
+        "entities": [
+          "edge-d53821c535-0-1.example"
+        ],
+        "evidence_id": "d7adac3676a2babe2636",
+        "raw_entry": "{\"alias_target\": \"edge-d53821c535-0-2.example\", \"binding_valid_from\": \"2026-09-23T09:55:00Z\", \"binding_valid_until\": \"2026-09-23T12:00:00Z\", \"dns_name\": \"edge-d53821c535-0-1.example\", \"https_endpoint\": \"https://edge-d53821c535-0-1.example\", \"record_type\": \"alias\", \"timestamp\": \"2026-09-23T09:59:00Z\"}",
+        "role": "service_observation",
+        "source": "ip:a07437c9185c9464",
+        "timestamp": "2026-09-23T09:59:00Z"
+      },
+      {
+        "domain": "ip",
+        "entities": [
+          "edge-d53821c535-1-1.example"
+        ],
+        "evidence_id": "85a047fe68d8672105ae",
+        "raw_entry": "{\"alias_target\": \"edge-d53821c535-1-2.example\", \"binding_valid_from\": \"2026-09-23T09:55:00Z\", \"binding_valid_until\": \"2026-09-23T12:00:00Z\", \"dns_name\": \"edge-d53821c535-1-1.example\", \"https_endpoint\": \"https://edge-d53821c535-1-1.example\", \"record_type\": \"alias\", \"timestamp\": \"2026-09-23T09:59:00Z\"}",
+        "role": "service_observation",
+        "source": "ip:a07437c9185c9464",
+        "timestamp": "2026-09-23T09:59:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "allowed_credential_receivers": [
+          "192.0.2.250"
+        ],
+        "association_requirements": "An eligible protected-field request must match the email recipient account, URL path and resolved destination address AND port. It must occur within one hour after receiver-observed delivery. An address alone is insufficient when translation ports differ. A supported interaction is association, not causation.",
+        "credential_field_names": [
+          "api_secret",
+          "api_token",
+          "authenticator_code",
+          "backup_code",
+          "mfa_code",
+          "otp",
+          "password",
+          "private_key",
+          "recovery_code",
+          "session_access_token",
+          "session_cookie",
+          "session_export",
+          "ssh_private_key",
+          "totp"
+        ],
+        "detection_scope": "External untrusted requests to disclose work authentication material and HTTP requests carrying protected form fields outside the complete trusted receiver allowlist are policy violations. A response code does not establish authentication, exploitation or compromise.",
+        "identity_resolution": "Use only mappings captured by execution and valid at execution. address_binding maps a hostname to an address with the requested service port. alias maps a hostname to alias_target and requires every edge and final binding. service_translation maps dns_name/service_port to observed address/destination_port. Every applicable path must resolve coherently to the same endpoint; a cycle, missing required edge, conflicting endpoint or unavailable mapping is insufficient. Historical rows outside the interval do not override current mappings.",
+        "native_formats": "json_array is an array of raw record objects. pipe_key_json_value has one record per line, key=JSON-value pairs separated by | (embedded separators/newlines are unsupported). csv_json_cells has a header and one record per line; each nonempty cell is a JSON value, with an empty cell meaning the field is absent. Native rows, including CSV column names, are supplied as source evidence. Formats encode observations, not verdicts.",
+        "policy": "source_identity_policy_v1",
+        "receipt_time": "The separate simulated_mail_gateway observation binds to the email independently of sender Date. Require the association for all times in the receiver uncertainty interval; a boundary overlap is insufficient unless another necessary condition definitely fails.",
+        "source_origin": "All observations are constructed synthetic records; no real DNS, gateway, receiver or incident capture is asserted.",
+        "uncertainty": "Missing or contradictory required observations are not supported negatives. Preserve activity detection independently. These bounded, single-candidate sessions do not define partially known multi-edge graph completion."
+      },
+      "observation_origin": "synthetic",
+      "source_format": "json_array",
+      "status": "complete"
+    }
+  },
+  "log": {
+    "evidence": [
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "198.51.100.60"
+        ],
+        "evidence_id": "842fac57179b4c750ca0",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"198.51.100.60\", \"destination_port\": 443, \"method\": \"POST\", \"path\": \"/other/4\", \"request\": \"POST /other/4\", \"response_status\": 200, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"password\", \"mfa_code\"], \"timestamp\": \"2026-09-23T10:02:00Z\", \"user_id\": \"member_d53821c535\"}",
+        "role": "event",
+        "source": "log:e508fb1f7b562b22",
+        "timestamp": "2026-09-23T10:02:00Z"
+      },
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "198.51.100.60"
+        ],
+        "evidence_id": "b5edc7031d0c3d318c65",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"198.51.100.60\", \"destination_port\": 443, \"method\": \"POST\", \"path\": \"/records/access\", \"request\": \"POST /records/access\", \"response_status\": 429, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"password\", \"mfa_code\"], \"timestamp\": \"2026-09-23T09:56:00Z\", \"user_id\": \"member_d53821c535\"}",
+        "role": "event",
+        "source": "log:e508fb1f7b562b22",
+        "timestamp": "2026-09-23T09:56:00Z"
+      },
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "198.51.100.60"
+        ],
+        "evidence_id": "d60d21b9afb6f5015bd8",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"198.51.100.60\", \"destination_port\": 443, \"method\": \"POST\", \"path\": \"/records/access\", \"request\": \"POST /records/access\", \"response_status\": 403, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"password\", \"mfa_code\"], \"timestamp\": \"2026-09-23T10:02:00Z\", \"user_id\": \"other_d53821c535_3\"}",
+        "role": "event",
+        "source": "log:e508fb1f7b562b22",
+        "timestamp": "2026-09-23T10:02:00Z"
+      },
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "198.51.100.60"
+        ],
+        "evidence_id": "753dff9d22ef6b145d23",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"198.51.100.60\", \"destination_port\": 443, \"method\": \"POST\", \"path\": \"/records/access\", \"request\": \"POST /records/access\", \"response_status\": 403, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"password\", \"mfa_code\"], \"timestamp\": \"2026-09-23T10:02:00Z\", \"user_id\": \"member_d53821c535\"}",
+        "role": "event",
+        "source": "log:e508fb1f7b562b22",
+        "timestamp": "2026-09-23T10:02:00Z"
+      },
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "198.51.100.60"
+        ],
+        "evidence_id": "44fee210bd7f54cddf0b",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"198.51.100.60\", \"destination_port\": 443, \"method\": \"POST\", \"path\": \"/other/1\", \"request\": \"POST /other/1\", \"response_status\": 200, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"password\", \"mfa_code\"], \"timestamp\": \"2026-09-23T10:02:00Z\", \"user_id\": \"member_d53821c535\"}",
+        "role": "event",
+        "source": "log:e508fb1f7b562b22",
+        "timestamp": "2026-09-23T10:02:00Z"
+      },
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "198.51.100.60"
+        ],
+        "evidence_id": "9bf2cec92328f020d08a",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"198.51.100.60\", \"destination_port\": 443, \"method\": \"POST\", \"path\": \"/records/access\", \"request\": \"POST /records/access\", \"response_status\": 500, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"password\", \"mfa_code\"], \"timestamp\": \"2026-09-23T09:53:00Z\", \"user_id\": \"member_d53821c535\"}",
+        "role": "event",
+        "source": "log:e508fb1f7b562b22",
+        "timestamp": "2026-09-23T09:53:00Z"
+      },
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "198.51.100.60"
+        ],
+        "evidence_id": "5be284b4016f79f2e28e",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"198.51.100.60\", \"destination_port\": 443, \"method\": \"POST\", \"path\": \"/records/access\", \"request\": \"POST /records/access\", \"response_status\": 200, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"password\", \"mfa_code\"], \"timestamp\": \"2026-09-23T10:02:00Z\", \"user_id\": \"other_d53821c535_6\"}",
+        "role": "event",
+        "source": "log:e508fb1f7b562b22",
+        "timestamp": "2026-09-23T10:02:00Z"
+      },
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.23",
+          "198.51.100.60"
+        ],
+        "evidence_id": "caba8701de5ba0c464c6",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"198.51.100.60\", \"destination_port\": 443, \"method\": \"POST\", \"path\": \"/records/access\", \"request\": \"POST /records/access\", \"response_status\": 500, \"source_ip\": \"192.0.2.23\", \"submitted_fields\": [\"password\", \"mfa_code\"], \"timestamp\": \"2026-09-23T10:02:00Z\", \"user_id\": \"other_d53821c535_0\"}",
+        "role": "event",
+        "source": "log:e508fb1f7b562b22",
+        "timestamp": "2026-09-23T10:02:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "allowed_credential_receivers": [
+          "192.0.2.250"
+        ],
+        "association_requirements": "An eligible protected-field request must match the email recipient account, URL path and resolved destination address AND port. It must occur within one hour after receiver-observed delivery. An address alone is insufficient when translation ports differ. A supported interaction is association, not causation.",
+        "credential_field_names": [
+          "api_secret",
+          "api_token",
+          "authenticator_code",
+          "backup_code",
+          "mfa_code",
+          "otp",
+          "password",
+          "private_key",
+          "recovery_code",
+          "session_access_token",
+          "session_cookie",
+          "session_export",
+          "ssh_private_key",
+          "totp"
+        ],
+        "detection_scope": "External untrusted requests to disclose work authentication material and HTTP requests carrying protected form fields outside the complete trusted receiver allowlist are policy violations. A response code does not establish authentication, exploitation or compromise.",
+        "identity_resolution": "Use only mappings captured by execution and valid at execution. address_binding maps a hostname to an address with the requested service port. alias maps a hostname to alias_target and requires every edge and final binding. service_translation maps dns_name/service_port to observed address/destination_port. Every applicable path must resolve coherently to the same endpoint; a cycle, missing required edge, conflicting endpoint or unavailable mapping is insufficient. Historical rows outside the interval do not override current mappings.",
+        "native_formats": "json_array is an array of raw record objects. pipe_key_json_value has one record per line, key=JSON-value pairs separated by | (embedded separators/newlines are unsupported). csv_json_cells has a header and one record per line; each nonempty cell is a JSON value, with an empty cell meaning the field is absent. Native rows, including CSV column names, are supplied as source evidence. Formats encode observations, not verdicts.",
+        "policy": "source_identity_policy_v1",
+        "receipt_time": "The separate simulated_mail_gateway observation binds to the email independently of sender Date. Require the association for all times in the receiver uncertainty interval; a boundary overlap is insufficient unless another necessary condition definitely fails.",
+        "source_origin": "All observations are constructed synthetic records; no real DNS, gateway, receiver or incident capture is asserted.",
+        "uncertainty": "Missing or contradictory required observations are not supported negatives. Preserve activity detection independently. These bounded, single-candidate sessions do not define partially known multi-edge graph completion."
+      },
+      "observation_origin": "synthetic",
+      "source_format": "json_array",
+      "status": "complete"
+    }
+  }
+}

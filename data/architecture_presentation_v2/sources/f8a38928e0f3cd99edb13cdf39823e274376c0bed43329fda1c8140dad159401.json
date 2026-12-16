@@ -1,0 +1,116 @@
+[
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-07T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "benefits-services.example"
+      ]
+    },
+    "https_endpoint": "https://benefits-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "benefits-services.example",
+    "binding_valid_until": "2026-08-07T10:00:00Z",
+    "binding_valid_from": "2026-08-07T08:55:00Z",
+    "address": "198.51.100.21"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-07T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "benefits-documents.example"
+      ]
+    },
+    "https_endpoint": "https://benefits-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "benefits-documents.example",
+    "binding_valid_until": "2026-08-07T10:00:00Z",
+    "binding_valid_from": "2026-08-07T08:55:00Z",
+    "address": "198.51.100.22"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-30T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "benefits-services.example"
+      ]
+    },
+    "https_endpoint": "https://benefits-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "benefits-services.example",
+    "binding_valid_until": "2026-08-30T10:00:00Z",
+    "binding_valid_from": "2026-08-30T08:55:00Z",
+    "address": "198.51.100.22"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-09-06T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "benefits-services.example"
+      ]
+    },
+    "https_endpoint": "https://benefits-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "benefits-services.example",
+    "binding_valid_until": "2026-09-06T10:00:00Z",
+    "binding_valid_from": "2026-09-06T08:55:00Z",
+    "address": "198.51.100.21"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-09-06T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "benefits-documents.example"
+      ]
+    },
+    "https_endpoint": "https://benefits-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "benefits-documents.example",
+    "binding_valid_until": "2026-09-06T10:00:00Z",
+    "binding_valid_from": "2026-09-06T08:55:00Z",
+    "address": "198.51.100.22"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-30T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "benefits-documents.example"
+      ]
+    },
+    "https_endpoint": "https://benefits-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "benefits-documents.example",
+    "binding_valid_until": "2026-08-30T10:00:00Z",
+    "binding_valid_from": "2026-08-30T08:55:00Z",
+    "address": "198.51.100.21"
+  }
+]

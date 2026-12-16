@@ -1,0 +1,3632 @@
+{
+  "annotation_policy": "source_identity_policy_v1",
+  "cases": {
+    "05dd05b94013f6aa95b6": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "04cbce0fc5941e34b022",
+        "2832571cff477ce71617",
+        "32fb477b0ec3ed80b506",
+        "36ab790dddc7e3517e1a",
+        "3d01b899d87854ed0964",
+        "761778fc477174319fdd",
+        "9108c9275c2a9003e5f8",
+        "db604e6ec7762721ddf6",
+        "f81c7b5a13472268bbd0"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "07fb369604d2679c35ab": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "1549fada5ae6556e54c1",
+        "42b0a0728d91a1683fda",
+        "56ed40ff0dbc6a1746ab",
+        "5ec2d27573c5366b5e43",
+        "9e0beb9a70c1712bbda4",
+        "bac1ee8724ae0cf1a7a3",
+        "cd0e006bb57531343ff1",
+        "ce87e79873ef838cf9c2",
+        "f0a1f140a5bd63242cba",
+        "f23f51e1cf17a099c822",
+        "f7614890f4e5b7b1bdfa"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.91",
+          "evidence_ids": [
+            "42b0a0728d91a1683fda",
+            "56ed40ff0dbc6a1746ab",
+            "9e0beb9a70c1712bbda4",
+            "bac1ee8724ae0cf1a7a3",
+            "f0a1f140a5bd63242cba"
+          ],
+          "hostname": "outreach-6d59f64464-0.example",
+          "log_evidence_id": "56ed40ff0dbc6a1746ab",
+          "path": "/documents/outreach/access",
+          "user_id": "participant_6d59f64464"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "08f096b64c404116552a": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "24bddde28a9edc5f758c",
+        "3653edc39d2fc138de6e",
+        "457292d4d68e853e6528",
+        "5a4fcacf851304f2a27e",
+        "6471723a1914cc9b482c",
+        "8ffbbab09e6f4ef47778",
+        "90bf716c3d928e14570f",
+        "a33250e9b39e807df195",
+        "aa190888d98ae4211e55",
+        "b58b5b5245189baac06a",
+        "f87e668f9541f5f9beda"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.89",
+          "evidence_ids": [
+            "6471723a1914cc9b482c",
+            "8ffbbab09e6f4ef47778",
+            "aa190888d98ae4211e55",
+            "b58b5b5245189baac06a",
+            "f87e668f9541f5f9beda"
+          ],
+          "hostname": "printing-ca4e38af92-1.example",
+          "log_evidence_id": "6471723a1914cc9b482c",
+          "path": "/documents/printing/access",
+          "user_id": "participant_ca4e38af92"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "0bcedaf96e5b2c8dbdcd": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "3fdbda9ee97ae4470f35",
+        "62ae563cc5425310e9e8",
+        "a2575e216685deb7d66f",
+        "c42812177eae9f44d2b5",
+        "c42c15455660867e28cc",
+        "d1d60380e86f7d45e729",
+        "dc161ff28f3f33ed094b",
+        "edbf0275cd5cf20afbf0",
+        "ff576cb83be9671411cb"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "0c598e1a957ae99ca780": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "105ac5d3df72c3fcaa3b",
+        "1a10d377112f55d5a63b",
+        "37ccaaaf04e783c6eed4",
+        "6e5cce76f0eeb62bd15a",
+        "7aa0f15bcb7e7c1b6458",
+        "99e3562e810772efbf8e",
+        "a036581514d0a62947d0",
+        "aa5c0fd69025a9bc84af",
+        "e1cb41336895758a7fd2"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "0d8db948f3e8fe92669a": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "04cbce0fc5941e34b022",
+        "1d173eea22df4c65ceb8",
+        "2832571cff477ce71617",
+        "32fb477b0ec3ed80b506",
+        "36ab790dddc7e3517e1a",
+        "3d01b899d87854ed0964",
+        "761778fc477174319fdd",
+        "db604e6ec7762721ddf6",
+        "f81c7b5a13472268bbd0"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.68",
+          "evidence_ids": [
+            "1d173eea22df4c65ceb8",
+            "36ab790dddc7e3517e1a",
+            "3d01b899d87854ed0964",
+            "761778fc477174319fdd",
+            "db604e6ec7762721ddf6"
+          ],
+          "hostname": "parking-fafdcbd989-0.example",
+          "log_evidence_id": "1d173eea22df4c65ceb8",
+          "path": "/documents/parking/access",
+          "user_id": "participant_fafdcbd989"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "11e003bc241425631a2b": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "00a716479e24a28b100a",
+        "0fa8e51c0d38bdcf3550",
+        "198b7615adb08a4f6fa0",
+        "1d01cfbb17a72e3e1147",
+        "25a8edceb0b2571b8471",
+        "766279425c4b20805285",
+        "7b109c653c2905463d16",
+        "7de3491223be2e48141a",
+        "a11b1623dd7ef78dc10f",
+        "b268ed5beb98c501ce67",
+        "cd7af360e8dc58b565c5"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.96",
+          "evidence_ids": [
+            "0fa8e51c0d38bdcf3550",
+            "25a8edceb0b2571b8471",
+            "766279425c4b20805285",
+            "7b109c653c2905463d16",
+            "cd7af360e8dc58b565c5"
+          ],
+          "hostname": "licensing-9b984efbbf-0.example",
+          "log_evidence_id": "cd7af360e8dc58b565c5",
+          "path": "/documents/licensing/access",
+          "user_id": "participant_9b984efbbf"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "134b944704160af9656c": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "724aafbec72f50c40fca",
+        "7801cd22a389cdd61483",
+        "78a42e60cd268dd47a53",
+        "83a5a0045b62d4466187",
+        "8ba67c0a2c34d10b34b4",
+        "989f77af42784182f753",
+        "b8fc5bcb653b91f8f327",
+        "d1b3f25b1897ab26a28d",
+        "fecc9aa3b46c001add83"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.78",
+          "evidence_ids": [
+            "7801cd22a389cdd61483",
+            "78a42e60cd268dd47a53",
+            "8ba67c0a2c34d10b34b4",
+            "989f77af42784182f753",
+            "fecc9aa3b46c001add83"
+          ],
+          "hostname": "laboratory-c9bdb41c12-1.example",
+          "log_evidence_id": "7801cd22a389cdd61483",
+          "path": "/documents/laboratory/access",
+          "user_id": "participant_c9bdb41c12"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "13ab7703098bb0c7f4cc": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "105ac5d3df72c3fcaa3b",
+        "1a10d377112f55d5a63b",
+        "6e5cce76f0eeb62bd15a",
+        "911a002b2725a20d1558",
+        "95fa78b6e2464ca10c37",
+        "99e3562e810772efbf8e",
+        "aa5c0fd69025a9bc84af",
+        "e1cb41336895758a7fd2",
+        "e813a016df45726d7451"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "14bfe9a661243cbf207f": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "294fc11dab3a60d109ba",
+        "502c6b35ffc3dd2465e6",
+        "73039b652493a7c9ecfb",
+        "9b2fde8b8a446da3cf29",
+        "a2575e216685deb7d66f",
+        "aa22c660ee48e68a54b2",
+        "c471e03577c0d398434d",
+        "ec271a78f4c993ece11a",
+        "f69470b1a822b886e60e"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "15652f2fd9216fb09fd7": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "00a716479e24a28b100a",
+        "0fa8e51c0d38bdcf3550",
+        "198b7615adb08a4f6fa0",
+        "1d01cfbb17a72e3e1147",
+        "25a8edceb0b2571b8471",
+        "766279425c4b20805285",
+        "7b109c653c2905463d16",
+        "7de3491223be2e48141a",
+        "a11b1623dd7ef78dc10f",
+        "b268ed5beb98c501ce67",
+        "bd8040bac60df0c68943"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "15e375a66e569964cf72": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "415c971f8a2816dbce9b",
+        "4cb17c96a35252e69e7a",
+        "755dfee9c12f2dbb6309",
+        "7fc09486c16d17be2d88",
+        "81512ca924fb1eb9ed5a",
+        "8c1a7f5db4f8120aa7b9",
+        "bbdf09644a70085940f8",
+        "d1f50ed68694fb2921a4",
+        "de2869b44fcc6ec465e0",
+        "e38f7a2bbd4878185e64",
+        "f4dfb6f3f851d6a05913"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "175a3875d210e84d9585": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "099a6ab53c09d4c4a110",
+        "24bddde28a9edc5f758c",
+        "2ee1fdd5af9a5c8f5300",
+        "3653edc39d2fc138de6e",
+        "457292d4d68e853e6528",
+        "468a9d3d6276a56e1004",
+        "5a4fcacf851304f2a27e",
+        "8ffbbab09e6f4ef47778",
+        "a33250e9b39e807df195",
+        "aa190888d98ae4211e55",
+        "f87e668f9541f5f9beda"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.88",
+          "evidence_ids": [
+            "099a6ab53c09d4c4a110",
+            "468a9d3d6276a56e1004",
+            "8ffbbab09e6f4ef47778",
+            "aa190888d98ae4211e55",
+            "f87e668f9541f5f9beda"
+          ],
+          "hostname": "printing-ca4e38af92-1.example",
+          "log_evidence_id": "099a6ab53c09d4c4a110",
+          "path": "/documents/printing/access",
+          "user_id": "participant_ca4e38af92"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "182a111e70ae32ee06b7": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "236a95ec97973016b475",
+        "2721f48b95bf7ed8fb6b",
+        "3a71e6a53eedb5af7df4",
+        "3f551b6bb512323e8456",
+        "4ae3b71861f86d6ffa3e",
+        "58b7a8205ca205c05e78",
+        "89fcdc2171cf2dcd2776",
+        "8df3ba0ef42c892ac0c6",
+        "c1b40ca50f4e5c469abf",
+        "c759655c82af34862d1d",
+        "d3a9f6874b14f0bfb386"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.93",
+          "evidence_ids": [
+            "236a95ec97973016b475",
+            "2721f48b95bf7ed8fb6b",
+            "3f551b6bb512323e8456",
+            "c1b40ca50f4e5c469abf",
+            "c759655c82af34862d1d"
+          ],
+          "hostname": "visitors-d2a0d6bea9-0.example",
+          "log_evidence_id": "c1b40ca50f4e5c469abf",
+          "path": "/documents/visitors/access",
+          "user_id": "participant_d2a0d6bea9"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "1a4be26f6feda2582842": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "04de59a2baf37d6874a6",
+        "2683b0f0929d8464b926",
+        "32ed8bfecc86c1f2b5aa",
+        "37440c7e04d1eb68061c",
+        "462b90866b1738f9bcc4",
+        "7a92ce10b91cc84b82bf",
+        "8f380a5004975868eee7",
+        "a4d290133903cd6afd36",
+        "eb9513acbca7015c8ee0",
+        "f57393dd5da436d84f61",
+        "fe0ec783544f198cc08c"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "1a69a325c2adc00987aa": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "236a95ec97973016b475",
+        "5416b10d36df38530728",
+        "5b8f6b9a43f68c393e65",
+        "801f88555dc8c089e55b",
+        "89fcdc2171cf2dcd2776",
+        "c19495ab55c53ba85202",
+        "c1b40ca50f4e5c469abf",
+        "db1295303779bd5c2f9c",
+        "e7e54862a3fdb47e33f1",
+        "ea034186c2fdff220235",
+        "f158bf82a404b1fdbe7c"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "1b10226dc1b45fa4db7a": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "03ac9f40b4cbe7a12fb3",
+        "1521d87d282e8086e644",
+        "627c93378aeb8be98410",
+        "68f1d676ab0c47f47e23",
+        "9bc47afbecc4cece778d",
+        "ad6f98d69711985c00d2",
+        "b01abc337a3a1a08923b",
+        "c4e08aa0feecade289c8",
+        "dfd3c69abf9ed3d661fc",
+        "eb39a7f50ac80e1b8a3e",
+        "fe28b75747e879b611a0"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "1b35028b79e31b201794": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "04de59a2baf37d6874a6",
+        "32ed8bfecc86c1f2b5aa",
+        "37440c7e04d1eb68061c",
+        "462b90866b1738f9bcc4",
+        "7a92ce10b91cc84b82bf",
+        "8f380a5004975868eee7",
+        "9e0beb9a70c1712bbda4",
+        "a4d290133903cd6afd36",
+        "eb9513acbca7015c8ee0",
+        "f23f51e1cf17a099c822",
+        "fe0ec783544f198cc08c"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.90",
+          "evidence_ids": [
+            "32ed8bfecc86c1f2b5aa",
+            "37440c7e04d1eb68061c",
+            "7a92ce10b91cc84b82bf",
+            "eb9513acbca7015c8ee0",
+            "f23f51e1cf17a099c822"
+          ],
+          "hostname": "outreach-6d59f64464-1.example",
+          "log_evidence_id": "7a92ce10b91cc84b82bf",
+          "path": "/documents/outreach/access",
+          "user_id": "participant_6d59f64464"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "20373f5c6a6050aca0e7": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "10a18d75d28aa3ffee9d",
+        "10aef82098e3b9c47836",
+        "1e181379702d464c7881",
+        "26b608261389d6ead7d0",
+        "6400747fedf488d044c8",
+        "96bc27e4414926e603ef",
+        "a1071b83d60f52d7fe26",
+        "a21ce501bceead5b857d",
+        "c2413a4747ea4aaaf5b7"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "209fdda2b843b903f284": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "294fc11dab3a60d109ba",
+        "9b2fde8b8a446da3cf29",
+        "a2575e216685deb7d66f",
+        "aa22c660ee48e68a54b2",
+        "c42812177eae9f44d2b5",
+        "c471e03577c0d398434d",
+        "ec271a78f4c993ece11a",
+        "edbf0275cd5cf20afbf0",
+        "f69470b1a822b886e60e"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.82",
+          "evidence_ids": [
+            "9b2fde8b8a446da3cf29",
+            "a2575e216685deb7d66f",
+            "c471e03577c0d398434d",
+            "ec271a78f4c993ece11a",
+            "edbf0275cd5cf20afbf0"
+          ],
+          "hostname": "maintenance-b10d696811-1.example",
+          "log_evidence_id": "a2575e216685deb7d66f",
+          "path": "/documents/maintenance/access",
+          "user_id": "participant_b10d696811"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "2300c80bf57aef50078e": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "0457e3df7780cd16af05",
+        "05dc509e0d90220dfa97",
+        "198b7615adb08a4f6fa0",
+        "2f8482909b48894ad169",
+        "671bc398944a378285a5",
+        "7481ccdf03eeae4498fe",
+        "7a52db02c1bc8531b2cf",
+        "7b109c653c2905463d16",
+        "80ac1916ea79db52f613",
+        "89f9a4c1c831d01a984d",
+        "bd8040bac60df0c68943"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.97",
+          "evidence_ids": [
+            "0457e3df7780cd16af05",
+            "198b7615adb08a4f6fa0",
+            "671bc398944a378285a5",
+            "7a52db02c1bc8531b2cf",
+            "bd8040bac60df0c68943"
+          ],
+          "hostname": "licensing-9b984efbbf-1.example",
+          "log_evidence_id": "bd8040bac60df0c68943",
+          "path": "/documents/licensing/access",
+          "user_id": "participant_9b984efbbf"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "255fdfe9d405749e5931": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "099a6ab53c09d4c4a110",
+        "24bddde28a9edc5f758c",
+        "3653edc39d2fc138de6e",
+        "457292d4d68e853e6528",
+        "5a4fcacf851304f2a27e",
+        "8ffbbab09e6f4ef47778",
+        "90bf716c3d928e14570f",
+        "a33250e9b39e807df195",
+        "aa190888d98ae4211e55",
+        "b58b5b5245189baac06a",
+        "f87e668f9541f5f9beda"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "2799b8a2cce25e08c43c": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "29fde0d9629518a51b36",
+        "2ee1fdd5af9a5c8f5300",
+        "468a9d3d6276a56e1004",
+        "6471723a1914cc9b482c",
+        "8bc6a9870504661f2890",
+        "8ef84ac65db402919c01",
+        "c17e6ea4472585c2f0a8",
+        "c799c143ae2712c7931e",
+        "e191bc7af0c678e619ab",
+        "e4a98f11a8b3df834c23",
+        "fa0250dfb6aaefa1d799"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.89",
+          "evidence_ids": [
+            "29fde0d9629518a51b36",
+            "2ee1fdd5af9a5c8f5300",
+            "6471723a1914cc9b482c",
+            "c17e6ea4472585c2f0a8",
+            "fa0250dfb6aaefa1d799"
+          ],
+          "hostname": "printing-ca4e38af92-0.example",
+          "log_evidence_id": "6471723a1914cc9b482c",
+          "path": "/documents/printing/access",
+          "user_id": "participant_ca4e38af92"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "2fa93dcb8c9dd6b5e4ee": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "1516b161ab6ce4e674d2",
+        "36bcc458f4b0d5f5bb92",
+        "4bc2269df39e0c6e60bc",
+        "4e63e8c28c4b636551f1",
+        "5643609ccaf14dcd837a",
+        "7d3c29c2e111f5ff6801",
+        "97bcd9dd9ee3e308902d",
+        "a1f67df071f01421ef1d",
+        "b155dcdbaaa71d7d4c9a"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.77",
+          "evidence_ids": [
+            "1516b161ab6ce4e674d2",
+            "36bcc458f4b0d5f5bb92",
+            "4e63e8c28c4b636551f1",
+            "7d3c29c2e111f5ff6801",
+            "b155dcdbaaa71d7d4c9a"
+          ],
+          "hostname": "inventory-8409775ead-1.example",
+          "log_evidence_id": "1516b161ab6ce4e674d2",
+          "path": "/documents/inventory/access",
+          "user_id": "participant_8409775ead"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "31d69ec001f59f618f97": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "10a18d75d28aa3ffee9d",
+        "1e181379702d464c7881",
+        "26b608261389d6ead7d0",
+        "3905b76db183289aafa8",
+        "6400747fedf488d044c8",
+        "96bc27e4414926e603ef",
+        "a1071b83d60f52d7fe26",
+        "a21ce501bceead5b857d",
+        "c2413a4747ea4aaaf5b7"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.66",
+          "evidence_ids": [
+            "10a18d75d28aa3ffee9d",
+            "3905b76db183289aafa8",
+            "6400747fedf488d044c8",
+            "a1071b83d60f52d7fe26",
+            "c2413a4747ea4aaaf5b7"
+          ],
+          "hostname": "library-d5b5ce4f22-0.example",
+          "log_evidence_id": "3905b76db183289aafa8",
+          "path": "/documents/library/access",
+          "user_id": "participant_d5b5ce4f22"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "3295b39d757da6055a7b": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "169e41e4cedb27141859",
+        "1bb28652ecd7d9a89f91",
+        "1d173eea22df4c65ceb8",
+        "36ab790dddc7e3517e1a",
+        "642120757f1be1ee898b",
+        "66113ad89999c7dd28e7",
+        "cd3ec4999f0d0e8c3e28",
+        "dd84afc33ca753f19b3f",
+        "f81c7b5a13472268bbd0"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "341dd616e51114e763b9": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "3fdbda9ee97ae4470f35",
+        "502c6b35ffc3dd2465e6",
+        "62ae563cc5425310e9e8",
+        "73039b652493a7c9ecfb",
+        "a2575e216685deb7d66f",
+        "c42c15455660867e28cc",
+        "d1d60380e86f7d45e729",
+        "dc161ff28f3f33ed094b",
+        "ff576cb83be9671411cb"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.82",
+          "evidence_ids": [
+            "3fdbda9ee97ae4470f35",
+            "502c6b35ffc3dd2465e6",
+            "62ae563cc5425310e9e8",
+            "a2575e216685deb7d66f",
+            "ff576cb83be9671411cb"
+          ],
+          "hostname": "maintenance-b10d696811-0.example",
+          "log_evidence_id": "a2575e216685deb7d66f",
+          "path": "/documents/maintenance/access",
+          "user_id": "participant_b10d696811"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "34e42d27cb30902b5329": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "415c971f8a2816dbce9b",
+        "4b87dd39d2de14fd0195",
+        "4cb17c96a35252e69e7a",
+        "7fc09486c16d17be2d88",
+        "97737ecd9e897445dd03",
+        "bbdf09644a70085940f8",
+        "d1f50ed68694fb2921a4",
+        "de2869b44fcc6ec465e0",
+        "e38f7a2bbd4878185e64",
+        "f4dfb6f3f851d6a05913",
+        "f8cf1f26691e6783eaf5"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "363761a09d9ac81abb11": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "29202f1197762135b65b",
+        "2d69732954182e13f4f3",
+        "3f4be8f834f571ba083a",
+        "5c5edb952d23c73c5960",
+        "76c2b956640689f48769",
+        "78a0291598e32af1a5cf",
+        "8357d6c64d19f77fbdc3",
+        "a46200f05380aac82ac6",
+        "c23a91c4804190f513ce"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.73",
+          "evidence_ids": [
+            "2d69732954182e13f4f3",
+            "3f4be8f834f571ba083a",
+            "76c2b956640689f48769",
+            "78a0291598e32af1a5cf",
+            "a46200f05380aac82ac6"
+          ],
+          "hostname": "wellness-e168d8626d-0.example",
+          "log_evidence_id": "78a0291598e32af1a5cf",
+          "path": "/documents/wellness/access",
+          "user_id": "participant_e168d8626d"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "3a33d4e376f2245b2a59": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "3642d544f3a2afe277f0",
+        "3905b76db183289aafa8",
+        "4bb26395052dd7eb0016",
+        "659ca0581b5916e02382",
+        "6b7ae89949d57b204ae1",
+        "75117b41ba3b5ddade2e",
+        "7dfc157b1fa55f5f9f23",
+        "97b09f0b6d16b3f44303",
+        "b1d8d80bb4d15e5a71ef"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.66",
+          "evidence_ids": [
+            "3642d544f3a2afe277f0",
+            "3905b76db183289aafa8",
+            "659ca0581b5916e02382",
+            "7dfc157b1fa55f5f9f23",
+            "b1d8d80bb4d15e5a71ef"
+          ],
+          "hostname": "library-d5b5ce4f22-1.example",
+          "log_evidence_id": "3905b76db183289aafa8",
+          "path": "/documents/library/access",
+          "user_id": "participant_d5b5ce4f22"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "3c1a58b66baa4e03164d": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "36bcc458f4b0d5f5bb92",
+        "4bc2269df39e0c6e60bc",
+        "4e63e8c28c4b636551f1",
+        "5643609ccaf14dcd837a",
+        "7d3c29c2e111f5ff6801",
+        "97bcd9dd9ee3e308902d",
+        "a1f67df071f01421ef1d",
+        "b155dcdbaaa71d7d4c9a",
+        "d15578ec9d1121d86ce6"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "40d6999a7b222d773279": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "0457e3df7780cd16af05",
+        "05dc509e0d90220dfa97",
+        "198b7615adb08a4f6fa0",
+        "2f8482909b48894ad169",
+        "671bc398944a378285a5",
+        "7481ccdf03eeae4498fe",
+        "7a52db02c1bc8531b2cf",
+        "7b109c653c2905463d16",
+        "80ac1916ea79db52f613",
+        "89f9a4c1c831d01a984d",
+        "cd7af360e8dc58b565c5"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "41337c6c11eb96a58e3f": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "36354f1cc34f10eeb74d",
+        "3d3cad6a7fbc73863a81",
+        "4372028b333d9d67175c",
+        "634bdef86b3fb92d361c",
+        "761465ffaa1c78c72a70",
+        "81330ef46f54f8f4ce95",
+        "86ad7c7d2143f099afdc",
+        "ad6f98d69711985c00d2",
+        "d1657496aeb9deaebf83",
+        "d9a3c9290623362a690c",
+        "fe28b75747e879b611a0"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "42649db4fcd138ced033": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "25a3f2b61fe65b941f12",
+        "32fa3266f0e3f1996f16",
+        "43fda730ac18fd126ff0",
+        "4d91cd42113c07210f5f",
+        "83c98c856adb67be1be9",
+        "923a5637c7a51338fb8e",
+        "c5751e97fe1064a08e25",
+        "c748e8317cb201c42efe",
+        "d02a0e18dae2f7b4d24d"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.80",
+          "evidence_ids": [
+            "25a3f2b61fe65b941f12",
+            "32fa3266f0e3f1996f16",
+            "83c98c856adb67be1be9",
+            "c5751e97fe1064a08e25",
+            "c748e8317cb201c42efe"
+          ],
+          "hostname": "membership-1c4c493ecc-1.example",
+          "log_evidence_id": "c5751e97fe1064a08e25",
+          "path": "/documents/membership/access",
+          "user_id": "participant_1c4c493ecc"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "435061f21cd6d699cec0": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "36354f1cc34f10eeb74d",
+        "3d3cad6a7fbc73863a81",
+        "4372028b333d9d67175c",
+        "634bdef86b3fb92d361c",
+        "761465ffaa1c78c72a70",
+        "81330ef46f54f8f4ce95",
+        "86ad7c7d2143f099afdc",
+        "b9a28000120edb35521a",
+        "d1657496aeb9deaebf83",
+        "d9a3c9290623362a690c",
+        "e49c7e2d6cd2d25c37c4"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.98",
+          "evidence_ids": [
+            "4372028b333d9d67175c",
+            "761465ffaa1c78c72a70",
+            "86ad7c7d2143f099afdc",
+            "d9a3c9290623362a690c",
+            "e49c7e2d6cd2d25c37c4"
+          ],
+          "hostname": "donations-f5337bb8bf-0.example",
+          "log_evidence_id": "761465ffaa1c78c72a70",
+          "path": "/documents/donations/access",
+          "user_id": "participant_f5337bb8bf"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "44077222a1f6ea4bf911": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "04de59a2baf37d6874a6",
+        "2683b0f0929d8464b926",
+        "32ed8bfecc86c1f2b5aa",
+        "37440c7e04d1eb68061c",
+        "462b90866b1738f9bcc4",
+        "56ed40ff0dbc6a1746ab",
+        "8f380a5004975868eee7",
+        "a4d290133903cd6afd36",
+        "eb9513acbca7015c8ee0",
+        "f57393dd5da436d84f61",
+        "fe0ec783544f198cc08c"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.91",
+          "evidence_ids": [
+            "2683b0f0929d8464b926",
+            "32ed8bfecc86c1f2b5aa",
+            "37440c7e04d1eb68061c",
+            "56ed40ff0dbc6a1746ab",
+            "eb9513acbca7015c8ee0"
+          ],
+          "hostname": "outreach-6d59f64464-1.example",
+          "log_evidence_id": "56ed40ff0dbc6a1746ab",
+          "path": "/documents/outreach/access",
+          "user_id": "participant_6d59f64464"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "4511e9469fc99987897d": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "0fd49e9a4fe896ed2088",
+        "10b2a2ac05572df36de5",
+        "13f9a6f4fcccb46a8597",
+        "1ea30b1e789eba40ec22",
+        "5b46c081c87afaaa6b89",
+        "ac880b8eeef57a22733a",
+        "cc65b1b2ea2ea75c5c7c",
+        "d96109d8fe3fb4562754",
+        "ee3706bc85b23ef131ef"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "47782aa208e9573c8528": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "1549fada5ae6556e54c1",
+        "2683b0f0929d8464b926",
+        "42b0a0728d91a1683fda",
+        "56ed40ff0dbc6a1746ab",
+        "5ec2d27573c5366b5e43",
+        "bac1ee8724ae0cf1a7a3",
+        "cd0e006bb57531343ff1",
+        "ce87e79873ef838cf9c2",
+        "f0a1f140a5bd63242cba",
+        "f57393dd5da436d84f61",
+        "f7614890f4e5b7b1bdfa"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "482d3e61ccbae373697c": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "057c624e6b779333cadb",
+        "1ad6eb80c48c856ead2a",
+        "385d75eefaf8809497bc",
+        "742867bdd08220cebed2",
+        "937e5a0d16e516dab18d",
+        "9b911939c9241c1e1ce5",
+        "bbb30a3d17017d4c25d0",
+        "dc4020f91983bca69808",
+        "e11e56123544ac5da213"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.74",
+          "evidence_ids": [
+            "385d75eefaf8809497bc",
+            "937e5a0d16e516dab18d",
+            "bbb30a3d17017d4c25d0",
+            "dc4020f91983bca69808",
+            "e11e56123544ac5da213"
+          ],
+          "hostname": "seminar-1a5be0b316-1.example",
+          "log_evidence_id": "385d75eefaf8809497bc",
+          "path": "/documents/seminar/access",
+          "user_id": "participant_1a5be0b316"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "49172acd963d5460c8e5": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "063a3ffdca92883fae44",
+        "25a3f2b61fe65b941f12",
+        "32fa3266f0e3f1996f16",
+        "43fda730ac18fd126ff0",
+        "4d91cd42113c07210f5f",
+        "aa8978647bf16bb5c34a",
+        "c5751e97fe1064a08e25",
+        "c748e8317cb201c42efe",
+        "d02a0e18dae2f7b4d24d"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "4a6d2c9c50b5100963b6": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "1516b161ab6ce4e674d2",
+        "3eed6b834d7499b3ebe6",
+        "53d7d497d97751f3bc85",
+        "5643609ccaf14dcd837a",
+        "7d3c29c2e111f5ff6801",
+        "96c9011eb5cbb123172d",
+        "bae017c6351274e80d75",
+        "e1bc2eb6825ff47b88ac",
+        "ebc4433d731b9b7cc6d3"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "4ace7b5af5b811540bdd": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "092604a0ddf2d7cbc3db",
+        "3979a1fc001dbf8c7bc9",
+        "79f9ca8c828bf08bf3fa",
+        "83e9734ca578af6e241b",
+        "9c38c3cdd91d00484e94",
+        "a023e5739fa4ce65a0d6",
+        "b44cf29f945602721ad2",
+        "e8f5f646f8c4f57295c4",
+        "ebd948af4d3bd83b1053"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "4e0e913c70336ea12308": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "06adc8e5b8e1511c00b7",
+        "5b3d86fc6c0b189eec19",
+        "81512ca924fb1eb9ed5a",
+        "8ef927da9fbe7b6faf30",
+        "944487ead7b77ec06299",
+        "97737ecd9e897445dd03",
+        "cc4bbebea9e858b05447",
+        "d3f3fa5855aa120e9588",
+        "d55b06945763e08f1217",
+        "f874ee658d47ef600cb2",
+        "f8cf1f26691e6783eaf5"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "4e69b5888256aea6756f": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "089d99b4ddc5e8e02d6a",
+        "0d99357a2fa10a8d223f",
+        "572d95a25841f10b070a",
+        "6024817992baf859ef80",
+        "808716cc47c19deda8fe",
+        "baa75c2d2c95eb0233be",
+        "bdf7cb0ee08571615f83",
+        "c45b2e5701fd77818951",
+        "c7fd3e807a1aba42b3cf"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.71",
+          "evidence_ids": [
+            "089d99b4ddc5e8e02d6a",
+            "572d95a25841f10b070a",
+            "808716cc47c19deda8fe",
+            "bdf7cb0ee08571615f83",
+            "c7fd3e807a1aba42b3cf"
+          ],
+          "hostname": "mentoring-a674ff3caa-1.example",
+          "log_evidence_id": "c7fd3e807a1aba42b3cf",
+          "path": "/documents/mentoring/access",
+          "user_id": "participant_a674ff3caa"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "4fbd4cfed50220c7b1d8": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "099a6ab53c09d4c4a110",
+        "29fde0d9629518a51b36",
+        "8bc6a9870504661f2890",
+        "8ef84ac65db402919c01",
+        "90bf716c3d928e14570f",
+        "b58b5b5245189baac06a",
+        "c17e6ea4472585c2f0a8",
+        "c799c143ae2712c7931e",
+        "e191bc7af0c678e619ab",
+        "e4a98f11a8b3df834c23",
+        "fa0250dfb6aaefa1d799"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.88",
+          "evidence_ids": [
+            "099a6ab53c09d4c4a110",
+            "29fde0d9629518a51b36",
+            "90bf716c3d928e14570f",
+            "c17e6ea4472585c2f0a8",
+            "fa0250dfb6aaefa1d799"
+          ],
+          "hostname": "printing-ca4e38af92-0.example",
+          "log_evidence_id": "099a6ab53c09d4c4a110",
+          "path": "/documents/printing/access",
+          "user_id": "participant_ca4e38af92"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "51aa2a272fcb45fd1df9": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "46a89b035b4646dca5be",
+        "6b95df57991481652757",
+        "713b6ce87885fd17797a",
+        "957676bf3835623cc2c1",
+        "9a80cb033b71325a3c9a",
+        "b36a0f2d1c6a06bb1243",
+        "d8a8d8d09c249b3998e1",
+        "e046875619a569d98b74",
+        "f567a2e3dcbe994344e5"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.65",
+          "evidence_ids": [
+            "6b95df57991481652757",
+            "957676bf3835623cc2c1",
+            "9a80cb033b71325a3c9a",
+            "b36a0f2d1c6a06bb1243",
+            "f567a2e3dcbe994344e5"
+          ],
+          "hostname": "facilities-dfad1ea790-1.example",
+          "log_evidence_id": "f567a2e3dcbe994344e5",
+          "path": "/documents/facilities/access",
+          "user_id": "participant_dfad1ea790"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "54d1cd6bfabcb8c0baa4": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "099a6ab53c09d4c4a110",
+        "29fde0d9629518a51b36",
+        "2ee1fdd5af9a5c8f5300",
+        "468a9d3d6276a56e1004",
+        "8bc6a9870504661f2890",
+        "8ef84ac65db402919c01",
+        "c17e6ea4472585c2f0a8",
+        "c799c143ae2712c7931e",
+        "e191bc7af0c678e619ab",
+        "e4a98f11a8b3df834c23",
+        "fa0250dfb6aaefa1d799"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "551bc6cb1d0a275fb043": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "0ca60e0c3e7caf1d2bb7",
+        "2aa7601d6f19d49e4b92",
+        "385d75eefaf8809497bc",
+        "3bf889b1c8c015f86fa6",
+        "4841dec94090b536e977",
+        "4ff31e24a2ea6836b389",
+        "bccfffebdc427c30908a",
+        "c813511eeb9b1f9554b9",
+        "e0f88acd5289854b30e5"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.74",
+          "evidence_ids": [
+            "0ca60e0c3e7caf1d2bb7",
+            "385d75eefaf8809497bc",
+            "3bf889b1c8c015f86fa6",
+            "4ff31e24a2ea6836b389",
+            "bccfffebdc427c30908a"
+          ],
+          "hostname": "seminar-1a5be0b316-0.example",
+          "log_evidence_id": "385d75eefaf8809497bc",
+          "path": "/documents/seminar/access",
+          "user_id": "participant_1a5be0b316"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "5597bc7d6a91977937cf": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "0cf744773b3c9ccf935a",
+        "3e2f1e322842911d7b5c",
+        "817c582333a198573c03",
+        "83c98c856adb67be1be9",
+        "923a5637c7a51338fb8e",
+        "b6b0ff8c75243519c60d",
+        "c3fd2692680cc4276a2a",
+        "c5751e97fe1064a08e25",
+        "e8b1076531118012bdcd"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "575856b21706fbff2315": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "7801cd22a389cdd61483",
+        "79f9ca8c828bf08bf3fa",
+        "83a5a0045b62d4466187",
+        "8ba67c0a2c34d10b34b4",
+        "989f77af42784182f753",
+        "b8fc5bcb653b91f8f327",
+        "d1b3f25b1897ab26a28d",
+        "e8f5f646f8c4f57295c4",
+        "fecc9aa3b46c001add83"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "58b639cb5017b9fde1c0": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "46a89b035b4646dca5be",
+        "5e23bee9d79ca00d1352",
+        "6b95df57991481652757",
+        "713b6ce87885fd17797a",
+        "957676bf3835623cc2c1",
+        "9a80cb033b71325a3c9a",
+        "b36a0f2d1c6a06bb1243",
+        "d8a8d8d09c249b3998e1",
+        "e046875619a569d98b74"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "58eb2d557ade10969abf": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "10b2a2ac05572df36de5",
+        "15647f9bcf9ac6041f63",
+        "1ea30b1e789eba40ec22",
+        "4aaf7fb6a67843089f51",
+        "696bde183428257c3b14",
+        "77016d27e5dbb24a6cc2",
+        "85a2471364e2eaec85ad",
+        "f5cc5c69938d9299d56d",
+        "fb75a01d6d79c4505853"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "5a2c5f71789d18c2e7ff": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "415c971f8a2816dbce9b",
+        "4cb17c96a35252e69e7a",
+        "7fc09486c16d17be2d88",
+        "81512ca924fb1eb9ed5a",
+        "97737ecd9e897445dd03",
+        "bbdf09644a70085940f8",
+        "d1f50ed68694fb2921a4",
+        "de2869b44fcc6ec465e0",
+        "e38f7a2bbd4878185e64",
+        "f4dfb6f3f851d6a05913",
+        "f8cf1f26691e6783eaf5"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.95",
+          "evidence_ids": [
+            "4cb17c96a35252e69e7a",
+            "81512ca924fb1eb9ed5a",
+            "97737ecd9e897445dd03",
+            "d1f50ed68694fb2921a4",
+            "f4dfb6f3f851d6a05913"
+          ],
+          "hostname": "workshop-54e3ae8a83-1.example",
+          "log_evidence_id": "81512ca924fb1eb9ed5a",
+          "path": "/documents/workshop/access",
+          "user_id": "participant_54e3ae8a83"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "5c5ea1fe663d7a5a210c": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "10a18d75d28aa3ffee9d",
+        "10aef82098e3b9c47836",
+        "1e181379702d464c7881",
+        "3642d544f3a2afe277f0",
+        "75117b41ba3b5ddade2e",
+        "96bc27e4414926e603ef",
+        "a1071b83d60f52d7fe26",
+        "a21ce501bceead5b857d",
+        "c2413a4747ea4aaaf5b7"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.67",
+          "evidence_ids": [
+            "10a18d75d28aa3ffee9d",
+            "10aef82098e3b9c47836",
+            "75117b41ba3b5ddade2e",
+            "a1071b83d60f52d7fe26",
+            "c2413a4747ea4aaaf5b7"
+          ],
+          "hostname": "library-d5b5ce4f22-0.example",
+          "log_evidence_id": "10aef82098e3b9c47836",
+          "path": "/documents/library/access",
+          "user_id": "participant_d5b5ce4f22"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "5e43863b60b8a3b7e53f": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "0ca60e0c3e7caf1d2bb7",
+        "2aa7601d6f19d49e4b92",
+        "4841dec94090b536e977",
+        "4ff31e24a2ea6836b389",
+        "9b911939c9241c1e1ce5",
+        "bbb30a3d17017d4c25d0",
+        "bccfffebdc427c30908a",
+        "e0f88acd5289854b30e5",
+        "ee3cea488e2528ed339d"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.75",
+          "evidence_ids": [
+            "0ca60e0c3e7caf1d2bb7",
+            "4ff31e24a2ea6836b389",
+            "9b911939c9241c1e1ce5",
+            "bccfffebdc427c30908a",
+            "ee3cea488e2528ed339d"
+          ],
+          "hostname": "seminar-1a5be0b316-0.example",
+          "log_evidence_id": "ee3cea488e2528ed339d",
+          "path": "/documents/seminar/access",
+          "user_id": "participant_1a5be0b316"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "600f52e072bc8cc6de88": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "0457e3df7780cd16af05",
+        "05dc509e0d90220dfa97",
+        "2adf079ad6978baac5b7",
+        "2f8482909b48894ad169",
+        "611d903271ca10d277cd",
+        "671bc398944a378285a5",
+        "7481ccdf03eeae4498fe",
+        "7a52db02c1bc8531b2cf",
+        "80ac1916ea79db52f613",
+        "89f9a4c1c831d01a984d",
+        "cd7af360e8dc58b565c5"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.96",
+          "evidence_ids": [
+            "0457e3df7780cd16af05",
+            "2adf079ad6978baac5b7",
+            "671bc398944a378285a5",
+            "7a52db02c1bc8531b2cf",
+            "cd7af360e8dc58b565c5"
+          ],
+          "hostname": "licensing-9b984efbbf-1.example",
+          "log_evidence_id": "cd7af360e8dc58b565c5",
+          "path": "/documents/licensing/access",
+          "user_id": "participant_9b984efbbf"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "65bee9c05ef10f29b5b7": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "057c624e6b779333cadb",
+        "1ad6eb80c48c856ead2a",
+        "3bf889b1c8c015f86fa6",
+        "742867bdd08220cebed2",
+        "937e5a0d16e516dab18d",
+        "c813511eeb9b1f9554b9",
+        "dc4020f91983bca69808",
+        "e11e56123544ac5da213",
+        "ee3cea488e2528ed339d"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.75",
+          "evidence_ids": [
+            "937e5a0d16e516dab18d",
+            "c813511eeb9b1f9554b9",
+            "dc4020f91983bca69808",
+            "e11e56123544ac5da213",
+            "ee3cea488e2528ed339d"
+          ],
+          "hostname": "seminar-1a5be0b316-1.example",
+          "log_evidence_id": "ee3cea488e2528ed339d",
+          "path": "/documents/seminar/access",
+          "user_id": "participant_1a5be0b316"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "66081fb0704af43ba03e": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "5416b10d36df38530728",
+        "5b8f6b9a43f68c393e65",
+        "6a57931c8d0e519d193c",
+        "801f88555dc8c089e55b",
+        "c19495ab55c53ba85202",
+        "c1b40ca50f4e5c469abf",
+        "ca44e6f98abc24f7d35b",
+        "db1295303779bd5c2f9c",
+        "e7e54862a3fdb47e33f1",
+        "ea034186c2fdff220235",
+        "f158bf82a404b1fdbe7c"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.93",
+          "evidence_ids": [
+            "5b8f6b9a43f68c393e65",
+            "c19495ab55c53ba85202",
+            "c1b40ca50f4e5c469abf",
+            "ca44e6f98abc24f7d35b",
+            "ea034186c2fdff220235"
+          ],
+          "hostname": "visitors-d2a0d6bea9-1.example",
+          "log_evidence_id": "c1b40ca50f4e5c469abf",
+          "path": "/documents/visitors/access",
+          "user_id": "participant_d2a0d6bea9"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "67495b352a7889de3765": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "1551c64eb43124fd6428",
+        "280bbd56633d0bab3750",
+        "2e6e869864d9e63f3ad5",
+        "74f5aedfe3af5fdcbcbc",
+        "82093d2b94e87297b197",
+        "caca65debe91086a1e53",
+        "d3132b3dfbadfd650094",
+        "eb2bfea9875f8de23412",
+        "fd5fcd17a1512584cd5f"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "6a0a96c2c5a2490f26b3": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "03ac9f40b4cbe7a12fb3",
+        "1521d87d282e8086e644",
+        "627c93378aeb8be98410",
+        "68f1d676ab0c47f47e23",
+        "761465ffaa1c78c72a70",
+        "9bc47afbecc4cece778d",
+        "b9a28000120edb35521a",
+        "c4e08aa0feecade289c8",
+        "dfd3c69abf9ed3d661fc",
+        "e49c7e2d6cd2d25c37c4",
+        "eb39a7f50ac80e1b8a3e"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "6a3703b5b315b50fc292": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "36354f1cc34f10eeb74d",
+        "3d3cad6a7fbc73863a81",
+        "4372028b333d9d67175c",
+        "634bdef86b3fb92d361c",
+        "81330ef46f54f8f4ce95",
+        "86ad7c7d2143f099afdc",
+        "ad6f98d69711985c00d2",
+        "b01abc337a3a1a08923b",
+        "d1657496aeb9deaebf83",
+        "d9a3c9290623362a690c",
+        "fe28b75747e879b611a0"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.99",
+          "evidence_ids": [
+            "4372028b333d9d67175c",
+            "86ad7c7d2143f099afdc",
+            "ad6f98d69711985c00d2",
+            "b01abc337a3a1a08923b",
+            "d9a3c9290623362a690c"
+          ],
+          "hostname": "donations-f5337bb8bf-0.example",
+          "log_evidence_id": "b01abc337a3a1a08923b",
+          "path": "/documents/donations/access",
+          "user_id": "participant_f5337bb8bf"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "6afde4ab40b4a671c373": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "057c624e6b779333cadb",
+        "1ad6eb80c48c856ead2a",
+        "385d75eefaf8809497bc",
+        "3bf889b1c8c015f86fa6",
+        "742867bdd08220cebed2",
+        "937e5a0d16e516dab18d",
+        "c813511eeb9b1f9554b9",
+        "dc4020f91983bca69808",
+        "e11e56123544ac5da213"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "6c928a6c81071cb4a542": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "2721f48b95bf7ed8fb6b",
+        "3a71e6a53eedb5af7df4",
+        "3f551b6bb512323e8456",
+        "4ae3b71861f86d6ffa3e",
+        "58b7a8205ca205c05e78",
+        "6a57931c8d0e519d193c",
+        "8df3ba0ef42c892ac0c6",
+        "c1b40ca50f4e5c469abf",
+        "c759655c82af34862d1d",
+        "ca44e6f98abc24f7d35b",
+        "d3a9f6874b14f0bfb386"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "6d139b844a9c62e1ae66": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "06adc8e5b8e1511c00b7",
+        "4b87dd39d2de14fd0195",
+        "5b3d86fc6c0b189eec19",
+        "8ef927da9fbe7b6faf30",
+        "944487ead7b77ec06299",
+        "97737ecd9e897445dd03",
+        "cc4bbebea9e858b05447",
+        "d3f3fa5855aa120e9588",
+        "d55b06945763e08f1217",
+        "f874ee658d47ef600cb2",
+        "f8cf1f26691e6783eaf5"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.94",
+          "evidence_ids": [
+            "4b87dd39d2de14fd0195",
+            "944487ead7b77ec06299",
+            "d55b06945763e08f1217",
+            "f874ee658d47ef600cb2",
+            "f8cf1f26691e6783eaf5"
+          ],
+          "hostname": "workshop-54e3ae8a83-0.example",
+          "log_evidence_id": "4b87dd39d2de14fd0195",
+          "path": "/documents/workshop/access",
+          "user_id": "participant_54e3ae8a83"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "7047cdcf85ff1818a996": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "06adc8e5b8e1511c00b7",
+        "4b87dd39d2de14fd0195",
+        "5b3d86fc6c0b189eec19",
+        "755dfee9c12f2dbb6309",
+        "8c1a7f5db4f8120aa7b9",
+        "8ef927da9fbe7b6faf30",
+        "944487ead7b77ec06299",
+        "cc4bbebea9e858b05447",
+        "d3f3fa5855aa120e9588",
+        "d55b06945763e08f1217",
+        "f874ee658d47ef600cb2"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "748cf8853a97e571c77a": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "092604a0ddf2d7cbc3db",
+        "3979a1fc001dbf8c7bc9",
+        "7801cd22a389cdd61483",
+        "79f9ca8c828bf08bf3fa",
+        "83e9734ca578af6e241b",
+        "a023e5739fa4ce65a0d6",
+        "b44cf29f945602721ad2",
+        "e8f5f646f8c4f57295c4",
+        "ebd948af4d3bd83b1053"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.78",
+          "evidence_ids": [
+            "092604a0ddf2d7cbc3db",
+            "7801cd22a389cdd61483",
+            "a023e5739fa4ce65a0d6",
+            "e8f5f646f8c4f57295c4",
+            "ebd948af4d3bd83b1053"
+          ],
+          "hostname": "laboratory-c9bdb41c12-0.example",
+          "log_evidence_id": "7801cd22a389cdd61483",
+          "path": "/documents/laboratory/access",
+          "user_id": "participant_c9bdb41c12"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "74b23c65b2346da81f13": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "089d99b4ddc5e8e02d6a",
+        "0d99357a2fa10a8d223f",
+        "572d95a25841f10b070a",
+        "6024817992baf859ef80",
+        "749d2c5e981001894646",
+        "808716cc47c19deda8fe",
+        "b1c49d1afa6be4754315",
+        "baa75c2d2c95eb0233be",
+        "be7b6de413c564480e8a"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.70",
+          "evidence_ids": [
+            "089d99b4ddc5e8e02d6a",
+            "572d95a25841f10b070a",
+            "749d2c5e981001894646",
+            "808716cc47c19deda8fe",
+            "be7b6de413c564480e8a"
+          ],
+          "hostname": "mentoring-a674ff3caa-1.example",
+          "log_evidence_id": "749d2c5e981001894646",
+          "path": "/documents/mentoring/access",
+          "user_id": "participant_a674ff3caa"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "74fade40b12be91c69fc": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "15647f9bcf9ac6041f63",
+        "4aaf7fb6a67843089f51",
+        "5b46c081c87afaaa6b89",
+        "5dc2c1639f757eba76ec",
+        "696bde183428257c3b14",
+        "77016d27e5dbb24a6cc2",
+        "85a2471364e2eaec85ad",
+        "8e7a1751948fae9ccacf",
+        "fb75a01d6d79c4505853"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "779b3be538336773cb2e": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "46a89b035b4646dca5be",
+        "5e23bee9d79ca00d1352",
+        "6b80ee40cc5811bc7840",
+        "9410c488521bcc0cb6d4",
+        "9a80cb033b71325a3c9a",
+        "be5f783f1f4cfde51b67",
+        "cb3f9b4a3f39da9f24f6",
+        "d6d10c05eee8e17d31e4",
+        "d835af4ca274112e8914"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.64",
+          "evidence_ids": [
+            "46a89b035b4646dca5be",
+            "5e23bee9d79ca00d1352",
+            "6b80ee40cc5811bc7840",
+            "be5f783f1f4cfde51b67",
+            "d835af4ca274112e8914"
+          ],
+          "hostname": "facilities-dfad1ea790-0.example",
+          "log_evidence_id": "5e23bee9d79ca00d1352",
+          "path": "/documents/facilities/access",
+          "user_id": "participant_dfad1ea790"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "780a8c6707b7b5878b4c": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "294fc11dab3a60d109ba",
+        "6f80813234a2865a3de4",
+        "9b2fde8b8a446da3cf29",
+        "aa22c660ee48e68a54b2",
+        "c42812177eae9f44d2b5",
+        "c471e03577c0d398434d",
+        "ec271a78f4c993ece11a",
+        "edbf0275cd5cf20afbf0",
+        "f69470b1a822b886e60e"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "78100d650baf1be6e136": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "00a716479e24a28b100a",
+        "0fa8e51c0d38bdcf3550",
+        "1d01cfbb17a72e3e1147",
+        "25a8edceb0b2571b8471",
+        "2adf079ad6978baac5b7",
+        "611d903271ca10d277cd",
+        "766279425c4b20805285",
+        "7de3491223be2e48141a",
+        "a11b1623dd7ef78dc10f",
+        "b268ed5beb98c501ce67",
+        "bd8040bac60df0c68943"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.97",
+          "evidence_ids": [
+            "0fa8e51c0d38bdcf3550",
+            "25a8edceb0b2571b8471",
+            "611d903271ca10d277cd",
+            "766279425c4b20805285",
+            "bd8040bac60df0c68943"
+          ],
+          "hostname": "licensing-9b984efbbf-0.example",
+          "log_evidence_id": "bd8040bac60df0c68943",
+          "path": "/documents/licensing/access",
+          "user_id": "participant_9b984efbbf"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "7b8d10903a9f3cc6cba8": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "00a716479e24a28b100a",
+        "0fa8e51c0d38bdcf3550",
+        "1d01cfbb17a72e3e1147",
+        "25a8edceb0b2571b8471",
+        "2adf079ad6978baac5b7",
+        "611d903271ca10d277cd",
+        "766279425c4b20805285",
+        "7de3491223be2e48141a",
+        "a11b1623dd7ef78dc10f",
+        "b268ed5beb98c501ce67",
+        "cd7af360e8dc58b565c5"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "7d02e48ae70137a53fa6": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "1551c64eb43124fd6428",
+        "2e6e869864d9e63f3ad5",
+        "74f5aedfe3af5fdcbcbc",
+        "78a0291598e32af1a5cf",
+        "82093d2b94e87297b197",
+        "caca65debe91086a1e53",
+        "d3132b3dfbadfd650094",
+        "eb2bfea9875f8de23412",
+        "fd5fcd17a1512584cd5f"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.73",
+          "evidence_ids": [
+            "2e6e869864d9e63f3ad5",
+            "78a0291598e32af1a5cf",
+            "caca65debe91086a1e53",
+            "d3132b3dfbadfd650094",
+            "eb2bfea9875f8de23412"
+          ],
+          "hostname": "wellness-e168d8626d-1.example",
+          "log_evidence_id": "78a0291598e32af1a5cf",
+          "path": "/documents/wellness/access",
+          "user_id": "participant_e168d8626d"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "7ff505468064f5d96976": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "3522d95fa7e9cc915917",
+        "36bcc458f4b0d5f5bb92",
+        "3fa7a0ce7e80cafee69e",
+        "4bc2269df39e0c6e60bc",
+        "4e63e8c28c4b636551f1",
+        "97bcd9dd9ee3e308902d",
+        "a1f67df071f01421ef1d",
+        "b155dcdbaaa71d7d4c9a",
+        "d15578ec9d1121d86ce6"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.76",
+          "evidence_ids": [
+            "36bcc458f4b0d5f5bb92",
+            "3fa7a0ce7e80cafee69e",
+            "4e63e8c28c4b636551f1",
+            "b155dcdbaaa71d7d4c9a",
+            "d15578ec9d1121d86ce6"
+          ],
+          "hostname": "inventory-8409775ead-1.example",
+          "log_evidence_id": "d15578ec9d1121d86ce6",
+          "path": "/documents/inventory/access",
+          "user_id": "participant_8409775ead"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "813a308558a258529ef7": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "090ff9bbbc9507f6bec4",
+        "2ef7332d367c00cb1774",
+        "319a815ed1a53ea3a351",
+        "3622866ab8dc9db2bcb5",
+        "726ea27cd16c5889c473",
+        "77d997d6777d77115d03",
+        "bdf7cb0ee08571615f83",
+        "c45b2e5701fd77818951",
+        "c7fd3e807a1aba42b3cf"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "826243c3bec35632ecf5": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "090ff9bbbc9507f6bec4",
+        "2ef7332d367c00cb1774",
+        "319a815ed1a53ea3a351",
+        "3622866ab8dc9db2bcb5",
+        "726ea27cd16c5889c473",
+        "77d997d6777d77115d03",
+        "b1c49d1afa6be4754315",
+        "be7b6de413c564480e8a",
+        "c7fd3e807a1aba42b3cf"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.71",
+          "evidence_ids": [
+            "090ff9bbbc9507f6bec4",
+            "2ef7332d367c00cb1774",
+            "319a815ed1a53ea3a351",
+            "b1c49d1afa6be4754315",
+            "c7fd3e807a1aba42b3cf"
+          ],
+          "hostname": "mentoring-a674ff3caa-0.example",
+          "log_evidence_id": "c7fd3e807a1aba42b3cf",
+          "path": "/documents/mentoring/access",
+          "user_id": "participant_a674ff3caa"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "8305805c2e1365060562": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "090ff9bbbc9507f6bec4",
+        "2ef7332d367c00cb1774",
+        "319a815ed1a53ea3a351",
+        "3622866ab8dc9db2bcb5",
+        "726ea27cd16c5889c473",
+        "749d2c5e981001894646",
+        "77d997d6777d77115d03",
+        "b1c49d1afa6be4754315",
+        "be7b6de413c564480e8a"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "840450316db4d1d23ff6": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "169e41e4cedb27141859",
+        "1bb28652ecd7d9a89f91",
+        "1d173eea22df4c65ceb8",
+        "642120757f1be1ee898b",
+        "66113ad89999c7dd28e7",
+        "92bdcdd61e7bb4133452",
+        "cd3ec4999f0d0e8c3e28",
+        "dd84afc33ca753f19b3f",
+        "deaf05962c15461cf293"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.68",
+          "evidence_ids": [
+            "1d173eea22df4c65ceb8",
+            "642120757f1be1ee898b",
+            "66113ad89999c7dd28e7",
+            "92bdcdd61e7bb4133452",
+            "dd84afc33ca753f19b3f"
+          ],
+          "hostname": "parking-fafdcbd989-1.example",
+          "log_evidence_id": "1d173eea22df4c65ceb8",
+          "path": "/documents/parking/access",
+          "user_id": "participant_fafdcbd989"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "8652b93ab9fbb237ef28": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "36354f1cc34f10eeb74d",
+        "3d3cad6a7fbc73863a81",
+        "4372028b333d9d67175c",
+        "634bdef86b3fb92d361c",
+        "81330ef46f54f8f4ce95",
+        "86ad7c7d2143f099afdc",
+        "b01abc337a3a1a08923b",
+        "b9a28000120edb35521a",
+        "d1657496aeb9deaebf83",
+        "d9a3c9290623362a690c",
+        "e49c7e2d6cd2d25c37c4"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "8857819f1fd0c815fa0c": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "10b2a2ac05572df36de5",
+        "15647f9bcf9ac6041f63",
+        "1ea30b1e789eba40ec22",
+        "4aaf7fb6a67843089f51",
+        "5b46c081c87afaaa6b89",
+        "696bde183428257c3b14",
+        "77016d27e5dbb24a6cc2",
+        "85a2471364e2eaec85ad",
+        "fb75a01d6d79c4505853"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.85",
+          "evidence_ids": [
+            "1ea30b1e789eba40ec22",
+            "4aaf7fb6a67843089f51",
+            "5b46c081c87afaaa6b89",
+            "77016d27e5dbb24a6cc2",
+            "85a2471364e2eaec85ad"
+          ],
+          "hostname": "reception-67095e4b82-0.example",
+          "log_evidence_id": "5b46c081c87afaaa6b89",
+          "path": "/documents/reception/access",
+          "user_id": "participant_67095e4b82"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "8a689758643cf6792480": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "1339a6a35035f033ed8c",
+        "1a1337d0971c4f192019",
+        "37ccaaaf04e783c6eed4",
+        "5a79ead2592ff55a9841",
+        "6bf1d6aee7c3b9b70cad",
+        "735510477803b5ad55d0",
+        "95fa78b6e2464ca10c37",
+        "a1b79b489e5b957b4e6b",
+        "e813a016df45726d7451"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "8f69db5942a8a1fca890": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "06adc8e5b8e1511c00b7",
+        "5b3d86fc6c0b189eec19",
+        "755dfee9c12f2dbb6309",
+        "81512ca924fb1eb9ed5a",
+        "8c1a7f5db4f8120aa7b9",
+        "8ef927da9fbe7b6faf30",
+        "944487ead7b77ec06299",
+        "cc4bbebea9e858b05447",
+        "d3f3fa5855aa120e9588",
+        "d55b06945763e08f1217",
+        "f874ee658d47ef600cb2"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.95",
+          "evidence_ids": [
+            "755dfee9c12f2dbb6309",
+            "81512ca924fb1eb9ed5a",
+            "944487ead7b77ec06299",
+            "d55b06945763e08f1217",
+            "f874ee658d47ef600cb2"
+          ],
+          "hostname": "workshop-54e3ae8a83-0.example",
+          "log_evidence_id": "81512ca924fb1eb9ed5a",
+          "path": "/documents/workshop/access",
+          "user_id": "participant_54e3ae8a83"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "9239c565380936d93d85": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "063a3ffdca92883fae44",
+        "0cf744773b3c9ccf935a",
+        "3e2f1e322842911d7b5c",
+        "817c582333a198573c03",
+        "aa8978647bf16bb5c34a",
+        "b6b0ff8c75243519c60d",
+        "c3fd2692680cc4276a2a",
+        "c5751e97fe1064a08e25",
+        "e8b1076531118012bdcd"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.80",
+          "evidence_ids": [
+            "063a3ffdca92883fae44",
+            "0cf744773b3c9ccf935a",
+            "c3fd2692680cc4276a2a",
+            "c5751e97fe1064a08e25",
+            "e8b1076531118012bdcd"
+          ],
+          "hostname": "membership-1c4c493ecc-0.example",
+          "log_evidence_id": "c5751e97fe1064a08e25",
+          "path": "/documents/membership/access",
+          "user_id": "participant_1c4c493ecc"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "9342547916c90aa626ea": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "3522d95fa7e9cc915917",
+        "3eed6b834d7499b3ebe6",
+        "3fa7a0ce7e80cafee69e",
+        "53d7d497d97751f3bc85",
+        "96c9011eb5cbb123172d",
+        "bae017c6351274e80d75",
+        "d15578ec9d1121d86ce6",
+        "e1bc2eb6825ff47b88ac",
+        "ebc4433d731b9b7cc6d3"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "93560e4ee72e59fef7df": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "3fdbda9ee97ae4470f35",
+        "62ae563cc5425310e9e8",
+        "6f80813234a2865a3de4",
+        "c42812177eae9f44d2b5",
+        "c42c15455660867e28cc",
+        "d1d60380e86f7d45e729",
+        "dc161ff28f3f33ed094b",
+        "edbf0275cd5cf20afbf0",
+        "ff576cb83be9671411cb"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.83",
+          "evidence_ids": [
+            "3fdbda9ee97ae4470f35",
+            "62ae563cc5425310e9e8",
+            "6f80813234a2865a3de4",
+            "c42812177eae9f44d2b5",
+            "ff576cb83be9671411cb"
+          ],
+          "hostname": "maintenance-b10d696811-0.example",
+          "log_evidence_id": "6f80813234a2865a3de4",
+          "path": "/documents/maintenance/access",
+          "user_id": "participant_b10d696811"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "9419c54cf1503b059cbd": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "1339a6a35035f033ed8c",
+        "1a1337d0971c4f192019",
+        "5a79ead2592ff55a9841",
+        "6bf1d6aee7c3b9b70cad",
+        "735510477803b5ad55d0",
+        "7aa0f15bcb7e7c1b6458",
+        "911a002b2725a20d1558",
+        "a036581514d0a62947d0",
+        "a1b79b489e5b957b4e6b"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "986c0f9902b32daf32a6": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "236a95ec97973016b475",
+        "2721f48b95bf7ed8fb6b",
+        "3a71e6a53eedb5af7df4",
+        "3f551b6bb512323e8456",
+        "4ae3b71861f86d6ffa3e",
+        "58b7a8205ca205c05e78",
+        "89fcdc2171cf2dcd2776",
+        "8df3ba0ef42c892ac0c6",
+        "bcbeb71c358f98a14814",
+        "c759655c82af34862d1d",
+        "d3a9f6874b14f0bfb386"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "9b9108f1631bf59c66a4": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "10aef82098e3b9c47836",
+        "26b608261389d6ead7d0",
+        "4bb26395052dd7eb0016",
+        "6400747fedf488d044c8",
+        "659ca0581b5916e02382",
+        "6b7ae89949d57b204ae1",
+        "7dfc157b1fa55f5f9f23",
+        "97b09f0b6d16b3f44303",
+        "b1d8d80bb4d15e5a71ef"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.67",
+          "evidence_ids": [
+            "10aef82098e3b9c47836",
+            "26b608261389d6ead7d0",
+            "659ca0581b5916e02382",
+            "7dfc157b1fa55f5f9f23",
+            "b1d8d80bb4d15e5a71ef"
+          ],
+          "hostname": "library-d5b5ce4f22-1.example",
+          "log_evidence_id": "10aef82098e3b9c47836",
+          "path": "/documents/library/access",
+          "user_id": "participant_d5b5ce4f22"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "9bb2727a877101cfd191": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "3fdbda9ee97ae4470f35",
+        "502c6b35ffc3dd2465e6",
+        "62ae563cc5425310e9e8",
+        "6f80813234a2865a3de4",
+        "73039b652493a7c9ecfb",
+        "c42c15455660867e28cc",
+        "d1d60380e86f7d45e729",
+        "dc161ff28f3f33ed094b",
+        "ff576cb83be9671411cb"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "9cd46b1f75ef53588b4e": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "1339a6a35035f033ed8c",
+        "1a1337d0971c4f192019",
+        "37ccaaaf04e783c6eed4",
+        "5a79ead2592ff55a9841",
+        "6bf1d6aee7c3b9b70cad",
+        "735510477803b5ad55d0",
+        "7aa0f15bcb7e7c1b6458",
+        "a036581514d0a62947d0",
+        "a1b79b489e5b957b4e6b"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.86",
+          "evidence_ids": [
+            "1339a6a35035f033ed8c",
+            "1a1337d0971c4f192019",
+            "37ccaaaf04e783c6eed4",
+            "6bf1d6aee7c3b9b70cad",
+            "a036581514d0a62947d0"
+          ],
+          "hostname": "scheduling-ae32e4f846-0.example",
+          "log_evidence_id": "37ccaaaf04e783c6eed4",
+          "path": "/documents/scheduling/access",
+          "user_id": "participant_ae32e4f846"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "9d8b56b40bd51439ff9c": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "294fc11dab3a60d109ba",
+        "502c6b35ffc3dd2465e6",
+        "6f80813234a2865a3de4",
+        "73039b652493a7c9ecfb",
+        "9b2fde8b8a446da3cf29",
+        "aa22c660ee48e68a54b2",
+        "c471e03577c0d398434d",
+        "ec271a78f4c993ece11a",
+        "f69470b1a822b886e60e"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.83",
+          "evidence_ids": [
+            "6f80813234a2865a3de4",
+            "73039b652493a7c9ecfb",
+            "9b2fde8b8a446da3cf29",
+            "c471e03577c0d398434d",
+            "ec271a78f4c993ece11a"
+          ],
+          "hostname": "maintenance-b10d696811-1.example",
+          "log_evidence_id": "6f80813234a2865a3de4",
+          "path": "/documents/maintenance/access",
+          "user_id": "participant_b10d696811"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "a001b6f8be47ddab15a8": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "1516b161ab6ce4e674d2",
+        "3522d95fa7e9cc915917",
+        "3eed6b834d7499b3ebe6",
+        "3fa7a0ce7e80cafee69e",
+        "53d7d497d97751f3bc85",
+        "96c9011eb5cbb123172d",
+        "bae017c6351274e80d75",
+        "e1bc2eb6825ff47b88ac",
+        "ebc4433d731b9b7cc6d3"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.77",
+          "evidence_ids": [
+            "1516b161ab6ce4e674d2",
+            "3522d95fa7e9cc915917",
+            "53d7d497d97751f3bc85",
+            "bae017c6351274e80d75",
+            "e1bc2eb6825ff47b88ac"
+          ],
+          "hostname": "inventory-8409775ead-0.example",
+          "log_evidence_id": "1516b161ab6ce4e674d2",
+          "path": "/documents/inventory/access",
+          "user_id": "participant_8409775ead"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "a06251c1f8767756dfcb": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "105ac5d3df72c3fcaa3b",
+        "1a10d377112f55d5a63b",
+        "37ccaaaf04e783c6eed4",
+        "6e5cce76f0eeb62bd15a",
+        "95fa78b6e2464ca10c37",
+        "99e3562e810772efbf8e",
+        "aa5c0fd69025a9bc84af",
+        "e1cb41336895758a7fd2",
+        "e813a016df45726d7451"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.86",
+          "evidence_ids": [
+            "37ccaaaf04e783c6eed4",
+            "99e3562e810772efbf8e",
+            "aa5c0fd69025a9bc84af",
+            "e1cb41336895758a7fd2",
+            "e813a016df45726d7451"
+          ],
+          "hostname": "scheduling-ae32e4f846-1.example",
+          "log_evidence_id": "37ccaaaf04e783c6eed4",
+          "path": "/documents/scheduling/access",
+          "user_id": "participant_ae32e4f846"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "a0c6a7c2d262655a6e3d": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "1516b161ab6ce4e674d2",
+        "3522d95fa7e9cc915917",
+        "36bcc458f4b0d5f5bb92",
+        "3fa7a0ce7e80cafee69e",
+        "4bc2269df39e0c6e60bc",
+        "4e63e8c28c4b636551f1",
+        "97bcd9dd9ee3e308902d",
+        "a1f67df071f01421ef1d",
+        "b155dcdbaaa71d7d4c9a"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "a176e21235e0296e2092": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "46a89b035b4646dca5be",
+        "6b80ee40cc5811bc7840",
+        "9410c488521bcc0cb6d4",
+        "9a80cb033b71325a3c9a",
+        "be5f783f1f4cfde51b67",
+        "cb3f9b4a3f39da9f24f6",
+        "d6d10c05eee8e17d31e4",
+        "d835af4ca274112e8914",
+        "f567a2e3dcbe994344e5"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "a21442683023acccf028": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "0457e3df7780cd16af05",
+        "05dc509e0d90220dfa97",
+        "2adf079ad6978baac5b7",
+        "2f8482909b48894ad169",
+        "611d903271ca10d277cd",
+        "671bc398944a378285a5",
+        "7481ccdf03eeae4498fe",
+        "7a52db02c1bc8531b2cf",
+        "80ac1916ea79db52f613",
+        "89f9a4c1c831d01a984d",
+        "bd8040bac60df0c68943"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "a257bbb060cd0d09a09a": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "03f03dc1c1213d86c3d0",
+        "5e23bee9d79ca00d1352",
+        "6b80ee40cc5811bc7840",
+        "6f12eb5eef7edc4fe12e",
+        "9410c488521bcc0cb6d4",
+        "be5f783f1f4cfde51b67",
+        "cb3f9b4a3f39da9f24f6",
+        "d6d10c05eee8e17d31e4",
+        "d835af4ca274112e8914"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "a2e810e9b8e7e9f9cc53": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "1551c64eb43124fd6428",
+        "29202f1197762135b65b",
+        "2d69732954182e13f4f3",
+        "3f4be8f834f571ba083a",
+        "76c2b956640689f48769",
+        "78a0291598e32af1a5cf",
+        "8357d6c64d19f77fbdc3",
+        "c23a91c4804190f513ce",
+        "eb2bfea9875f8de23412"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "a55169e601d4ef7ff05d": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "415c971f8a2816dbce9b",
+        "4b87dd39d2de14fd0195",
+        "4cb17c96a35252e69e7a",
+        "755dfee9c12f2dbb6309",
+        "7fc09486c16d17be2d88",
+        "8c1a7f5db4f8120aa7b9",
+        "bbdf09644a70085940f8",
+        "d1f50ed68694fb2921a4",
+        "de2869b44fcc6ec465e0",
+        "e38f7a2bbd4878185e64",
+        "f4dfb6f3f851d6a05913"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.94",
+          "evidence_ids": [
+            "4b87dd39d2de14fd0195",
+            "4cb17c96a35252e69e7a",
+            "8c1a7f5db4f8120aa7b9",
+            "d1f50ed68694fb2921a4",
+            "f4dfb6f3f851d6a05913"
+          ],
+          "hostname": "workshop-54e3ae8a83-1.example",
+          "log_evidence_id": "4b87dd39d2de14fd0195",
+          "path": "/documents/workshop/access",
+          "user_id": "participant_54e3ae8a83"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "a70adaf94aed6dcf9423": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "03f03dc1c1213d86c3d0",
+        "6b80ee40cc5811bc7840",
+        "6f12eb5eef7edc4fe12e",
+        "9410c488521bcc0cb6d4",
+        "be5f783f1f4cfde51b67",
+        "cb3f9b4a3f39da9f24f6",
+        "d6d10c05eee8e17d31e4",
+        "d835af4ca274112e8914",
+        "f567a2e3dcbe994344e5"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.65",
+          "evidence_ids": [
+            "03f03dc1c1213d86c3d0",
+            "6b80ee40cc5811bc7840",
+            "be5f783f1f4cfde51b67",
+            "d835af4ca274112e8914",
+            "f567a2e3dcbe994344e5"
+          ],
+          "hostname": "facilities-dfad1ea790-0.example",
+          "log_evidence_id": "f567a2e3dcbe994344e5",
+          "path": "/documents/facilities/access",
+          "user_id": "participant_dfad1ea790"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "aa8e6bddf73241de111b": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "724aafbec72f50c40fca",
+        "78a42e60cd268dd47a53",
+        "83a5a0045b62d4466187",
+        "8ba67c0a2c34d10b34b4",
+        "989f77af42784182f753",
+        "9c38c3cdd91d00484e94",
+        "b8fc5bcb653b91f8f327",
+        "d1b3f25b1897ab26a28d",
+        "fecc9aa3b46c001add83"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "ab48c803adb683021f9c": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "2e6e869864d9e63f3ad5",
+        "5c5edb952d23c73c5960",
+        "74f5aedfe3af5fdcbcbc",
+        "78a0291598e32af1a5cf",
+        "82093d2b94e87297b197",
+        "a46200f05380aac82ac6",
+        "caca65debe91086a1e53",
+        "d3132b3dfbadfd650094",
+        "fd5fcd17a1512584cd5f"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "af997da924504ebb3ebb": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "1549fada5ae6556e54c1",
+        "2683b0f0929d8464b926",
+        "42b0a0728d91a1683fda",
+        "5ec2d27573c5366b5e43",
+        "7a92ce10b91cc84b82bf",
+        "bac1ee8724ae0cf1a7a3",
+        "cd0e006bb57531343ff1",
+        "ce87e79873ef838cf9c2",
+        "f0a1f140a5bd63242cba",
+        "f57393dd5da436d84f61",
+        "f7614890f4e5b7b1bdfa"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.90",
+          "evidence_ids": [
+            "42b0a0728d91a1683fda",
+            "7a92ce10b91cc84b82bf",
+            "bac1ee8724ae0cf1a7a3",
+            "f0a1f140a5bd63242cba",
+            "f57393dd5da436d84f61"
+          ],
+          "hostname": "outreach-6d59f64464-0.example",
+          "log_evidence_id": "7a92ce10b91cc84b82bf",
+          "path": "/documents/outreach/access",
+          "user_id": "participant_6d59f64464"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "b0065d2fc8738a7816ba": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "280bbd56633d0bab3750",
+        "29202f1197762135b65b",
+        "2d69732954182e13f4f3",
+        "3f4be8f834f571ba083a",
+        "5c5edb952d23c73c5960",
+        "76c2b956640689f48769",
+        "8357d6c64d19f77fbdc3",
+        "a46200f05380aac82ac6",
+        "c23a91c4804190f513ce"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "b253ad0f600a390a22f6": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "03f03dc1c1213d86c3d0",
+        "5e23bee9d79ca00d1352",
+        "6b95df57991481652757",
+        "6f12eb5eef7edc4fe12e",
+        "713b6ce87885fd17797a",
+        "957676bf3835623cc2c1",
+        "b36a0f2d1c6a06bb1243",
+        "d8a8d8d09c249b3998e1",
+        "e046875619a569d98b74"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.64",
+          "evidence_ids": [
+            "5e23bee9d79ca00d1352",
+            "6b95df57991481652757",
+            "6f12eb5eef7edc4fe12e",
+            "957676bf3835623cc2c1",
+            "b36a0f2d1c6a06bb1243"
+          ],
+          "hostname": "facilities-dfad1ea790-1.example",
+          "log_evidence_id": "5e23bee9d79ca00d1352",
+          "path": "/documents/facilities/access",
+          "user_id": "participant_dfad1ea790"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "b2bf395c13da6176f308": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "063a3ffdca92883fae44",
+        "09277cd7e4b86e7c971c",
+        "25a3f2b61fe65b941f12",
+        "32fa3266f0e3f1996f16",
+        "43fda730ac18fd126ff0",
+        "4d91cd42113c07210f5f",
+        "aa8978647bf16bb5c34a",
+        "c748e8317cb201c42efe",
+        "d02a0e18dae2f7b4d24d"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.81",
+          "evidence_ids": [
+            "09277cd7e4b86e7c971c",
+            "25a3f2b61fe65b941f12",
+            "32fa3266f0e3f1996f16",
+            "aa8978647bf16bb5c34a",
+            "c748e8317cb201c42efe"
+          ],
+          "hostname": "membership-1c4c493ecc-1.example",
+          "log_evidence_id": "09277cd7e4b86e7c971c",
+          "path": "/documents/membership/access",
+          "user_id": "participant_1c4c493ecc"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "b2d8e63ccc20acb04567": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "04cbce0fc5941e34b022",
+        "1d173eea22df4c65ceb8",
+        "2832571cff477ce71617",
+        "32fb477b0ec3ed80b506",
+        "3d01b899d87854ed0964",
+        "761778fc477174319fdd",
+        "92bdcdd61e7bb4133452",
+        "db604e6ec7762721ddf6",
+        "deaf05962c15461cf293"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "b4123b42cfd681e5e281": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "0fd49e9a4fe896ed2088",
+        "13f9a6f4fcccb46a8597",
+        "5dc2c1639f757eba76ec",
+        "8e7a1751948fae9ccacf",
+        "ac880b8eeef57a22733a",
+        "cc65b1b2ea2ea75c5c7c",
+        "d96109d8fe3fb4562754",
+        "ee3706bc85b23ef131ef",
+        "f5cc5c69938d9299d56d"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "b4302eedf1625a42cefb": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "03ac9f40b4cbe7a12fb3",
+        "1521d87d282e8086e644",
+        "627c93378aeb8be98410",
+        "68f1d676ab0c47f47e23",
+        "9bc47afbecc4cece778d",
+        "b01abc337a3a1a08923b",
+        "b9a28000120edb35521a",
+        "c4e08aa0feecade289c8",
+        "dfd3c69abf9ed3d661fc",
+        "e49c7e2d6cd2d25c37c4",
+        "eb39a7f50ac80e1b8a3e"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.99",
+          "evidence_ids": [
+            "03ac9f40b4cbe7a12fb3",
+            "9bc47afbecc4cece778d",
+            "b01abc337a3a1a08923b",
+            "b9a28000120edb35521a",
+            "eb39a7f50ac80e1b8a3e"
+          ],
+          "hostname": "donations-f5337bb8bf-1.example",
+          "log_evidence_id": "b01abc337a3a1a08923b",
+          "path": "/documents/donations/access",
+          "user_id": "participant_f5337bb8bf"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "b52059af0ba812ce0953": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "089d99b4ddc5e8e02d6a",
+        "0d99357a2fa10a8d223f",
+        "572d95a25841f10b070a",
+        "6024817992baf859ef80",
+        "808716cc47c19deda8fe",
+        "b1c49d1afa6be4754315",
+        "baa75c2d2c95eb0233be",
+        "be7b6de413c564480e8a",
+        "c7fd3e807a1aba42b3cf"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "b5ced33144442d0664c6": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "090ff9bbbc9507f6bec4",
+        "2ef7332d367c00cb1774",
+        "319a815ed1a53ea3a351",
+        "3622866ab8dc9db2bcb5",
+        "726ea27cd16c5889c473",
+        "749d2c5e981001894646",
+        "77d997d6777d77115d03",
+        "bdf7cb0ee08571615f83",
+        "c45b2e5701fd77818951"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.70",
+          "evidence_ids": [
+            "090ff9bbbc9507f6bec4",
+            "2ef7332d367c00cb1774",
+            "319a815ed1a53ea3a351",
+            "749d2c5e981001894646",
+            "c45b2e5701fd77818951"
+          ],
+          "hostname": "mentoring-a674ff3caa-0.example",
+          "log_evidence_id": "749d2c5e981001894646",
+          "path": "/documents/mentoring/access",
+          "user_id": "participant_a674ff3caa"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "ba7cc35de970a8b47ec6": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "105ac5d3df72c3fcaa3b",
+        "1a10d377112f55d5a63b",
+        "6e5cce76f0eeb62bd15a",
+        "7aa0f15bcb7e7c1b6458",
+        "911a002b2725a20d1558",
+        "99e3562e810772efbf8e",
+        "a036581514d0a62947d0",
+        "aa5c0fd69025a9bc84af",
+        "e1cb41336895758a7fd2"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.87",
+          "evidence_ids": [
+            "7aa0f15bcb7e7c1b6458",
+            "911a002b2725a20d1558",
+            "99e3562e810772efbf8e",
+            "aa5c0fd69025a9bc84af",
+            "e1cb41336895758a7fd2"
+          ],
+          "hostname": "scheduling-ae32e4f846-1.example",
+          "log_evidence_id": "911a002b2725a20d1558",
+          "path": "/documents/scheduling/access",
+          "user_id": "participant_ae32e4f846"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "bb8c109f71c7adda7af8": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "1339a6a35035f033ed8c",
+        "1a1337d0971c4f192019",
+        "5a79ead2592ff55a9841",
+        "6bf1d6aee7c3b9b70cad",
+        "735510477803b5ad55d0",
+        "911a002b2725a20d1558",
+        "95fa78b6e2464ca10c37",
+        "a1b79b489e5b957b4e6b",
+        "e813a016df45726d7451"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.87",
+          "evidence_ids": [
+            "1339a6a35035f033ed8c",
+            "1a1337d0971c4f192019",
+            "6bf1d6aee7c3b9b70cad",
+            "911a002b2725a20d1558",
+            "95fa78b6e2464ca10c37"
+          ],
+          "hostname": "scheduling-ae32e4f846-0.example",
+          "log_evidence_id": "911a002b2725a20d1558",
+          "path": "/documents/scheduling/access",
+          "user_id": "participant_ae32e4f846"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "bed5e470018e93961cff": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "26b608261389d6ead7d0",
+        "3905b76db183289aafa8",
+        "4bb26395052dd7eb0016",
+        "6400747fedf488d044c8",
+        "659ca0581b5916e02382",
+        "6b7ae89949d57b204ae1",
+        "7dfc157b1fa55f5f9f23",
+        "97b09f0b6d16b3f44303",
+        "b1d8d80bb4d15e5a71ef"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "c01af82bb255828472ee": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "1551c64eb43124fd6428",
+        "280bbd56633d0bab3750",
+        "29202f1197762135b65b",
+        "2d69732954182e13f4f3",
+        "3f4be8f834f571ba083a",
+        "76c2b956640689f48769",
+        "8357d6c64d19f77fbdc3",
+        "c23a91c4804190f513ce",
+        "eb2bfea9875f8de23412"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.72",
+          "evidence_ids": [
+            "1551c64eb43124fd6428",
+            "280bbd56633d0bab3750",
+            "2d69732954182e13f4f3",
+            "3f4be8f834f571ba083a",
+            "76c2b956640689f48769"
+          ],
+          "hostname": "wellness-e168d8626d-0.example",
+          "log_evidence_id": "280bbd56633d0bab3750",
+          "path": "/documents/wellness/access",
+          "user_id": "participant_e168d8626d"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "c1714ce0f1d7c7180650": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "09277cd7e4b86e7c971c",
+        "25a3f2b61fe65b941f12",
+        "32fa3266f0e3f1996f16",
+        "43fda730ac18fd126ff0",
+        "4d91cd42113c07210f5f",
+        "83c98c856adb67be1be9",
+        "923a5637c7a51338fb8e",
+        "c748e8317cb201c42efe",
+        "d02a0e18dae2f7b4d24d"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "c20b8dd98dce7398cda9": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "169e41e4cedb27141859",
+        "1bb28652ecd7d9a89f91",
+        "36ab790dddc7e3517e1a",
+        "642120757f1be1ee898b",
+        "66113ad89999c7dd28e7",
+        "9108c9275c2a9003e5f8",
+        "cd3ec4999f0d0e8c3e28",
+        "dd84afc33ca753f19b3f",
+        "f81c7b5a13472268bbd0"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.69",
+          "evidence_ids": [
+            "642120757f1be1ee898b",
+            "66113ad89999c7dd28e7",
+            "9108c9275c2a9003e5f8",
+            "dd84afc33ca753f19b3f",
+            "f81c7b5a13472268bbd0"
+          ],
+          "hostname": "parking-fafdcbd989-1.example",
+          "log_evidence_id": "9108c9275c2a9003e5f8",
+          "path": "/documents/parking/access",
+          "user_id": "participant_fafdcbd989"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "c79f44d73aa13bf1b37a": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "04de59a2baf37d6874a6",
+        "32ed8bfecc86c1f2b5aa",
+        "37440c7e04d1eb68061c",
+        "462b90866b1738f9bcc4",
+        "56ed40ff0dbc6a1746ab",
+        "8f380a5004975868eee7",
+        "9e0beb9a70c1712bbda4",
+        "a4d290133903cd6afd36",
+        "eb9513acbca7015c8ee0",
+        "f23f51e1cf17a099c822",
+        "fe0ec783544f198cc08c"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "cab8d10d507282b6430b": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "057c624e6b779333cadb",
+        "1ad6eb80c48c856ead2a",
+        "742867bdd08220cebed2",
+        "937e5a0d16e516dab18d",
+        "9b911939c9241c1e1ce5",
+        "bbb30a3d17017d4c25d0",
+        "dc4020f91983bca69808",
+        "e11e56123544ac5da213",
+        "ee3cea488e2528ed339d"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "cc331bd68c054e66e8f7": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "0ca60e0c3e7caf1d2bb7",
+        "2aa7601d6f19d49e4b92",
+        "385d75eefaf8809497bc",
+        "4841dec94090b536e977",
+        "4ff31e24a2ea6836b389",
+        "9b911939c9241c1e1ce5",
+        "bbb30a3d17017d4c25d0",
+        "bccfffebdc427c30908a",
+        "e0f88acd5289854b30e5"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "cf9cb06f946f3b716bf9": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "0fd49e9a4fe896ed2088",
+        "10b2a2ac05572df36de5",
+        "13f9a6f4fcccb46a8597",
+        "1ea30b1e789eba40ec22",
+        "ac880b8eeef57a22733a",
+        "cc65b1b2ea2ea75c5c7c",
+        "d96109d8fe3fb4562754",
+        "ee3706bc85b23ef131ef",
+        "f5cc5c69938d9299d56d"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.84",
+          "evidence_ids": [
+            "10b2a2ac05572df36de5",
+            "13f9a6f4fcccb46a8597",
+            "ac880b8eeef57a22733a",
+            "cc65b1b2ea2ea75c5c7c",
+            "f5cc5c69938d9299d56d"
+          ],
+          "hostname": "reception-67095e4b82-1.example",
+          "log_evidence_id": "f5cc5c69938d9299d56d",
+          "path": "/documents/reception/access",
+          "user_id": "participant_67095e4b82"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "dace6f65448d48b3ab1a": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "063a3ffdca92883fae44",
+        "09277cd7e4b86e7c971c",
+        "0cf744773b3c9ccf935a",
+        "3e2f1e322842911d7b5c",
+        "817c582333a198573c03",
+        "aa8978647bf16bb5c34a",
+        "b6b0ff8c75243519c60d",
+        "c3fd2692680cc4276a2a",
+        "e8b1076531118012bdcd"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "dbde16d991274d8c6862": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "29fde0d9629518a51b36",
+        "6471723a1914cc9b482c",
+        "8bc6a9870504661f2890",
+        "8ef84ac65db402919c01",
+        "90bf716c3d928e14570f",
+        "b58b5b5245189baac06a",
+        "c17e6ea4472585c2f0a8",
+        "c799c143ae2712c7931e",
+        "e191bc7af0c678e619ab",
+        "e4a98f11a8b3df834c23",
+        "fa0250dfb6aaefa1d799"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "dc673a374a20711fe10e": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "2721f48b95bf7ed8fb6b",
+        "3a71e6a53eedb5af7df4",
+        "3f551b6bb512323e8456",
+        "4ae3b71861f86d6ffa3e",
+        "58b7a8205ca205c05e78",
+        "6a57931c8d0e519d193c",
+        "8df3ba0ef42c892ac0c6",
+        "bcbeb71c358f98a14814",
+        "c759655c82af34862d1d",
+        "ca44e6f98abc24f7d35b",
+        "d3a9f6874b14f0bfb386"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.92",
+          "evidence_ids": [
+            "2721f48b95bf7ed8fb6b",
+            "3f551b6bb512323e8456",
+            "6a57931c8d0e519d193c",
+            "bcbeb71c358f98a14814",
+            "c759655c82af34862d1d"
+          ],
+          "hostname": "visitors-d2a0d6bea9-0.example",
+          "log_evidence_id": "bcbeb71c358f98a14814",
+          "path": "/documents/visitors/access",
+          "user_id": "participant_d2a0d6bea9"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "dd1507fda9b1ddb37cec": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "0fd49e9a4fe896ed2088",
+        "13f9a6f4fcccb46a8597",
+        "5b46c081c87afaaa6b89",
+        "5dc2c1639f757eba76ec",
+        "8e7a1751948fae9ccacf",
+        "ac880b8eeef57a22733a",
+        "cc65b1b2ea2ea75c5c7c",
+        "d96109d8fe3fb4562754",
+        "ee3706bc85b23ef131ef"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.85",
+          "evidence_ids": [
+            "13f9a6f4fcccb46a8597",
+            "5b46c081c87afaaa6b89",
+            "5dc2c1639f757eba76ec",
+            "ac880b8eeef57a22733a",
+            "cc65b1b2ea2ea75c5c7c"
+          ],
+          "hostname": "reception-67095e4b82-1.example",
+          "log_evidence_id": "5b46c081c87afaaa6b89",
+          "path": "/documents/reception/access",
+          "user_id": "participant_67095e4b82"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "ddf501d6f2ccbc85f1ad": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "79f9ca8c828bf08bf3fa",
+        "83a5a0045b62d4466187",
+        "8ba67c0a2c34d10b34b4",
+        "989f77af42784182f753",
+        "9c38c3cdd91d00484e94",
+        "b8fc5bcb653b91f8f327",
+        "d1b3f25b1897ab26a28d",
+        "e8f5f646f8c4f57295c4",
+        "fecc9aa3b46c001add83"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.79",
+          "evidence_ids": [
+            "79f9ca8c828bf08bf3fa",
+            "8ba67c0a2c34d10b34b4",
+            "989f77af42784182f753",
+            "9c38c3cdd91d00484e94",
+            "fecc9aa3b46c001add83"
+          ],
+          "hostname": "laboratory-c9bdb41c12-1.example",
+          "log_evidence_id": "9c38c3cdd91d00484e94",
+          "path": "/documents/laboratory/access",
+          "user_id": "participant_c9bdb41c12"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "e05649f5ebfba28ad750": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "169e41e4cedb27141859",
+        "1bb28652ecd7d9a89f91",
+        "642120757f1be1ee898b",
+        "66113ad89999c7dd28e7",
+        "9108c9275c2a9003e5f8",
+        "92bdcdd61e7bb4133452",
+        "cd3ec4999f0d0e8c3e28",
+        "dd84afc33ca753f19b3f",
+        "deaf05962c15461cf293"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "e13ceb590c60dd5e6b13": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "03f03dc1c1213d86c3d0",
+        "6b95df57991481652757",
+        "6f12eb5eef7edc4fe12e",
+        "713b6ce87885fd17797a",
+        "957676bf3835623cc2c1",
+        "b36a0f2d1c6a06bb1243",
+        "d8a8d8d09c249b3998e1",
+        "e046875619a569d98b74",
+        "f567a2e3dcbe994344e5"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "e1d42ff4746a6b04699f": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "15647f9bcf9ac6041f63",
+        "4aaf7fb6a67843089f51",
+        "5dc2c1639f757eba76ec",
+        "696bde183428257c3b14",
+        "77016d27e5dbb24a6cc2",
+        "85a2471364e2eaec85ad",
+        "8e7a1751948fae9ccacf",
+        "f5cc5c69938d9299d56d",
+        "fb75a01d6d79c4505853"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.84",
+          "evidence_ids": [
+            "4aaf7fb6a67843089f51",
+            "77016d27e5dbb24a6cc2",
+            "85a2471364e2eaec85ad",
+            "8e7a1751948fae9ccacf",
+            "f5cc5c69938d9299d56d"
+          ],
+          "hostname": "reception-67095e4b82-0.example",
+          "log_evidence_id": "f5cc5c69938d9299d56d",
+          "path": "/documents/reception/access",
+          "user_id": "participant_67095e4b82"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "e246d664ee590051fb3e": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "3eed6b834d7499b3ebe6",
+        "53d7d497d97751f3bc85",
+        "5643609ccaf14dcd837a",
+        "7d3c29c2e111f5ff6801",
+        "96c9011eb5cbb123172d",
+        "bae017c6351274e80d75",
+        "d15578ec9d1121d86ce6",
+        "e1bc2eb6825ff47b88ac",
+        "ebc4433d731b9b7cc6d3"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.76",
+          "evidence_ids": [
+            "53d7d497d97751f3bc85",
+            "5643609ccaf14dcd837a",
+            "bae017c6351274e80d75",
+            "d15578ec9d1121d86ce6",
+            "e1bc2eb6825ff47b88ac"
+          ],
+          "hostname": "inventory-8409775ead-0.example",
+          "log_evidence_id": "d15578ec9d1121d86ce6",
+          "path": "/documents/inventory/access",
+          "user_id": "participant_8409775ead"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "e317760278a6aea6e940": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "09277cd7e4b86e7c971c",
+        "0cf744773b3c9ccf935a",
+        "3e2f1e322842911d7b5c",
+        "817c582333a198573c03",
+        "83c98c856adb67be1be9",
+        "923a5637c7a51338fb8e",
+        "b6b0ff8c75243519c60d",
+        "c3fd2692680cc4276a2a",
+        "e8b1076531118012bdcd"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.81",
+          "evidence_ids": [
+            "09277cd7e4b86e7c971c",
+            "0cf744773b3c9ccf935a",
+            "923a5637c7a51338fb8e",
+            "c3fd2692680cc4276a2a",
+            "e8b1076531118012bdcd"
+          ],
+          "hostname": "membership-1c4c493ecc-0.example",
+          "log_evidence_id": "09277cd7e4b86e7c971c",
+          "path": "/documents/membership/access",
+          "user_id": "participant_1c4c493ecc"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "e4350f4426f2a2179d05": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "092604a0ddf2d7cbc3db",
+        "3979a1fc001dbf8c7bc9",
+        "724aafbec72f50c40fca",
+        "7801cd22a389cdd61483",
+        "78a42e60cd268dd47a53",
+        "83e9734ca578af6e241b",
+        "a023e5739fa4ce65a0d6",
+        "b44cf29f945602721ad2",
+        "ebd948af4d3bd83b1053"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "e461579341ade0375cf5": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "0ca60e0c3e7caf1d2bb7",
+        "2aa7601d6f19d49e4b92",
+        "3bf889b1c8c015f86fa6",
+        "4841dec94090b536e977",
+        "4ff31e24a2ea6836b389",
+        "bccfffebdc427c30908a",
+        "c813511eeb9b1f9554b9",
+        "e0f88acd5289854b30e5",
+        "ee3cea488e2528ed339d"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "e60adb8065252a142e94": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "03ac9f40b4cbe7a12fb3",
+        "1521d87d282e8086e644",
+        "627c93378aeb8be98410",
+        "68f1d676ab0c47f47e23",
+        "761465ffaa1c78c72a70",
+        "9bc47afbecc4cece778d",
+        "ad6f98d69711985c00d2",
+        "c4e08aa0feecade289c8",
+        "dfd3c69abf9ed3d661fc",
+        "eb39a7f50ac80e1b8a3e",
+        "fe28b75747e879b611a0"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.98",
+          "evidence_ids": [
+            "03ac9f40b4cbe7a12fb3",
+            "761465ffaa1c78c72a70",
+            "9bc47afbecc4cece778d",
+            "eb39a7f50ac80e1b8a3e",
+            "fe28b75747e879b611a0"
+          ],
+          "hostname": "donations-f5337bb8bf-1.example",
+          "log_evidence_id": "761465ffaa1c78c72a70",
+          "path": "/documents/donations/access",
+          "user_id": "participant_f5337bb8bf"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "e753cfd4b44090440d55": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "092604a0ddf2d7cbc3db",
+        "3979a1fc001dbf8c7bc9",
+        "724aafbec72f50c40fca",
+        "78a42e60cd268dd47a53",
+        "83e9734ca578af6e241b",
+        "9c38c3cdd91d00484e94",
+        "a023e5739fa4ce65a0d6",
+        "b44cf29f945602721ad2",
+        "ebd948af4d3bd83b1053"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.79",
+          "evidence_ids": [
+            "092604a0ddf2d7cbc3db",
+            "724aafbec72f50c40fca",
+            "9c38c3cdd91d00484e94",
+            "a023e5739fa4ce65a0d6",
+            "ebd948af4d3bd83b1053"
+          ],
+          "hostname": "laboratory-c9bdb41c12-0.example",
+          "log_evidence_id": "9c38c3cdd91d00484e94",
+          "path": "/documents/laboratory/access",
+          "user_id": "participant_c9bdb41c12"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "edeb4af7666e3e8bdb0b": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "10aef82098e3b9c47836",
+        "3642d544f3a2afe277f0",
+        "4bb26395052dd7eb0016",
+        "659ca0581b5916e02382",
+        "6b7ae89949d57b204ae1",
+        "75117b41ba3b5ddade2e",
+        "7dfc157b1fa55f5f9f23",
+        "97b09f0b6d16b3f44303",
+        "b1d8d80bb4d15e5a71ef"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "f04bae89ce8a05958fd6": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "1549fada5ae6556e54c1",
+        "42b0a0728d91a1683fda",
+        "5ec2d27573c5366b5e43",
+        "7a92ce10b91cc84b82bf",
+        "9e0beb9a70c1712bbda4",
+        "bac1ee8724ae0cf1a7a3",
+        "cd0e006bb57531343ff1",
+        "ce87e79873ef838cf9c2",
+        "f0a1f140a5bd63242cba",
+        "f23f51e1cf17a099c822",
+        "f7614890f4e5b7b1bdfa"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "f2cf1d03c8176392d911": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "280bbd56633d0bab3750",
+        "2e6e869864d9e63f3ad5",
+        "5c5edb952d23c73c5960",
+        "74f5aedfe3af5fdcbcbc",
+        "82093d2b94e87297b197",
+        "a46200f05380aac82ac6",
+        "caca65debe91086a1e53",
+        "d3132b3dfbadfd650094",
+        "fd5fcd17a1512584cd5f"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.72",
+          "evidence_ids": [
+            "280bbd56633d0bab3750",
+            "2e6e869864d9e63f3ad5",
+            "5c5edb952d23c73c5960",
+            "caca65debe91086a1e53",
+            "d3132b3dfbadfd650094"
+          ],
+          "hostname": "wellness-e168d8626d-1.example",
+          "log_evidence_id": "280bbd56633d0bab3750",
+          "path": "/documents/wellness/access",
+          "user_id": "participant_e168d8626d"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "f4d528adde83130159d4": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "24bddde28a9edc5f758c",
+        "2ee1fdd5af9a5c8f5300",
+        "3653edc39d2fc138de6e",
+        "457292d4d68e853e6528",
+        "468a9d3d6276a56e1004",
+        "5a4fcacf851304f2a27e",
+        "6471723a1914cc9b482c",
+        "8ffbbab09e6f4ef47778",
+        "a33250e9b39e807df195",
+        "aa190888d98ae4211e55",
+        "f87e668f9541f5f9beda"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "f790029d014779e4bf2b": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "236a95ec97973016b475",
+        "5416b10d36df38530728",
+        "5b8f6b9a43f68c393e65",
+        "801f88555dc8c089e55b",
+        "89fcdc2171cf2dcd2776",
+        "bcbeb71c358f98a14814",
+        "c19495ab55c53ba85202",
+        "db1295303779bd5c2f9c",
+        "e7e54862a3fdb47e33f1",
+        "ea034186c2fdff220235",
+        "f158bf82a404b1fdbe7c"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.92",
+          "evidence_ids": [
+            "5b8f6b9a43f68c393e65",
+            "89fcdc2171cf2dcd2776",
+            "bcbeb71c358f98a14814",
+            "c19495ab55c53ba85202",
+            "ea034186c2fdff220235"
+          ],
+          "hostname": "visitors-d2a0d6bea9-1.example",
+          "log_evidence_id": "bcbeb71c358f98a14814",
+          "path": "/documents/visitors/access",
+          "user_id": "participant_d2a0d6bea9"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "f829f2d0cf574770bce8": {
+      "answerability": "answerable",
+      "association_target": "supported_positive",
+      "available_evidence_ids": [
+        "04cbce0fc5941e34b022",
+        "2832571cff477ce71617",
+        "32fb477b0ec3ed80b506",
+        "3d01b899d87854ed0964",
+        "761778fc477174319fdd",
+        "9108c9275c2a9003e5f8",
+        "92bdcdd61e7bb4133452",
+        "db604e6ec7762721ddf6",
+        "deaf05962c15461cf293"
+      ],
+      "links": [
+        {
+          "destination_ip": "198.51.100.69",
+          "evidence_ids": [
+            "3d01b899d87854ed0964",
+            "761778fc477174319fdd",
+            "9108c9275c2a9003e5f8",
+            "db604e6ec7762721ddf6",
+            "deaf05962c15461cf293"
+          ],
+          "hostname": "parking-fafdcbd989-0.example",
+          "log_evidence_id": "9108c9275c2a9003e5f8",
+          "path": "/documents/parking/access",
+          "user_id": "participant_fafdcbd989"
+        }
+      ],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "fc6d19cefd48099df65a": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "5416b10d36df38530728",
+        "5b8f6b9a43f68c393e65",
+        "6a57931c8d0e519d193c",
+        "801f88555dc8c089e55b",
+        "bcbeb71c358f98a14814",
+        "c19495ab55c53ba85202",
+        "ca44e6f98abc24f7d35b",
+        "db1295303779bd5c2f9c",
+        "e7e54862a3fdb47e33f1",
+        "ea034186c2fdff220235",
+        "f158bf82a404b1fdbe7c"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "fc9159a6b026587a3fe6": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "089d99b4ddc5e8e02d6a",
+        "0d99357a2fa10a8d223f",
+        "572d95a25841f10b070a",
+        "6024817992baf859ef80",
+        "749d2c5e981001894646",
+        "808716cc47c19deda8fe",
+        "baa75c2d2c95eb0233be",
+        "bdf7cb0ee08571615f83",
+        "c45b2e5701fd77818951"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    },
+    "fcc9223fb7ed60803d6f": {
+      "answerability": "answerable",
+      "association_target": "supported_negative",
+      "available_evidence_ids": [
+        "10a18d75d28aa3ffee9d",
+        "1e181379702d464c7881",
+        "3642d544f3a2afe277f0",
+        "3905b76db183289aafa8",
+        "75117b41ba3b5ddade2e",
+        "96bc27e4414926e603ef",
+        "a1071b83d60f52d7fe26",
+        "a21ce501bceead5b857d",
+        "c2413a4747ea4aaaf5b7"
+      ],
+      "links": [],
+      "negative_scope": "No supported event interaction under this synthetic policy; not proof of unrelated campaigns."
+    }
+  },
+  "dataset_sha256": "0540aad7bea529b0df12251170650d69ec41b6dfff2dac3cd2c2ec57fac80d94",
+  "scope": "Exact source-bound event associations, including endpoint-port and every alias/translation support record. Ports are identified by the exact log event ID; no host-safety/causation or expert-validity claim.",
+  "version": "interaction_truth_v3_native_identity"
+}

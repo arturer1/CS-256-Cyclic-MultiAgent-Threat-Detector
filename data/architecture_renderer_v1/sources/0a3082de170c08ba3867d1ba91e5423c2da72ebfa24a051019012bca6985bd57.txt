@@ -1,0 +1,20 @@
+[
+  {
+    "address": "198.51.100.75",
+    "binding_valid_from": "2026-10-30T09:55:00Z",
+    "binding_valid_until": "2026-10-30T12:00:00Z",
+    "dns_name": "seminar-1a5be0b316-1.example",
+    "https_endpoint": "https://seminar-1a5be0b316-1.example",
+    "record_type": "address_binding",
+    "timestamp": "2026-10-30T09:59:00Z"
+  },
+  {
+    "address": "198.51.100.74",
+    "binding_valid_from": "2026-10-30T09:55:00Z",
+    "binding_valid_until": "2026-10-30T12:00:00Z",
+    "dns_name": "seminar-1a5be0b316-0.example",
+    "https_endpoint": "https://seminar-1a5be0b316-0.example",
+    "record_type": "address_binding",
+    "timestamp": "2026-10-30T09:59:00Z"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "address": "198.51.100.71",
+    "binding_valid_from": "2026-10-28T09:55:00Z",
+    "binding_valid_until": "2026-10-28T12:00:00Z",
+    "dns_name": "mentoring-a674ff3caa-0.example",
+    "https_endpoint": "https://mentoring-a674ff3caa-0.example",
+    "record_type": "address_binding",
+    "timestamp": "2026-10-28T09:59:00Z"
+  },
+  {
+    "address": "198.51.100.70",
+    "binding_valid_from": "2026-10-28T09:55:00Z",
+    "binding_valid_until": "2026-10-28T12:00:00Z",
+    "dns_name": "mentoring-a674ff3caa-1.example",
+    "https_endpoint": "https://mentoring-a674ff3caa-1.example",
+    "record_type": "address_binding",
+    "timestamp": "2026-10-28T09:59:00Z"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "annotation_policy": "source_identity_policy_v1",
+  "balanced_detection_assessed": false,
+  "cases": 144,
+  "cohort": "renderer",
+  "dataset_sha256": "0540aad7bea529b0df12251170650d69ec41b6dfff2dac3cd2c2ec57fac80d94",
+  "design": "Full 2x2x2 source counterfactuals in each of eighteen constructed session families; six per split.",
+  "families": 18,
+  "holdout_status": "Strict declared synthetic group exclusion; construction inspected by the same assistant, no pristine/real attack/pretraining novelty claim.",
+  "independence": "Cases and derivatives are dependent. Eighteen session groups do not establish eighteen independent mechanisms.",
+  "mechanism_groups": 1,
+  "renderer_groups": 3,
+  "schema_version": 12,
+  "scope": "Supporting association transfer only; all current sessions contain explicit policy-defined malicious activity.",
+  "source_kind": "synthetic",
+  "splits": {
+    "development": 48,
+    "test": 48,
+    "validation": 48
+  }
+}

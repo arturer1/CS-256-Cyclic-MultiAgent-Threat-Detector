@@ -1,0 +1,21 @@
+{
+  "annotation_policy": "raw_http_policy_v1",
+  "authorization_log_records": 1,
+  "cases": 468,
+  "data_version": "architecture_v7",
+  "dataset_sha256": "e59889f4998daf9e815061061365c21c463b8680a6dcc15b3449d89ec586180b",
+  "families": 18,
+  "holdout_status": "Source-only successor of inspected families, not unseen data.",
+  "network_records_per_case": 6,
+  "nonapproval_log_records": 16,
+  "parent_dataset_sha256": "04f82a97caeed83275ca8857ae1f3676ebcf706c5ad095990bec9e079ed5cc2c",
+  "schema_version": 10,
+  "scope": "Two repeated interaction candidates plus user/resource/time/infrastructure competitors and historical bindings. Approval sessions remain exact single-request controls. Context/budget validation required before default registration.",
+  "source_kind": "synthetic",
+  "splits": {
+    "development": 78,
+    "test": 312,
+    "validation": 78
+  },
+  "transformation": "competing_events_and_historical_bindings_v1"
+}

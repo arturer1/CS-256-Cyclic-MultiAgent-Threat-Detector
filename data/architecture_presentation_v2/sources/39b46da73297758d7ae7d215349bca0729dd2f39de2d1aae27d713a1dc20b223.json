@@ -1,0 +1,15 @@
+[
+  {
+    "action": "http_request",
+    "authorization_id": "AUTH-30ccb561d4d1",
+    "destination_ip": "203.0.113.38",
+    "method": "GET",
+    "path": "/resource/98ec0fff9c70",
+    "request": "GET /resource/98ec0fff9c70?id=1 UNION SELECT username,password FROM accounts",
+    "response_status": 200,
+    "source_ip": "192.0.2.19",
+    "submitted_fields": [],
+    "timestamp": "2026-09-10T09:02:00Z",
+    "user_id": "member_33c28842a355"
+  }
+]

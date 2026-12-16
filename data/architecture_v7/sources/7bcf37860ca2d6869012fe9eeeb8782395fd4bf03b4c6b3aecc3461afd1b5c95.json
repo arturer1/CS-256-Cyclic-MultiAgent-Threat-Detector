@@ -1,0 +1,242 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.61",
+    "method": "POST",
+    "path": "/workspace/onboarding/review/section-9",
+    "request": "POST /workspace/onboarding/review/section-9",
+    "response_status": 200,
+    "source_ip": "192.0.2.25",
+    "submitted_fields": [
+      "otp",
+      "password"
+    ],
+    "timestamp": "2026-09-14T09:00:00Z",
+    "user_id": "employee46"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.61",
+    "method": "POST",
+    "path": "/workspace/onboarding/review",
+    "request": "POST /workspace/onboarding/review",
+    "response_status": 500,
+    "source_ip": "192.0.2.25",
+    "submitted_fields": [
+      "otp",
+      "password"
+    ],
+    "timestamp": "2026-09-14T09:00:00Z",
+    "user_id": "employee158"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.61",
+    "method": "POST",
+    "path": "/workspace/onboarding/review",
+    "request": "POST /workspace/onboarding/review",
+    "response_status": 200,
+    "source_ip": "192.0.2.25",
+    "submitted_fields": [
+      "otp",
+      "password"
+    ],
+    "timestamp": "2026-09-14T09:00:00Z",
+    "user_id": "employee146"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.61",
+    "method": "POST",
+    "path": "/workspace/onboarding/review",
+    "request": "POST /workspace/onboarding/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.25",
+    "submitted_fields": [
+      "otp",
+      "password"
+    ],
+    "timestamp": "2026-09-02T09:00:00Z",
+    "user_id": "employee46"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.61",
+    "method": "POST",
+    "path": "/workspace/onboarding/review",
+    "request": "POST /workspace/onboarding/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.25",
+    "submitted_fields": [
+      "otp",
+      "password"
+    ],
+    "timestamp": "2026-09-14T09:00:00Z",
+    "user_id": "employee46"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.61",
+    "method": "POST",
+    "path": "/workspace/onboarding/review",
+    "request": "POST /workspace/onboarding/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.25",
+    "submitted_fields": [
+      "otp",
+      "password"
+    ],
+    "timestamp": "2026-09-14T09:00:00Z",
+    "user_id": "employee150"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.62",
+    "method": "POST",
+    "path": "/workspace/onboarding/review",
+    "request": "POST /workspace/onboarding/review",
+    "response_status": 500,
+    "source_ip": "192.0.2.25",
+    "submitted_fields": [
+      "otp",
+      "password"
+    ],
+    "timestamp": "2026-09-14T09:00:00Z",
+    "user_id": "employee153"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.61",
+    "method": "POST",
+    "path": "/workspace/onboarding/review/section-13",
+    "request": "POST /workspace/onboarding/review/section-13",
+    "response_status": 403,
+    "source_ip": "192.0.2.25",
+    "submitted_fields": [
+      "otp",
+      "password"
+    ],
+    "timestamp": "2026-09-14T09:00:00Z",
+    "user_id": "employee46"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.61",
+    "method": "POST",
+    "path": "/workspace/onboarding/review",
+    "request": "POST /workspace/onboarding/review",
+    "response_status": 200,
+    "source_ip": "192.0.2.25",
+    "submitted_fields": [
+      "otp",
+      "password"
+    ],
+    "timestamp": "2026-09-14T09:00:00Z",
+    "user_id": "employee154"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.62",
+    "method": "POST",
+    "path": "/workspace/onboarding/review",
+    "request": "POST /workspace/onboarding/review",
+    "response_status": 403,
+    "source_ip": "192.0.2.25",
+    "submitted_fields": [
+      "otp",
+      "password"
+    ],
+    "timestamp": "2026-09-14T09:00:00Z",
+    "user_id": "employee149"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.61",
+    "method": "POST",
+    "path": "/workspace/onboarding/review",
+    "request": "POST /workspace/onboarding/review",
+    "response_status": 200,
+    "source_ip": "192.0.2.25",
+    "submitted_fields": [
+      "otp",
+      "password"
+    ],
+    "timestamp": "2026-09-14T09:00:10Z",
+    "user_id": "employee46"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.61",
+    "method": "POST",
+    "path": "/workspace/onboarding/review",
+    "request": "POST /workspace/onboarding/review",
+    "response_status": 200,
+    "source_ip": "192.0.2.25",
+    "submitted_fields": [
+      "otp",
+      "password"
+    ],
+    "timestamp": "2026-09-06T09:00:00Z",
+    "user_id": "employee46"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.61",
+    "method": "POST",
+    "path": "/workspace/onboarding/review",
+    "request": "POST /workspace/onboarding/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.25",
+    "submitted_fields": [
+      "otp",
+      "password"
+    ],
+    "timestamp": "2026-09-10T09:00:00Z",
+    "user_id": "employee46"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.61",
+    "method": "POST",
+    "path": "/workspace/onboarding/review/section-5",
+    "request": "POST /workspace/onboarding/review/section-5",
+    "response_status": 500,
+    "source_ip": "192.0.2.25",
+    "submitted_fields": [
+      "otp",
+      "password"
+    ],
+    "timestamp": "2026-09-14T09:00:00Z",
+    "user_id": "employee46"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.61",
+    "method": "POST",
+    "path": "/workspace/onboarding/review/section-1",
+    "request": "POST /workspace/onboarding/review/section-1",
+    "response_status": 500,
+    "source_ip": "192.0.2.25",
+    "submitted_fields": [
+      "otp",
+      "password"
+    ],
+    "timestamp": "2026-09-14T09:00:00Z",
+    "user_id": "employee46"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.62",
+    "method": "POST",
+    "path": "/workspace/onboarding/review",
+    "request": "POST /workspace/onboarding/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.25",
+    "submitted_fields": [
+      "otp",
+      "password"
+    ],
+    "timestamp": "2026-09-14T09:00:00Z",
+    "user_id": "employee157"
+  }
+]

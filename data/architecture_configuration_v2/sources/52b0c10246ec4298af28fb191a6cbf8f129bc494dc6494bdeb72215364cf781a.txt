@@ -1,0 +1,18 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.162",
+    "destination_port": 443,
+    "method": "POST",
+    "path": "/records/access",
+    "request": "POST /records/access",
+    "response_status": 403,
+    "source_ip": "192.0.2.74",
+    "submitted_fields": [
+      "password",
+      "mfa_code"
+    ],
+    "timestamp": "2026-11-13T10:02:00Z",
+    "user_id": "member_58d9a87f7c"
+  }
+]

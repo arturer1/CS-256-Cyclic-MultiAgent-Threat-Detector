@@ -1,0 +1,19 @@
+# The frozen study hashes bytes, including line endings. Keep the inputs,
+# recorded design and exported results identical on Windows and Unix.
+* text=auto eol=lf
+/data/** -text whitespace=cr-at-eol
+/docs/**/*.json -text whitespace=cr-at-eol
+/reports/** -text whitespace=cr-at-eol
+/submission/results/** -text whitespace=cr-at-eol
+
+# Preserve the original mixed-platform source snapshot on checkout.
+*.py -text whitespace=cr-at-eol
+/agents/*.py text eol=crlf
+/state/schema.py text eol=crlf
+/tools/log_processors.py text eol=crlf
+/tools/nmap_scanner.py text eol=crlf
+/main.py text eol=crlf
+/requirements.txt text eol=crlf
+*.pdf binary
+*.png binary
+*.zip binary

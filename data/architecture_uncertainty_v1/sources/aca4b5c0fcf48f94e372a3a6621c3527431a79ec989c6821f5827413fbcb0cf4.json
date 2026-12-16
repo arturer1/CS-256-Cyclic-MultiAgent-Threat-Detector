@@ -1,0 +1,78 @@
+[
+  {
+    "address": "198.51.100.13",
+    "binding_valid_from": "2026-09-04T08:55:00Z",
+    "binding_valid_until": "2026-09-04T10:00:00Z",
+    "dns_name": "travel-documents.example",
+    "dns_observation": "authoritative answer captured for this session",
+    "https_endpoint": "https://travel-documents.example",
+    "service": {
+      "certificate_dns_names": [
+        "travel-documents.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-04T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.14",
+    "binding_valid_from": "2026-09-04T08:55:00Z",
+    "binding_valid_until": "2026-09-04T10:00:00Z",
+    "dns_name": "travel-services.example",
+    "dns_observation": "authoritative answer captured for this session",
+    "https_endpoint": "https://travel-services.example",
+    "service": {
+      "certificate_dns_names": [
+        "travel-services.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-04T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.14",
+    "binding_valid_from": "2026-09-04T08:55:00Z",
+    "binding_valid_until": "2026-09-04T10:00:00Z",
+    "dns_name": "travel-documents.example",
+    "dns_observation": "authoritative answer captured for this session",
+    "https_endpoint": "https://travel-documents.example",
+    "service": {
+      "certificate_dns_names": [
+        "travel-documents.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-04T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.13",
+    "binding_valid_from": "2026-09-04T08:55:00Z",
+    "binding_valid_until": "2026-09-04T10:00:00Z",
+    "dns_name": "travel-services.example",
+    "dns_observation": "authoritative answer captured for this session",
+    "https_endpoint": "https://travel-services.example",
+    "service": {
+      "certificate_dns_names": [
+        "travel-services.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-04T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "address": "198.51.100.203",
+    "binding_valid_from": "2026-12-03T09:55:00Z",
+    "binding_valid_until": "2026-12-03T12:00:00Z",
+    "dns_name": "desk-1edfc7e3fd-0.example",
+    "https_endpoint": "https://desk-1edfc7e3fd-0.example",
+    "record_type": "address_binding",
+    "timestamp": "2026-12-03T09:59:00Z"
+  },
+  {
+    "address": "198.51.100.202",
+    "binding_valid_from": "2026-12-03T09:55:00Z",
+    "binding_valid_until": "2026-12-03T12:00:00Z",
+    "dns_name": "desk-1edfc7e3fd-1.example",
+    "https_endpoint": "https://desk-1edfc7e3fd-1.example",
+    "record_type": "address_binding",
+    "timestamp": "2026-12-03T09:59:00Z"
+  },
+  {
+    "address": "198.51.100.202",
+    "binding_valid_from": "2026-12-03T09:55:00Z",
+    "binding_valid_until": "2026-12-03T12:00:00Z",
+    "dns_name": "desk-1edfc7e3fd-1.example",
+    "https_endpoint": "https://desk-1edfc7e3fd-1.example",
+    "record_type": "address_binding",
+    "timestamp": "2026-12-03T09:58:00Z"
+  },
+  {
+    "address": "198.51.100.203",
+    "binding_valid_from": "2026-12-03T09:55:00Z",
+    "binding_valid_until": "2026-12-03T12:00:00Z",
+    "dns_name": "desk-1edfc7e3fd-0.example",
+    "https_endpoint": "https://desk-1edfc7e3fd-0.example",
+    "record_type": "address_binding",
+    "timestamp": "2026-12-03T09:58:00Z"
+  }
+]

@@ -1,0 +1,116 @@
+[
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-04T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "invoice-services.example"
+      ]
+    },
+    "https_endpoint": "https://invoice-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "invoice-services.example",
+    "binding_valid_until": "2026-08-04T10:00:00Z",
+    "binding_valid_from": "2026-08-04T08:55:00Z",
+    "address": "198.51.100.9"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-09-03T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "invoice-documents.example"
+      ]
+    },
+    "https_endpoint": "https://invoice-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "invoice-documents.example",
+    "binding_valid_until": "2026-09-03T10:00:00Z",
+    "binding_valid_from": "2026-09-03T08:55:00Z",
+    "address": "198.51.100.10"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-04T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "invoice-documents.example"
+      ]
+    },
+    "https_endpoint": "https://invoice-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "invoice-documents.example",
+    "binding_valid_until": "2026-08-04T10:00:00Z",
+    "binding_valid_from": "2026-08-04T08:55:00Z",
+    "address": "198.51.100.10"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-09-03T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "invoice-services.example"
+      ]
+    },
+    "https_endpoint": "https://invoice-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "invoice-services.example",
+    "binding_valid_until": "2026-09-03T10:00:00Z",
+    "binding_valid_from": "2026-09-03T08:55:00Z",
+    "address": "198.51.100.9"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-27T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "invoice-services.example"
+      ]
+    },
+    "https_endpoint": "https://invoice-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "invoice-services.example",
+    "binding_valid_until": "2026-08-27T10:00:00Z",
+    "binding_valid_from": "2026-08-27T08:55:00Z",
+    "address": "198.51.100.10"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-27T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "invoice-documents.example"
+      ]
+    },
+    "https_endpoint": "https://invoice-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "invoice-documents.example",
+    "binding_valid_until": "2026-08-27T10:00:00Z",
+    "binding_valid_from": "2026-08-27T08:55:00Z",
+    "address": "198.51.100.9"
+  }
+]

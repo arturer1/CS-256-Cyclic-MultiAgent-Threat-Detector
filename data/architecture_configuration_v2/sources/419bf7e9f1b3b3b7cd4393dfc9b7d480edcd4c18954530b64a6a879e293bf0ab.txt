@@ -1,0 +1,20 @@
+[
+  {
+    "address": "198.51.100.24",
+    "binding_valid_from": "2026-09-05T09:55:00Z",
+    "binding_valid_until": "2026-09-05T12:00:00Z",
+    "dns_name": "desk-ec384c9d6b-1.example",
+    "https_endpoint": "https://desk-ec384c9d6b-1.example",
+    "record_type": "address_binding",
+    "timestamp": "2026-09-05T09:59:00Z"
+  },
+  {
+    "address": "198.51.100.25",
+    "binding_valid_from": "2026-09-05T09:55:00Z",
+    "binding_valid_until": "2026-09-05T12:00:00Z",
+    "dns_name": "desk-ec384c9d6b-0.example",
+    "https_endpoint": "https://desk-ec384c9d6b-0.example",
+    "record_type": "address_binding",
+    "timestamp": "2026-09-05T09:59:00Z"
+  }
+]

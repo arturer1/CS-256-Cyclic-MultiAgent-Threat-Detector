@@ -1,0 +1,24 @@
+[
+  {
+    "address": "198.51.100.46",
+    "binding_valid_from": "2026-10-16T09:55:00Z",
+    "binding_valid_until": "2026-10-16T12:00:00Z",
+    "destination_port": 8443,
+    "dns_name": "workshop-9ef4e4eae5-0.example",
+    "https_endpoint": "https://workshop-9ef4e4eae5-0.example",
+    "record_type": "service_translation",
+    "service_port": 443,
+    "timestamp": "2026-10-16T09:59:00Z"
+  },
+  {
+    "address": "198.51.100.46",
+    "binding_valid_from": "2026-10-16T09:55:00Z",
+    "binding_valid_until": "2026-10-16T12:00:00Z",
+    "destination_port": 9443,
+    "dns_name": "workshop-9ef4e4eae5-1.example",
+    "https_endpoint": "https://workshop-9ef4e4eae5-1.example",
+    "record_type": "service_translation",
+    "service_port": 443,
+    "timestamp": "2026-10-16T09:59:00Z"
+  }
+]

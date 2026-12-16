@@ -1,0 +1,9 @@
+action,destination_ip,destination_port,method,path,request,response_status,source_ip,submitted_fields,timestamp,user_id
+"""http_request""","""198.51.100.118""",8443,"""POST""","""/records/access""","""POST /records/access""",403,"""192.0.2.52""","[""password"",""mfa_code""]","""2026-10-22T09:53:00Z""","""member_c689a820b6"""
+"""http_request""","""198.51.100.118""",8443,"""POST""","""/other/1""","""POST /other/1""",403,"""192.0.2.52""","[""password"",""mfa_code""]","""2026-10-22T10:02:00Z""","""member_c689a820b6"""
+"""http_request""","""198.51.100.118""",8443,"""POST""","""/records/access""","""POST /records/access""",403,"""192.0.2.52""","[""password"",""mfa_code""]","""2026-10-22T10:02:00Z""","""other_c689a820b6_6"""
+"""http_request""","""198.51.100.118""",8443,"""POST""","""/other/4""","""POST /other/4""",429,"""192.0.2.52""","[""password"",""mfa_code""]","""2026-10-22T10:02:00Z""","""member_c689a820b6"""
+"""http_request""","""198.51.100.118""",8443,"""POST""","""/records/access""","""POST /records/access""",500,"""192.0.2.52""","[""password"",""mfa_code""]","""2026-10-22T10:02:00Z""","""member_c689a820b6"""
+"""http_request""","""198.51.100.118""",8443,"""POST""","""/records/access""","""POST /records/access""",500,"""192.0.2.52""","[""password"",""mfa_code""]","""2026-10-22T10:02:00Z""","""other_c689a820b6_0"""
+"""http_request""","""198.51.100.118""",8443,"""POST""","""/records/access""","""POST /records/access""",403,"""192.0.2.52""","[""password"",""mfa_code""]","""2026-10-22T10:02:00Z""","""other_c689a820b6_3"""
+"""http_request""","""198.51.100.118""",8443,"""POST""","""/records/access""","""POST /records/access""",429,"""192.0.2.52""","[""password"",""mfa_code""]","""2026-10-22T09:56:00Z""","""member_c689a820b6"""

@@ -1,0 +1,2 @@
+address="198.51.100.29"|binding_valid_from="2026-09-07T09:55:00Z"|binding_valid_until="2026-09-07T12:00:00Z"|dns_name="desk-faff3950c4-1.example"|https_endpoint="https://desk-faff3950c4-1.example"|record_type="address_binding"|timestamp="2026-09-07T09:59:00Z"
+address="198.51.100.28"|binding_valid_from="2026-09-07T09:55:00Z"|binding_valid_until="2026-09-07T12:00:00Z"|dns_name="desk-faff3950c4-0.example"|https_endpoint="https://desk-faff3950c4-0.example"|record_type="address_binding"|timestamp="2026-09-07T09:59:00Z"

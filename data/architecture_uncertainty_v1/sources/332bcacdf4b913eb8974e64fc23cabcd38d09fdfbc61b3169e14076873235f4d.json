@@ -1,0 +1,40 @@
+[
+  {
+    "address": "198.51.100.46",
+    "binding_valid_from": "2026-09-12T07:00:00Z",
+    "binding_valid_until": "2026-09-12T08:00:00Z",
+    "dns_name": "shipping-documents.example",
+    "dns_observation": "authoritative answer captured for this session",
+    "https_endpoint": "https://shipping-documents.example",
+    "service": {
+      "certificate_dns_names": [
+        "shipping-documents.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-12T07:30:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.45",
+    "binding_valid_from": "2026-09-12T07:00:00Z",
+    "binding_valid_until": "2026-09-12T08:00:00Z",
+    "dns_name": "shipping-services.example",
+    "dns_observation": "authoritative answer captured for this session",
+    "https_endpoint": "https://shipping-services.example",
+    "service": {
+      "certificate_dns_names": [
+        "shipping-services.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-12T07:30:00Z",
+    "vulnerability_assessment": "not performed"
+  }
+]

@@ -1,0 +1,226 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.54",
+    "method": "POST",
+    "path": "/resource/35389e0f0aa4",
+    "request": "POST /resource/35389e0f0aa4",
+    "response_status": 500,
+    "source_ip": "192.0.2.23",
+    "submitted_fields": [
+      "session_cookie"
+    ],
+    "timestamp": "2026-09-14T09:02:00Z",
+    "user_id": "member_52e0081d2548"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.54",
+    "method": "POST",
+    "path": "/resource/1b25b8425960",
+    "request": "POST /resource/1b25b8425960",
+    "response_status": 200,
+    "source_ip": "192.0.2.23",
+    "submitted_fields": [
+      "session_cookie"
+    ],
+    "timestamp": "2026-09-14T09:02:00Z",
+    "user_id": "member_52e0081d2548"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.54",
+    "method": "POST",
+    "path": "/resource/266ddff21910",
+    "request": "POST /resource/266ddff21910",
+    "response_status": 200,
+    "source_ip": "192.0.2.23",
+    "submitted_fields": [
+      "session_cookie"
+    ],
+    "timestamp": "2026-09-14T09:02:00Z",
+    "user_id": "member_e615b38acfad"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.54",
+    "method": "POST",
+    "path": "/resource/266ddff21910",
+    "request": "POST /resource/266ddff21910",
+    "response_status": 429,
+    "source_ip": "192.0.2.23",
+    "submitted_fields": [
+      "session_cookie"
+    ],
+    "timestamp": "2026-09-14T09:02:00Z",
+    "user_id": "member_417b2ba80a32"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.54",
+    "method": "POST",
+    "path": "/resource/266ddff21910",
+    "request": "POST /resource/266ddff21910",
+    "response_status": 200,
+    "source_ip": "192.0.2.23",
+    "submitted_fields": [
+      "session_cookie"
+    ],
+    "timestamp": "2026-09-06T09:02:00Z",
+    "user_id": "member_52e0081d2548"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.53",
+    "method": "POST",
+    "path": "/resource/266ddff21910",
+    "request": "POST /resource/266ddff21910",
+    "response_status": 200,
+    "source_ip": "192.0.2.23",
+    "submitted_fields": [
+      "session_cookie"
+    ],
+    "timestamp": "2026-09-14T09:02:00Z",
+    "user_id": "member_4f4520c03ffd"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.54",
+    "method": "POST",
+    "path": "/resource/73baec8a19d1",
+    "request": "POST /resource/73baec8a19d1",
+    "response_status": 200,
+    "source_ip": "192.0.2.23",
+    "submitted_fields": [
+      "session_cookie"
+    ],
+    "timestamp": "2026-09-14T09:02:00Z",
+    "user_id": "member_52e0081d2548"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.54",
+    "method": "POST",
+    "path": "/resource/266ddff21910",
+    "request": "POST /resource/266ddff21910",
+    "response_status": 500,
+    "source_ip": "192.0.2.23",
+    "submitted_fields": [
+      "session_cookie"
+    ],
+    "timestamp": "2026-09-14T09:02:00Z",
+    "user_id": "member_04fb73ada9f8"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.54",
+    "method": "POST",
+    "path": "/resource/266ddff21910",
+    "request": "POST /resource/266ddff21910",
+    "response_status": 429,
+    "source_ip": "192.0.2.23",
+    "submitted_fields": [
+      "session_cookie"
+    ],
+    "timestamp": "2026-09-14T09:02:00Z",
+    "user_id": "member_52e0081d2548"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.54",
+    "method": "POST",
+    "path": "/resource/622b4ed5ec7f",
+    "request": "POST /resource/622b4ed5ec7f",
+    "response_status": 200,
+    "source_ip": "192.0.2.23",
+    "submitted_fields": [
+      "session_cookie"
+    ],
+    "timestamp": "2026-09-14T09:02:00Z",
+    "user_id": "member_52e0081d2548"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.54",
+    "method": "POST",
+    "path": "/resource/266ddff21910",
+    "request": "POST /resource/266ddff21910",
+    "response_status": 200,
+    "source_ip": "192.0.2.23",
+    "submitted_fields": [
+      "session_cookie"
+    ],
+    "timestamp": "2026-09-14T09:02:10Z",
+    "user_id": "member_52e0081d2548"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.54",
+    "method": "POST",
+    "path": "/resource/266ddff21910",
+    "request": "POST /resource/266ddff21910",
+    "response_status": 403,
+    "source_ip": "192.0.2.23",
+    "submitted_fields": [
+      "session_cookie"
+    ],
+    "timestamp": "2026-09-14T09:02:00Z",
+    "user_id": "member_ec10ac390f65"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.53",
+    "method": "POST",
+    "path": "/resource/266ddff21910",
+    "request": "POST /resource/266ddff21910",
+    "response_status": 429,
+    "source_ip": "192.0.2.23",
+    "submitted_fields": [
+      "session_cookie"
+    ],
+    "timestamp": "2026-09-14T09:02:00Z",
+    "user_id": "member_f085ae94dc6d"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.54",
+    "method": "POST",
+    "path": "/resource/266ddff21910",
+    "request": "POST /resource/266ddff21910",
+    "response_status": 429,
+    "source_ip": "192.0.2.23",
+    "submitted_fields": [
+      "session_cookie"
+    ],
+    "timestamp": "2026-09-10T09:02:00Z",
+    "user_id": "member_52e0081d2548"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.53",
+    "method": "POST",
+    "path": "/resource/266ddff21910",
+    "request": "POST /resource/266ddff21910",
+    "response_status": 200,
+    "source_ip": "192.0.2.23",
+    "submitted_fields": [
+      "session_cookie"
+    ],
+    "timestamp": "2026-09-14T09:02:00Z",
+    "user_id": "member_a1e9869da6e9"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "203.0.113.54",
+    "method": "POST",
+    "path": "/resource/266ddff21910",
+    "request": "POST /resource/266ddff21910",
+    "response_status": 200,
+    "source_ip": "192.0.2.23",
+    "submitted_fields": [
+      "session_cookie"
+    ],
+    "timestamp": "2026-09-02T09:02:00Z",
+    "user_id": "member_52e0081d2548"
+  }
+]

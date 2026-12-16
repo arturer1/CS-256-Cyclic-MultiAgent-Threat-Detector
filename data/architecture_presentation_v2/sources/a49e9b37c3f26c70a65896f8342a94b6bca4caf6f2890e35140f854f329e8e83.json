@@ -1,0 +1,116 @@
+[
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-09-12T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "shipping-services.example"
+      ]
+    },
+    "https_endpoint": "https://shipping-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "shipping-services.example",
+    "binding_valid_until": "2026-09-12T10:00:00Z",
+    "binding_valid_from": "2026-09-12T08:55:00Z",
+    "address": "198.51.100.46"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-09-12T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "shipping-documents.example"
+      ]
+    },
+    "https_endpoint": "https://shipping-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "shipping-documents.example",
+    "binding_valid_until": "2026-09-12T10:00:00Z",
+    "binding_valid_from": "2026-09-12T08:55:00Z",
+    "address": "198.51.100.45"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-13T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "shipping-services.example"
+      ]
+    },
+    "https_endpoint": "https://shipping-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "shipping-services.example",
+    "binding_valid_until": "2026-08-13T10:00:00Z",
+    "binding_valid_from": "2026-08-13T08:55:00Z",
+    "address": "198.51.100.46"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-09-05T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "shipping-documents.example"
+      ]
+    },
+    "https_endpoint": "https://shipping-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "shipping-documents.example",
+    "binding_valid_until": "2026-09-05T10:00:00Z",
+    "binding_valid_from": "2026-09-05T08:55:00Z",
+    "address": "198.51.100.46"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-09-05T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "shipping-services.example"
+      ]
+    },
+    "https_endpoint": "https://shipping-services.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "shipping-services.example",
+    "binding_valid_until": "2026-09-05T10:00:00Z",
+    "binding_valid_from": "2026-09-05T08:55:00Z",
+    "address": "198.51.100.45"
+  },
+  {
+    "vulnerability_assessment": "not performed",
+    "timestamp": "2026-08-13T09:00:00Z",
+    "service": {
+      "transport": "tcp",
+      "state": "open",
+      "protocol": "https",
+      "port": 443,
+      "certificate_dns_names": [
+        "shipping-documents.example"
+      ]
+    },
+    "https_endpoint": "https://shipping-documents.example",
+    "dns_observation": "Simulated DNS interval assertion",
+    "dns_name": "shipping-documents.example",
+    "binding_valid_until": "2026-08-13T10:00:00Z",
+    "binding_valid_from": "2026-08-13T08:55:00Z",
+    "address": "198.51.100.45"
+  }
+]

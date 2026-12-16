@@ -1,0 +1,35 @@
+{
+  "annotation_policy": "raw_http_policy_v1",
+  "base_scenarios": 108,
+  "base_variants": [
+    "b000",
+    "b001",
+    "a00",
+    "a01",
+    "benign_shared",
+    "log_only"
+  ],
+  "cases": 648,
+  "data_version": "architecture_presentation_v2",
+  "dataset_sha256": "aa4da750c4ebf7f82577e01b627363489985fadd731068dcb3b3a62302d5673d",
+  "families": 18,
+  "parent_dataset_path": "parent/tasks.json",
+  "parent_dataset_sha256": "e59889f4998daf9e815061061365c21c463b8680a6dcc15b3449d89ec586180b",
+  "schema_version": 13,
+  "scope": "Paired finite presentation robustness over a predeclared retained-case subset. Derivatives remain in original ancestral groups; not additional independent incidents or deployment prevalence.",
+  "source_kind": "synthetic",
+  "splits": {
+    "development": 108,
+    "test": 432,
+    "validation": 108
+  },
+  "transformation_protocol": "paired_presentation_v1",
+  "views": [
+    "base",
+    "record_order",
+    "field_order",
+    "identifiers",
+    "phrasing",
+    "extra_identity"
+  ]
+}

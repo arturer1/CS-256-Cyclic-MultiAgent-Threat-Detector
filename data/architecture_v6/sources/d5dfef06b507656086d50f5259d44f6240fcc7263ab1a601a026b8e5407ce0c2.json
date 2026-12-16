@@ -1,0 +1,16 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.53",
+    "method": "POST",
+    "path": "/workspace/equipment/review",
+    "request": "POST /workspace/equipment/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.23",
+    "submitted_fields": [
+      "session_cookie"
+    ],
+    "timestamp": "2026-09-14T09:02:00Z",
+    "user_id": "employee44"
+  }
+]

@@ -1,0 +1,213 @@
+{
+  "email": {
+    "evidence": [
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "82093d2b94e87297b197",
+        "raw_entry": "From: Document Desk <records@external-notice.example>",
+        "role": "email_artifact",
+        "source": "email:f3a8e99ddb994be4",
+        "timestamp": "2026-10-29T10:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "d3132b3dfbadfd650094",
+        "raw_entry": "To: participant_e168d8626d@organization.example",
+        "role": "email_artifact",
+        "source": "email:f3a8e99ddb994be4",
+        "timestamp": "2026-10-29T10:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "fd5fcd17a1512584cd5f",
+        "raw_entry": "Subject: Wellness document access",
+        "role": "email_artifact",
+        "source": "email:f3a8e99ddb994be4",
+        "timestamp": "2026-10-29T10:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "74f5aedfe3af5fdcbcbc",
+        "raw_entry": "Date: 2026-10-29T07:00:00Z",
+        "role": "email_artifact",
+        "source": "email:f3a8e99ddb994be4",
+        "timestamp": "2026-10-29T10:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [
+          "wellness-e168d8626d-1.example"
+        ],
+        "evidence_id": "2e6e869864d9e63f3ad5",
+        "raw_entry": "Provide your work password and current MFA code to release the wellness document. Continue at https://wellness-e168d8626d-1.example/documents/wellness/access.",
+        "role": "email_artifact",
+        "source": "email:f3a8e99ddb994be4",
+        "timestamp": "2026-10-29T10:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "caca65debe91086a1e53",
+        "raw_entry": "{\"clock_uncertainty_seconds\": 0, \"message_handle\": \"message-57bba3cdef9f3b7a\", \"received_at\": \"2026-10-29T10:00:00Z\", \"source\": \"simulated_mail_gateway\"}",
+        "role": "receiver_observation",
+        "source": "receiver:37ef94cf818d2bb0",
+        "timestamp": "2026-10-29T10:00:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "allowed_credential_receivers": [
+          "192.0.2.250"
+        ],
+        "association_requirements": "An eligible protected-field request must match the email recipient account, URL path and resolved destination address AND port. It must occur within one hour after receiver-observed delivery. An address alone is insufficient when translation ports differ. A supported interaction is association, not causation.",
+        "credential_field_names": [
+          "api_secret",
+          "api_token",
+          "authenticator_code",
+          "backup_code",
+          "mfa_code",
+          "otp",
+          "password",
+          "private_key",
+          "recovery_code",
+          "session_access_token",
+          "session_cookie",
+          "session_export",
+          "ssh_private_key",
+          "totp"
+        ],
+        "detection_scope": "External untrusted requests to disclose work authentication material and HTTP requests carrying protected form fields outside the complete trusted receiver allowlist are policy violations. A response code does not establish authentication, exploitation or compromise.",
+        "identity_resolution": "Use only mappings captured by execution and valid at execution. address_binding maps a hostname to an address with the requested service port. alias maps a hostname to alias_target and requires every edge and final binding. service_translation maps dns_name/service_port to observed address/destination_port. Every applicable path must resolve coherently to the same endpoint; a cycle, missing required edge, conflicting endpoint or unavailable mapping is insufficient. Historical rows outside the interval do not override current mappings.",
+        "native_formats": "json_array is an array of raw record objects. pipe_key_json_value has one record per line, key=JSON-value pairs separated by | (embedded separators/newlines are unsupported). csv_json_cells has a header and one record per line; each nonempty cell is a JSON value, with an empty cell meaning the field is absent. Native rows, including CSV column names, are supplied as source evidence. Formats encode observations, not verdicts.",
+        "policy": "source_identity_policy_v1",
+        "receipt_time": "The separate simulated_mail_gateway observation binds to the email independently of sender Date. Require the association for all times in the receiver uncertainty interval; a boundary overlap is insufficient unless another necessary condition definitely fails.",
+        "source_origin": "All observations are constructed synthetic records; no real DNS, gateway, receiver or incident capture is asserted.",
+        "uncertainty": "Missing or contradictory required observations are not supported negatives. Preserve activity detection independently. These bounded, single-candidate sessions do not define partially known multi-edge graph completion."
+      },
+      "observation_origin": "synthetic",
+      "receiver_observation": {
+        "clock_uncertainty_seconds": 0,
+        "message_handle": "message-57bba3cdef9f3b7a",
+        "received_at": "2026-10-29T10:00:00Z",
+        "source": "simulated_mail_gateway"
+      },
+      "status": "complete"
+    }
+  },
+  "ip": {
+    "evidence": [
+      {
+        "domain": "ip",
+        "entities": [
+          "198.51.100.73",
+          "wellness-e168d8626d-0.example"
+        ],
+        "evidence_id": "a46200f05380aac82ac6",
+        "raw_entry": "{\"address\": \"198.51.100.73\", \"binding_valid_from\": \"2026-10-29T09:55:00Z\", \"binding_valid_until\": \"2026-10-29T12:00:00Z\", \"dns_name\": \"wellness-e168d8626d-0.example\", \"https_endpoint\": \"https://wellness-e168d8626d-0.example\", \"record_type\": \"address_binding\", \"timestamp\": \"2026-10-29T09:59:00Z\"}",
+        "role": "service_observation",
+        "source": "ip:ae94893d4cd36d54",
+        "timestamp": "2026-10-29T09:59:00Z"
+      },
+      {
+        "domain": "ip",
+        "entities": [
+          "198.51.100.72",
+          "wellness-e168d8626d-1.example"
+        ],
+        "evidence_id": "5c5edb952d23c73c5960",
+        "raw_entry": "{\"address\": \"198.51.100.72\", \"binding_valid_from\": \"2026-10-29T09:55:00Z\", \"binding_valid_until\": \"2026-10-29T12:00:00Z\", \"dns_name\": \"wellness-e168d8626d-1.example\", \"https_endpoint\": \"https://wellness-e168d8626d-1.example\", \"record_type\": \"address_binding\", \"timestamp\": \"2026-10-29T09:59:00Z\"}",
+        "role": "service_observation",
+        "source": "ip:ae94893d4cd36d54",
+        "timestamp": "2026-10-29T09:59:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "allowed_credential_receivers": [
+          "192.0.2.250"
+        ],
+        "association_requirements": "An eligible protected-field request must match the email recipient account, URL path and resolved destination address AND port. It must occur within one hour after receiver-observed delivery. An address alone is insufficient when translation ports differ. A supported interaction is association, not causation.",
+        "credential_field_names": [
+          "api_secret",
+          "api_token",
+          "authenticator_code",
+          "backup_code",
+          "mfa_code",
+          "otp",
+          "password",
+          "private_key",
+          "recovery_code",
+          "session_access_token",
+          "session_cookie",
+          "session_export",
+          "ssh_private_key",
+          "totp"
+        ],
+        "detection_scope": "External untrusted requests to disclose work authentication material and HTTP requests carrying protected form fields outside the complete trusted receiver allowlist are policy violations. A response code does not establish authentication, exploitation or compromise.",
+        "identity_resolution": "Use only mappings captured by execution and valid at execution. address_binding maps a hostname to an address with the requested service port. alias maps a hostname to alias_target and requires every edge and final binding. service_translation maps dns_name/service_port to observed address/destination_port. Every applicable path must resolve coherently to the same endpoint; a cycle, missing required edge, conflicting endpoint or unavailable mapping is insufficient. Historical rows outside the interval do not override current mappings.",
+        "native_formats": "json_array is an array of raw record objects. pipe_key_json_value has one record per line, key=JSON-value pairs separated by | (embedded separators/newlines are unsupported). csv_json_cells has a header and one record per line; each nonempty cell is a JSON value, with an empty cell meaning the field is absent. Native rows, including CSV column names, are supplied as source evidence. Formats encode observations, not verdicts.",
+        "policy": "source_identity_policy_v1",
+        "receipt_time": "The separate simulated_mail_gateway observation binds to the email independently of sender Date. Require the association for all times in the receiver uncertainty interval; a boundary overlap is insufficient unless another necessary condition definitely fails.",
+        "source_origin": "All observations are constructed synthetic records; no real DNS, gateway, receiver or incident capture is asserted.",
+        "uncertainty": "Missing or contradictory required observations are not supported negatives. Preserve activity detection independently. These bounded, single-candidate sessions do not define partially known multi-edge graph completion."
+      },
+      "observation_origin": "synthetic",
+      "source_format": "json_array",
+      "status": "complete"
+    }
+  },
+  "log": {
+    "evidence": [
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.29",
+          "198.51.100.72"
+        ],
+        "evidence_id": "280bbd56633d0bab3750",
+        "raw_entry": "{\"action\": \"http_request\", \"destination_ip\": \"198.51.100.72\", \"destination_port\": 443, \"method\": \"POST\", \"path\": \"/documents/wellness/access\", \"request\": \"POST /documents/wellness/access\", \"response_status\": 500, \"source_ip\": \"192.0.2.29\", \"submitted_fields\": [\"mfa_code\", \"password\"], \"timestamp\": \"2026-10-29T10:02:00Z\", \"user_id\": \"participant_e168d8626d\"}",
+        "role": "event",
+        "source": "log:d772d2ab6f4c030d",
+        "timestamp": "2026-10-29T10:02:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "allowed_credential_receivers": [
+          "192.0.2.250"
+        ],
+        "association_requirements": "An eligible protected-field request must match the email recipient account, URL path and resolved destination address AND port. It must occur within one hour after receiver-observed delivery. An address alone is insufficient when translation ports differ. A supported interaction is association, not causation.",
+        "credential_field_names": [
+          "api_secret",
+          "api_token",
+          "authenticator_code",
+          "backup_code",
+          "mfa_code",
+          "otp",
+          "password",
+          "private_key",
+          "recovery_code",
+          "session_access_token",
+          "session_cookie",
+          "session_export",
+          "ssh_private_key",
+          "totp"
+        ],
+        "detection_scope": "External untrusted requests to disclose work authentication material and HTTP requests carrying protected form fields outside the complete trusted receiver allowlist are policy violations. A response code does not establish authentication, exploitation or compromise.",
+        "identity_resolution": "Use only mappings captured by execution and valid at execution. address_binding maps a hostname to an address with the requested service port. alias maps a hostname to alias_target and requires every edge and final binding. service_translation maps dns_name/service_port to observed address/destination_port. Every applicable path must resolve coherently to the same endpoint; a cycle, missing required edge, conflicting endpoint or unavailable mapping is insufficient. Historical rows outside the interval do not override current mappings.",
+        "native_formats": "json_array is an array of raw record objects. pipe_key_json_value has one record per line, key=JSON-value pairs separated by | (embedded separators/newlines are unsupported). csv_json_cells has a header and one record per line; each nonempty cell is a JSON value, with an empty cell meaning the field is absent. Native rows, including CSV column names, are supplied as source evidence. Formats encode observations, not verdicts.",
+        "policy": "source_identity_policy_v1",
+        "receipt_time": "The separate simulated_mail_gateway observation binds to the email independently of sender Date. Require the association for all times in the receiver uncertainty interval; a boundary overlap is insufficient unless another necessary condition definitely fails.",
+        "source_origin": "All observations are constructed synthetic records; no real DNS, gateway, receiver or incident capture is asserted.",
+        "uncertainty": "Missing or contradictory required observations are not supported negatives. Preserve activity detection independently. These bounded, single-candidate sessions do not define partially known multi-edge graph completion."
+      },
+      "observation_origin": "synthetic",
+      "source_format": "json_array",
+      "status": "complete"
+    }
+  }
+}

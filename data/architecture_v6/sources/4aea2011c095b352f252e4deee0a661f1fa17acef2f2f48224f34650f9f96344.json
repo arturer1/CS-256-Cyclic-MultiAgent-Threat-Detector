@@ -1,0 +1,17 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.41",
+    "method": "POST",
+    "path": "/workspace/insurance/review",
+    "request": "POST /workspace/insurance/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.20",
+    "submitted_fields": [
+      "authenticator_code",
+      "password"
+    ],
+    "timestamp": "2026-09-11T09:02:00Z",
+    "user_id": "other10"
+  }
+]

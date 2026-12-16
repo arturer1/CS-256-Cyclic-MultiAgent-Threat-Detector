@@ -1,0 +1,242 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.21",
+    "method": "POST",
+    "path": "/workspace/benefits/review/section-5",
+    "request": "POST /workspace/benefits/review/section-5",
+    "response_status": 429,
+    "source_ip": "192.0.2.15",
+    "submitted_fields": [
+      "password",
+      "totp"
+    ],
+    "timestamp": "2026-09-06T09:02:00Z",
+    "user_id": "employee36"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.22",
+    "method": "POST",
+    "path": "/workspace/benefits/review",
+    "request": "POST /workspace/benefits/review",
+    "response_status": 403,
+    "source_ip": "192.0.2.15",
+    "submitted_fields": [
+      "password",
+      "totp"
+    ],
+    "timestamp": "2026-09-06T09:02:00Z",
+    "user_id": "employee147"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.22",
+    "method": "POST",
+    "path": "/workspace/benefits/review",
+    "request": "POST /workspace/benefits/review",
+    "response_status": 200,
+    "source_ip": "192.0.2.15",
+    "submitted_fields": [
+      "password",
+      "totp"
+    ],
+    "timestamp": "2026-09-06T09:02:00Z",
+    "user_id": "employee143"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.21",
+    "method": "POST",
+    "path": "/workspace/benefits/review",
+    "request": "POST /workspace/benefits/review",
+    "response_status": 200,
+    "source_ip": "192.0.2.15",
+    "submitted_fields": [
+      "password",
+      "totp"
+    ],
+    "timestamp": "2026-08-25T09:02:00Z",
+    "user_id": "employee36"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.21",
+    "method": "POST",
+    "path": "/workspace/benefits/review",
+    "request": "POST /workspace/benefits/review",
+    "response_status": 200,
+    "source_ip": "192.0.2.15",
+    "submitted_fields": [
+      "password",
+      "totp"
+    ],
+    "timestamp": "2026-09-06T09:02:00Z",
+    "user_id": "employee144"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.21",
+    "method": "POST",
+    "path": "/workspace/benefits/review/section-13",
+    "request": "POST /workspace/benefits/review/section-13",
+    "response_status": 500,
+    "source_ip": "192.0.2.15",
+    "submitted_fields": [
+      "password",
+      "totp"
+    ],
+    "timestamp": "2026-09-06T09:02:00Z",
+    "user_id": "employee36"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.21",
+    "method": "POST",
+    "path": "/workspace/benefits/review",
+    "request": "POST /workspace/benefits/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.15",
+    "submitted_fields": [
+      "password",
+      "totp"
+    ],
+    "timestamp": "2026-09-06T09:02:00Z",
+    "user_id": "employee36"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.21",
+    "method": "POST",
+    "path": "/workspace/benefits/review",
+    "request": "POST /workspace/benefits/review",
+    "response_status": 200,
+    "source_ip": "192.0.2.15",
+    "submitted_fields": [
+      "password",
+      "totp"
+    ],
+    "timestamp": "2026-09-06T09:02:00Z",
+    "user_id": "employee140"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.21",
+    "method": "POST",
+    "path": "/workspace/benefits/review/section-9",
+    "request": "POST /workspace/benefits/review/section-9",
+    "response_status": 500,
+    "source_ip": "192.0.2.15",
+    "submitted_fields": [
+      "password",
+      "totp"
+    ],
+    "timestamp": "2026-09-06T09:02:00Z",
+    "user_id": "employee36"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.21",
+    "method": "POST",
+    "path": "/workspace/benefits/review",
+    "request": "POST /workspace/benefits/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.15",
+    "submitted_fields": [
+      "password",
+      "totp"
+    ],
+    "timestamp": "2026-09-06T09:02:00Z",
+    "user_id": "employee148"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.21",
+    "method": "POST",
+    "path": "/workspace/benefits/review/section-1",
+    "request": "POST /workspace/benefits/review/section-1",
+    "response_status": 500,
+    "source_ip": "192.0.2.15",
+    "submitted_fields": [
+      "password",
+      "totp"
+    ],
+    "timestamp": "2026-09-06T09:02:00Z",
+    "user_id": "employee36"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.21",
+    "method": "POST",
+    "path": "/workspace/benefits/review",
+    "request": "POST /workspace/benefits/review",
+    "response_status": 200,
+    "source_ip": "192.0.2.15",
+    "submitted_fields": [
+      "password",
+      "totp"
+    ],
+    "timestamp": "2026-08-29T09:02:00Z",
+    "user_id": "employee36"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.22",
+    "method": "POST",
+    "path": "/workspace/benefits/review",
+    "request": "POST /workspace/benefits/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.15",
+    "submitted_fields": [
+      "password",
+      "totp"
+    ],
+    "timestamp": "2026-09-06T09:02:00Z",
+    "user_id": "employee139"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.21",
+    "method": "POST",
+    "path": "/workspace/benefits/review",
+    "request": "POST /workspace/benefits/review",
+    "response_status": 500,
+    "source_ip": "192.0.2.15",
+    "submitted_fields": [
+      "password",
+      "totp"
+    ],
+    "timestamp": "2026-09-06T09:02:10Z",
+    "user_id": "employee36"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.21",
+    "method": "POST",
+    "path": "/workspace/benefits/review",
+    "request": "POST /workspace/benefits/review",
+    "response_status": 200,
+    "source_ip": "192.0.2.15",
+    "submitted_fields": [
+      "password",
+      "totp"
+    ],
+    "timestamp": "2026-09-02T09:02:00Z",
+    "user_id": "employee36"
+  },
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.21",
+    "method": "POST",
+    "path": "/workspace/benefits/review",
+    "request": "POST /workspace/benefits/review",
+    "response_status": 429,
+    "source_ip": "192.0.2.15",
+    "submitted_fields": [
+      "password",
+      "totp"
+    ],
+    "timestamp": "2026-09-06T09:02:00Z",
+    "user_id": "employee136"
+  }
+]

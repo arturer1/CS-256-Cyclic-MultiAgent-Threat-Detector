@@ -1,0 +1,18 @@
+[
+  {
+    "action": "http_request",
+    "destination_ip": "198.51.100.24",
+    "destination_port": 443,
+    "method": "POST",
+    "path": "/documents/wellness/access",
+    "request": "POST /documents/wellness/access",
+    "response_status": 200,
+    "source_ip": "192.0.2.5",
+    "submitted_fields": [
+      "mfa_code",
+      "password"
+    ],
+    "timestamp": "2026-10-05T10:02:00Z",
+    "user_id": "participant_35ea350b77"
+  }
+]
