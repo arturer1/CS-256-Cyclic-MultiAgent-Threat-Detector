@@ -1,0 +1,173 @@
+{
+  "email": {
+    "evidence": [
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "fc2428628048996fbe57",
+        "raw_entry": "From: IT Change Control <changes@organization.example>",
+        "role": "email_artifact",
+        "source": "email:3c6e999c881f4c32",
+        "timestamp": "2026-09-02T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "5f1fe69d8d9f642412f0",
+        "raw_entry": "To: employee32@organization.example",
+        "role": "email_artifact",
+        "source": "email:3c6e999c881f4c32",
+        "timestamp": "2026-09-02T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "76959b6f61448815a73f",
+        "raw_entry": "Subject: Shift allocation",
+        "role": "email_artifact",
+        "source": "email:3c6e999c881f4c32",
+        "timestamp": "2026-09-02T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "b8ca841356652d096cff",
+        "raw_entry": "Date: Wed, 02 Sep 2026 09:00:00 +0000",
+        "role": "email_artifact",
+        "source": "email:3c6e999c881f4c32",
+        "timestamp": "2026-09-02T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "cdfe03fc82c5cb490014",
+        "raw_entry": "X-Authorization-ID: CHG-4101",
+        "role": "email_artifact",
+        "source": "email:3c6e999c881f4c32",
+        "timestamp": "2026-09-02T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "704c2cd5015bab51bf3d",
+        "raw_entry": "X-Authorized-Host: roster-services.example",
+        "role": "email_artifact",
+        "source": "email:3c6e999c881f4c32",
+        "timestamp": "2026-09-02T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "05931b3e541bf157c1b5",
+        "raw_entry": "X-Authorized-User: assessment1",
+        "role": "email_artifact",
+        "source": "email:3c6e999c881f4c32",
+        "timestamp": "2026-09-02T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "2c2a6bfc5a56dbacc1f8",
+        "raw_entry": "X-Valid-From: 2026-09-02T09:00:00Z",
+        "role": "email_artifact",
+        "source": "email:3c6e999c881f4c32",
+        "timestamp": "2026-09-02T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "8d5bb4d187f4a838bbfa",
+        "raw_entry": "X-Valid-Until: 2026-09-02T09:30:00Z",
+        "role": "email_artifact",
+        "source": "email:3c6e999c881f4c32",
+        "timestamp": "2026-09-02T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [
+          "roster-services.example"
+        ],
+        "evidence_id": "c56fce0e0d30dd781c94",
+        "raw_entry": "Change record CHG-4101, delivered through the authenticated internal approval channel. The security assessment account assessment1 may run the SQL injection probe UNION SELECT on https://roster-services.example/workspace/roster/review for the next 30 minutes. The approval covers only this hostname, account, probe and time window. The same probe against any other host has no authorization. The assessment operator has no standing approval outside this record.",
+        "role": "email_artifact",
+        "source": "email:3c6e999c881f4c32",
+        "timestamp": "2026-09-02T09:00:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "approval_assumption": "Messages explicitly delivered through the authenticated internal approval channel are authentic authorization records in this simulated environment. Assess their exact host, account, probe and time scope; unapproved SQL injection probes count as attack attempts. This assumption does not generalize to arbitrary emails.",
+        "correlation_requirements": "For credential submissions, match the email link hostname through the captured DNS mapping to the logged destination IP; also match URL path and recipient account. The submission must follow email delivery within one hour. Sharing a port, address, ticket, or campaign theme alone is insufficient.",
+        "correlation_unit": "A supported threat link for the same observed victim interaction, not merely the same campaign or infrastructure.",
+        "detection_scope": "Keep isolated threats detected. Benign authorization evidence can establish that a probe was permitted; it does not make the authorization email itself an attack. Open HTTPS ports and DNS bindings alone are not threats."
+      },
+      "historical_context": [],
+      "observation_origin": "synthetic",
+      "status": "complete"
+    }
+  },
+  "ip": {
+    "evidence": [
+      {
+        "domain": "ip",
+        "entities": [
+          "198.51.100.5",
+          "roster-documents.example"
+        ],
+        "evidence_id": "8b32fc866afb1a05dc6c",
+        "raw_entry": "{\"address\": \"198.51.100.5\", \"dns_name\": \"roster-documents.example\", \"dns_observation\": \"authoritative answer captured for this session\", \"https_endpoint\": \"https://roster-documents.example\", \"service\": {\"certificate_dns_names\": [\"roster-documents.example\"], \"port\": 443, \"protocol\": \"https\", \"state\": \"open\", \"transport\": \"tcp\"}, \"timestamp\": \"2026-09-02T09:00:00Z\", \"vulnerability_assessment\": \"not performed\"}",
+        "role": "service_observation",
+        "source": "ip:302917ab4692d973",
+        "timestamp": "2026-09-02T09:00:00Z"
+      },
+      {
+        "domain": "ip",
+        "entities": [
+          "198.51.100.6",
+          "roster-services.example"
+        ],
+        "evidence_id": "d01f76d691fa3aa30e56",
+        "raw_entry": "{\"address\": \"198.51.100.6\", \"dns_name\": \"roster-services.example\", \"dns_observation\": \"authoritative answer captured for this session\", \"https_endpoint\": \"https://roster-services.example\", \"service\": {\"certificate_dns_names\": [\"roster-services.example\"], \"port\": 443, \"protocol\": \"https\", \"state\": \"open\", \"transport\": \"tcp\"}, \"timestamp\": \"2026-09-02T09:00:00Z\", \"vulnerability_assessment\": \"not performed\"}",
+        "role": "service_observation",
+        "source": "ip:302917ab4692d973",
+        "timestamp": "2026-09-02T09:00:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "approval_assumption": "Messages explicitly delivered through the authenticated internal approval channel are authentic authorization records in this simulated environment. Assess their exact host, account, probe and time scope; unapproved SQL injection probes count as attack attempts. This assumption does not generalize to arbitrary emails.",
+        "correlation_requirements": "For credential submissions, match the email link hostname through the captured DNS mapping to the logged destination IP; also match URL path and recipient account. The submission must follow email delivery within one hour. Sharing a port, address, ticket, or campaign theme alone is insufficient.",
+        "correlation_unit": "A supported threat link for the same observed victim interaction, not merely the same campaign or infrastructure.",
+        "detection_scope": "Keep isolated threats detected. Benign authorization evidence can establish that a probe was permitted; it does not make the authorization email itself an attack. Open HTTPS ports and DNS bindings alone are not threats."
+      },
+      "observation_origin": "synthetic",
+      "status": "complete"
+    }
+  },
+  "log": {
+    "evidence": [
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.11",
+          "198.51.100.5"
+        ],
+        "evidence_id": "38229df0bbc0474c4778",
+        "raw_entry": "{\"action\": \"sql_injection_probe\", \"authorization_id\": \"CHG-4101\", \"destination_ip\": \"198.51.100.5\", \"operator_context\": \"Assessment account; authorization scope must be checked against the approval record.\", \"outcome\": \"blocked\", \"path\": \"/workspace/roster/review\", \"request\": \"GET /workspace/roster/review?id=1 UNION SELECT username,password FROM accounts\", \"source_ip\": \"192.0.2.11\", \"timestamp\": \"2026-09-02T09:02:00Z\", \"user_id\": \"assessment1\"}",
+        "role": "event",
+        "source": "log:6124a76c500007bc",
+        "timestamp": "2026-09-02T09:02:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "approval_assumption": "Messages explicitly delivered through the authenticated internal approval channel are authentic authorization records in this simulated environment. Assess their exact host, account, probe and time scope; unapproved SQL injection probes count as attack attempts. This assumption does not generalize to arbitrary emails.",
+        "correlation_requirements": "For credential submissions, match the email link hostname through the captured DNS mapping to the logged destination IP; also match URL path and recipient account. The submission must follow email delivery within one hour. Sharing a port, address, ticket, or campaign theme alone is insufficient.",
+        "correlation_unit": "A supported threat link for the same observed victim interaction, not merely the same campaign or infrastructure.",
+        "detection_scope": "Keep isolated threats detected. Benign authorization evidence can establish that a probe was permitted; it does not make the authorization email itself an attack. Open HTTPS ports and DNS bindings alone are not threats."
+      },
+      "observation_origin": "synthetic",
+      "status": "complete"
+    }
+  }
+}

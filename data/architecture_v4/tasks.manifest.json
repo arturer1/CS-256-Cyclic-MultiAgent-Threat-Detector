@@ -1,0 +1,16 @@
+{
+  "annotation_policy": "receiver_timed_policy_v1",
+  "cases": 468,
+  "dataset_sha256": "b316b5da9fcc75b1b07ad79db95889ba69304f2be2075c64ff3e20f61158090a",
+  "families": 18,
+  "holdout_status": "Derived from inspected families; not a pristine final test.",
+  "parent_dataset_sha256": "aebc5726ad42424a4c292d3a1214e87b217ece2d2756b983e2fa2bca3b0114ee",
+  "schema_version": 9,
+  "scope": "Complete explicit synthetic receiver/binding-clock candidate; no real receiver capture or independently human-validated truth.",
+  "source_kind": "synthetic",
+  "splits": {
+    "development": 78,
+    "test": 312,
+    "validation": 78
+  }
+}

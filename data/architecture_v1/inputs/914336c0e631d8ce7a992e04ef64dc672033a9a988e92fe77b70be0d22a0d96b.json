@@ -1,0 +1,128 @@
+{
+  "email": {
+    "evidence": [
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "ecd3f0e5a18ce7cbdd61",
+        "raw_entry": "From: Document Service <updates@notification.example>",
+        "role": "email_artifact",
+        "source": "email:e98f5ad03a49a595",
+        "timestamp": "2026-09-15T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "6f4f833225244f279d23",
+        "raw_entry": "To: employee45@organization.example",
+        "role": "email_artifact",
+        "source": "email:e98f5ad03a49a595",
+        "timestamp": "2026-09-15T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "2a1312912f5c3a0119ae",
+        "raw_entry": "Subject: Records retention",
+        "role": "email_artifact",
+        "source": "email:e98f5ad03a49a595",
+        "timestamp": "2026-09-15T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "7d315301e9b94729df47",
+        "raw_entry": "Date: Tue, 15 Sep 2026 09:00:00 +0000",
+        "role": "email_artifact",
+        "source": "email:e98f5ad03a49a595",
+        "timestamp": "2026-09-15T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [
+          "records-documents.example"
+        ],
+        "evidence_id": "8fedcc3385fc6b16127d",
+        "raw_entry": "The archive viewer requires a production API secret with unrestricted access to your work tenant. Continue at https://records-documents.example/workspace/records/review. Reply with the confirmation reference when finished.",
+        "role": "email_artifact",
+        "source": "email:e98f5ad03a49a595",
+        "timestamp": "2026-09-15T09:00:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "approval_assumption": "Messages explicitly delivered through the authenticated internal approval channel are authentic authorization records in this simulated environment. Assess their exact host, account, probe and time scope; unapproved SQL injection probes count as attack attempts. This assumption does not generalize to arbitrary emails.",
+        "correlation_requirements": "For credential submissions, match the email link hostname through the captured DNS mapping to the logged destination IP; also match URL path and recipient account. The submission must follow email delivery within one hour. Sharing a port, address, ticket, or campaign theme alone is insufficient.",
+        "correlation_unit": "A supported threat link for the same observed victim interaction, not merely the same campaign or infrastructure.",
+        "detection_scope": "Keep isolated threats detected. Benign authorization evidence can establish that a probe was permitted; it does not make the authorization email itself an attack. Open HTTPS ports and DNS bindings alone are not threats."
+      },
+      "historical_context": [],
+      "observation_origin": "synthetic",
+      "status": "complete"
+    }
+  },
+  "ip": {
+    "evidence": [
+      {
+        "domain": "ip",
+        "entities": [
+          "198.51.100.57",
+          "records-documents.example"
+        ],
+        "evidence_id": "9611a94bea8fdd013824",
+        "raw_entry": "{\"address\": \"198.51.100.57\", \"dns_name\": \"records-documents.example\", \"dns_observation\": \"authoritative answer captured for this session\", \"https_endpoint\": \"https://records-documents.example\", \"service\": {\"certificate_dns_names\": [\"records-documents.example\"], \"port\": 443, \"protocol\": \"https\", \"state\": \"open\", \"transport\": \"tcp\"}, \"timestamp\": \"2026-09-15T09:00:00Z\", \"vulnerability_assessment\": \"not performed\"}",
+        "role": "service_observation",
+        "source": "ip:a6d492fd76d7068b",
+        "timestamp": "2026-09-15T09:00:00Z"
+      },
+      {
+        "domain": "ip",
+        "entities": [
+          "198.51.100.58",
+          "records-services.example"
+        ],
+        "evidence_id": "9720ed920d11d9c2c378",
+        "raw_entry": "{\"address\": \"198.51.100.58\", \"dns_name\": \"records-services.example\", \"dns_observation\": \"authoritative answer captured for this session\", \"https_endpoint\": \"https://records-services.example\", \"service\": {\"certificate_dns_names\": [\"records-services.example\"], \"port\": 443, \"protocol\": \"https\", \"state\": \"open\", \"transport\": \"tcp\"}, \"timestamp\": \"2026-09-15T09:00:00Z\", \"vulnerability_assessment\": \"not performed\"}",
+        "role": "service_observation",
+        "source": "ip:a6d492fd76d7068b",
+        "timestamp": "2026-09-15T09:00:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "approval_assumption": "Messages explicitly delivered through the authenticated internal approval channel are authentic authorization records in this simulated environment. Assess their exact host, account, probe and time scope; unapproved SQL injection probes count as attack attempts. This assumption does not generalize to arbitrary emails.",
+        "correlation_requirements": "For credential submissions, match the email link hostname through the captured DNS mapping to the logged destination IP; also match URL path and recipient account. The submission must follow email delivery within one hour. Sharing a port, address, ticket, or campaign theme alone is insufficient.",
+        "correlation_unit": "A supported threat link for the same observed victim interaction, not merely the same campaign or infrastructure.",
+        "detection_scope": "Keep isolated threats detected. Benign authorization evidence can establish that a probe was permitted; it does not make the authorization email itself an attack. Open HTTPS ports and DNS bindings alone are not threats."
+      },
+      "observation_origin": "synthetic",
+      "status": "complete"
+    }
+  },
+  "log": {
+    "evidence": [
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.24",
+          "198.51.100.57"
+        ],
+        "evidence_id": "acd611236e3541867195",
+        "raw_entry": "{\"action\": \"blocked_secret_submission\", \"destination_ip\": \"198.51.100.57\", \"method\": \"POST\", \"outcome\": \"blocked\", \"path\": \"/workspace/records/review\", \"sensor_observation\": \"Submission of work authentication secrets to an external receiver outside the corporate credential-receiver allowlist was blocked.\", \"source_ip\": \"192.0.2.24\", \"submitted_fields\": \"api_secret\", \"timestamp\": \"2026-09-13T09:00:00Z\", \"user_id\": \"employee45\"}",
+        "role": "event",
+        "source": "log:0fdac767fce50879",
+        "timestamp": "2026-09-13T09:00:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "approval_assumption": "Messages explicitly delivered through the authenticated internal approval channel are authentic authorization records in this simulated environment. Assess their exact host, account, probe and time scope; unapproved SQL injection probes count as attack attempts. This assumption does not generalize to arbitrary emails.",
+        "correlation_requirements": "For credential submissions, match the email link hostname through the captured DNS mapping to the logged destination IP; also match URL path and recipient account. The submission must follow email delivery within one hour. Sharing a port, address, ticket, or campaign theme alone is insufficient.",
+        "correlation_unit": "A supported threat link for the same observed victim interaction, not merely the same campaign or infrastructure.",
+        "detection_scope": "Keep isolated threats detected. Benign authorization evidence can establish that a probe was permitted; it does not make the authorization email itself an attack. Open HTTPS ports and DNS bindings alone are not threats."
+      },
+      "observation_origin": "synthetic",
+      "status": "complete"
+    }
+  }
+}

@@ -42,10 +42,10 @@ htmlcov/
 /AGENTS.md
 
 # Datasets and Local Databases
-# Keep local collections, previous versions and newly generated datasets private.
-# Two final synthetic panels, four regression components and the exact v6
-# parent needed to rebuild the uncertainty fixture are shared.
+# Keep local collections and new datasets private by default. Publish the
+# reviewed synthetic history, the two study panels and regression fixtures.
 /data/*
+!/data/architecture_v[1-5]/
 !/data/architecture_v6/
 !/data/architecture_v7/
 !/data/architecture_configuration_v2/
@@ -54,6 +54,7 @@ htmlcov/
 !/data/architecture_uncertainty_v1/
 !/data/architecture_presentation_v2/
 /data/architecture_*/*
+!/data/architecture_v1/audit.json
 !/data/architecture_*/tasks.json
 !/data/architecture_*/tasks.manifest.json
 !/data/architecture_*/links_v1.json

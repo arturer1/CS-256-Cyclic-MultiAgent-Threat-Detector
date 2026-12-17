@@ -1,0 +1,21 @@
+{
+  "annotation_policy": "exact_action_scope_v1",
+  "cases": 468,
+  "dataset_sha256": "539097aef4943c4dc774c64ad0cccea0f2924362b655785b5f160a1a10602ef6",
+  "families": 18,
+  "holdout_status": "Derived from previously inspected architecture_v1 families; not a pristine final holdout.",
+  "limitations": [
+    "L02 binding freshness and L09 receiver-time gaps remain.",
+    "Synthetic approval authenticity remains stipulated.",
+    "Original generation shortcuts/limited mechanisms remain; this revision repairs action scope only."
+  ],
+  "parent_dataset_sha256": "93f4717e1f0e3b31857847fa9a0e95a6ff71e932c686f8c0200cd940baac96e8",
+  "review_status": "Independent policy/case review pending; code/mutation checks only.",
+  "schema_version": 7,
+  "source_kind": "synthetic",
+  "splits": {
+    "development": 78,
+    "test": 312,
+    "validation": 78
+  }
+}

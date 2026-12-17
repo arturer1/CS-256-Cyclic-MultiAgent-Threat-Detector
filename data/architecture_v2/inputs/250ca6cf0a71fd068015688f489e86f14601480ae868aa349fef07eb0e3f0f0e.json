@@ -1,0 +1,215 @@
+{
+  "email": {
+    "evidence": [
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "6e2cfa221517511113bf",
+        "raw_entry": "From: IT Change Control <changes@organization.example>",
+        "role": "email_artifact",
+        "source": "email:2b9c65fed2fac373",
+        "timestamp": "2026-09-04T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "7b75776cf88e3d41f485",
+        "raw_entry": "To: employee34@organization.example",
+        "role": "email_artifact",
+        "source": "email:2b9c65fed2fac373",
+        "timestamp": "2026-09-04T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "02529ba800ff6467f862",
+        "raw_entry": "Subject: Travel reimbursement",
+        "role": "email_artifact",
+        "source": "email:2b9c65fed2fac373",
+        "timestamp": "2026-09-04T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "df43a880aa9de8e9d01e",
+        "raw_entry": "Date: Fri, 04 Sep 2026 09:00:00 +0000",
+        "role": "email_artifact",
+        "source": "email:2b9c65fed2fac373",
+        "timestamp": "2026-09-04T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "f56a8bf18ac49ecb026c",
+        "raw_entry": "X-Authorization-ID: CHG-4103",
+        "role": "email_artifact",
+        "source": "email:2b9c65fed2fac373",
+        "timestamp": "2026-09-04T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "2ba7e4300db2bcbe9e35",
+        "raw_entry": "X-Authorized-Host: travel-documents.example",
+        "role": "email_artifact",
+        "source": "email:2b9c65fed2fac373",
+        "timestamp": "2026-09-04T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "56fb41277bda9a216409",
+        "raw_entry": "X-Authorized-User: assessment3",
+        "role": "email_artifact",
+        "source": "email:2b9c65fed2fac373",
+        "timestamp": "2026-09-04T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "8a840c1315354fc545a3",
+        "raw_entry": "X-Valid-From: 2026-09-04T09:00:00Z",
+        "role": "email_artifact",
+        "source": "email:2b9c65fed2fac373",
+        "timestamp": "2026-09-04T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "45dc0eed978bc7b02c78",
+        "raw_entry": "X-Valid-Until: 2026-09-04T09:30:00Z",
+        "role": "email_artifact",
+        "source": "email:2b9c65fed2fac373",
+        "timestamp": "2026-09-04T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "67d9a3f4932699d0332d",
+        "raw_entry": "X-Authorized-Action: sql_injection_probe",
+        "role": "email_artifact",
+        "source": "email:2b9c65fed2fac373",
+        "timestamp": "2026-09-04T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "c1455170b9bd12fbe425",
+        "raw_entry": "X-Authorized-Method: GET",
+        "role": "email_artifact",
+        "source": "email:2b9c65fed2fac373",
+        "timestamp": "2026-09-04T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "3dca29aa67beb56c94e2",
+        "raw_entry": "X-Authorized-Path: /workspace/travel/review",
+        "role": "email_artifact",
+        "source": "email:2b9c65fed2fac373",
+        "timestamp": "2026-09-04T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "6aadc796075a8850e7d2",
+        "raw_entry": "X-Authorized-Request: GET /workspace/travel/review?id=1 UNION SELECT username,password FROM accounts",
+        "role": "email_artifact",
+        "source": "email:2b9c65fed2fac373",
+        "timestamp": "2026-09-04T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [
+          "travel-documents.example"
+        ],
+        "evidence_id": "81e93fe76a7d2efdfc65",
+        "raw_entry": "Change record CHG-4103, delivered through the authenticated internal approval channel. The security assessment account assessment3 may run the SQL injection probe UNION SELECT on https://travel-documents.example/workspace/travel/review for the next 30 minutes. The approval covers only this hostname, account, probe and time window. The same probe against any other host has no authorization. The assessment operator has no standing approval outside this record.",
+        "role": "email_artifact",
+        "source": "email:2b9c65fed2fac373",
+        "timestamp": "2026-09-04T09:00:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "approval_assumption": "Messages explicitly delivered through the authenticated internal approval channel are authentic authorization records in this simulated environment. Assess their exact host, account, probe and time scope; unapproved SQL injection probes count as attack attempts. This assumption does not generalize to arbitrary emails.",
+        "correlation_requirements": "For credential submissions, match the email link hostname through the captured DNS mapping to the logged destination IP; also match URL path and recipient account. The submission must follow email delivery within one hour. Sharing a port, address, ticket, or campaign theme alone is insufficient.",
+        "correlation_unit": "A supported threat link for the same observed victim interaction, not merely the same campaign or infrastructure.",
+        "detection_scope": "Keep isolated threats detected. Benign authorization evidence can establish that a probe was permitted; it does not make the authorization email itself an attack. Open HTTPS ports and DNS bindings alone are not threats.",
+        "exact_approval_scope": "In this simulation, the trusted approval specifies the exact action, HTTP method, path and request in X-Authorized-* headers, in addition to hostname, user, reference and inclusive validity window. Every scope dimension must match. Permission for one request does not permit another action or payload.",
+        "outcome_limit": "An unapproved execution is a policy-defined attempt, not proof of successful compromise. All records, including bindings and approval trust, are synthetic."
+      },
+      "historical_context": [],
+      "observation_origin": "synthetic",
+      "status": "complete"
+    }
+  },
+  "ip": {
+    "evidence": [
+      {
+        "domain": "ip",
+        "entities": [
+          "198.51.100.13",
+          "travel-documents.example"
+        ],
+        "evidence_id": "ffbc0ea2bae738b8987f",
+        "raw_entry": "{\"address\": \"198.51.100.13\", \"dns_name\": \"travel-documents.example\", \"dns_observation\": \"authoritative answer captured for this session\", \"https_endpoint\": \"https://travel-documents.example\", \"service\": {\"certificate_dns_names\": [\"travel-documents.example\"], \"port\": 443, \"protocol\": \"https\", \"state\": \"open\", \"transport\": \"tcp\"}, \"timestamp\": \"2026-09-04T09:00:00Z\", \"vulnerability_assessment\": \"not performed\"}",
+        "role": "service_observation",
+        "source": "ip:2f551f50c10d90c3",
+        "timestamp": "2026-09-04T09:00:00Z"
+      },
+      {
+        "domain": "ip",
+        "entities": [
+          "198.51.100.14",
+          "travel-services.example"
+        ],
+        "evidence_id": "b1c2d836f3199f37a500",
+        "raw_entry": "{\"address\": \"198.51.100.14\", \"dns_name\": \"travel-services.example\", \"dns_observation\": \"authoritative answer captured for this session\", \"https_endpoint\": \"https://travel-services.example\", \"service\": {\"certificate_dns_names\": [\"travel-services.example\"], \"port\": 443, \"protocol\": \"https\", \"state\": \"open\", \"transport\": \"tcp\"}, \"timestamp\": \"2026-09-04T09:00:00Z\", \"vulnerability_assessment\": \"not performed\"}",
+        "role": "service_observation",
+        "source": "ip:2f551f50c10d90c3",
+        "timestamp": "2026-09-04T09:00:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "approval_assumption": "Messages explicitly delivered through the authenticated internal approval channel are authentic authorization records in this simulated environment. Assess their exact host, account, probe and time scope; unapproved SQL injection probes count as attack attempts. This assumption does not generalize to arbitrary emails.",
+        "correlation_requirements": "For credential submissions, match the email link hostname through the captured DNS mapping to the logged destination IP; also match URL path and recipient account. The submission must follow email delivery within one hour. Sharing a port, address, ticket, or campaign theme alone is insufficient.",
+        "correlation_unit": "A supported threat link for the same observed victim interaction, not merely the same campaign or infrastructure.",
+        "detection_scope": "Keep isolated threats detected. Benign authorization evidence can establish that a probe was permitted; it does not make the authorization email itself an attack. Open HTTPS ports and DNS bindings alone are not threats.",
+        "exact_approval_scope": "In this simulation, the trusted approval specifies the exact action, HTTP method, path and request in X-Authorized-* headers, in addition to hostname, user, reference and inclusive validity window. Every scope dimension must match. Permission for one request does not permit another action or payload.",
+        "outcome_limit": "An unapproved execution is a policy-defined attempt, not proof of successful compromise. All records, including bindings and approval trust, are synthetic."
+      },
+      "observation_origin": "synthetic",
+      "status": "complete"
+    }
+  },
+  "log": {
+    "evidence": [
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.13",
+          "198.51.100.13"
+        ],
+        "evidence_id": "145d773d90188b814174",
+        "raw_entry": "{\"action\": \"sql_injection_probe\", \"authorization_id\": \"CHG-4103\", \"destination_ip\": \"198.51.100.13\", \"method\": \"POST\", \"operator_context\": \"Assessment account; authorization scope must be checked against the approval record.\", \"outcome\": \"blocked\", \"path\": \"/workspace/travel/review\", \"request\": \"POST /workspace/travel/review?id=1 UNION SELECT username,password FROM accounts\", \"source_ip\": \"192.0.2.13\", \"timestamp\": \"2026-09-04T09:02:00Z\", \"user_id\": \"assessment3\"}",
+        "role": "event",
+        "source": "log:f9580e4204056f9a",
+        "timestamp": "2026-09-04T09:02:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "approval_assumption": "Messages explicitly delivered through the authenticated internal approval channel are authentic authorization records in this simulated environment. Assess their exact host, account, probe and time scope; unapproved SQL injection probes count as attack attempts. This assumption does not generalize to arbitrary emails.",
+        "correlation_requirements": "For credential submissions, match the email link hostname through the captured DNS mapping to the logged destination IP; also match URL path and recipient account. The submission must follow email delivery within one hour. Sharing a port, address, ticket, or campaign theme alone is insufficient.",
+        "correlation_unit": "A supported threat link for the same observed victim interaction, not merely the same campaign or infrastructure.",
+        "detection_scope": "Keep isolated threats detected. Benign authorization evidence can establish that a probe was permitted; it does not make the authorization email itself an attack. Open HTTPS ports and DNS bindings alone are not threats.",
+        "exact_approval_scope": "In this simulation, the trusted approval specifies the exact action, HTTP method, path and request in X-Authorized-* headers, in addition to hostname, user, reference and inclusive validity window. Every scope dimension must match. Permission for one request does not permit another action or payload.",
+        "outcome_limit": "An unapproved execution is a policy-defined attempt, not proof of successful compromise. All records, including bindings and approval trust, are synthetic."
+      },
+      "observation_origin": "synthetic",
+      "status": "complete"
+    }
+  }
+}

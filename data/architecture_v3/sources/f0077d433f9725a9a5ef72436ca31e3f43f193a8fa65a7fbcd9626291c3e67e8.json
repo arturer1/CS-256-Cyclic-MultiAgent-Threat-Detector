@@ -1,0 +1,14 @@
+[
+  {
+    "action": "blocked_secret_submission",
+    "destination_ip": "198.51.100.17",
+    "method": "POST",
+    "outcome": "blocked",
+    "path": "/workspace/legal/review",
+    "sensor_observation": "Submission of work authentication secrets to an external receiver outside the corporate credential-receiver allowlist was blocked.",
+    "source_ip": "192.0.2.14",
+    "submitted_fields": "private_key",
+    "timestamp": "2026-09-03T09:00:00Z",
+    "user_id": "employee35"
+  }
+]

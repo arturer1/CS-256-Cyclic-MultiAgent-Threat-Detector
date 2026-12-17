@@ -1,0 +1,13 @@
+[
+  {
+    "action": "document_fetch",
+    "destination_ip": "198.51.100.50",
+    "outcome": "success",
+    "path": "/workspace/conference/review",
+    "request": "GET /workspace/conference/review",
+    "source_ip": "192.0.2.22",
+    "status_code": 200,
+    "timestamp": "2026-09-13T09:02:00Z",
+    "user_id": "other12"
+  }
+]

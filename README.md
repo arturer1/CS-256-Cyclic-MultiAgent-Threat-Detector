@@ -66,6 +66,20 @@ The dry run checks 78 development cases and the tests use mock models. Neither c
 
 With near-maximum mock responses, the optional presentation dataset exceeds the 16,000-token input limit at synthesis. The [evidence-access test](tests/test_evidence_access_runtime.py) reached 16,363 estimated tokens with reversed evidence order. The [presentation test](tests/test_presentation_runtime.py) reached 16,382 in the extra-identity view in each condition. The workflow rejected these requests locally. These tests remain in the suite. Neither final panel uses the presentation dataset.
 
+## Controlled dataset history
+
+The seven versions reuse the same 18 synthetic narrative families. Each directory includes a task list, a manifest, source records and the inputs prepared for the agents. The first audit for each version records the SHA-256 digest of its `tasks.json`. Earlier versions preserve the original limitations and labels. Only the 312 test cases from V7 contributed to the controlled study. The supporting study used [configuration V2](data/architecture_configuration_v2/).
+
+| Version | Cases | Change | First audit |
+| --- | ---: | --- | --- |
+| [V1](data/architecture_v1/) | 360 | Introduced destination binding, authorization and control scenarios. | [000](docs/audit-history/iterations/iteration_000.md) |
+| [V2](data/architecture_v2/) | 468 | Added six authorization scope variations per family. | [007](docs/audit-history/iterations/iteration_007.md) |
+| [V3](data/architecture_v3/) | 468 | Added validity intervals to hostname and address mappings. | [009](docs/audit-history/iterations/iteration_009.md) |
+| [V4](data/architecture_v4/) | 468 | Recorded email delivery time separately from the sender's timestamp. | [010](docs/audit-history/iterations/iteration_010.md) |
+| [V5](data/architecture_v5/) | 468 | Removed a closing sentence that appeared only in malicious emails. | [025](docs/audit-history/iterations/iteration_025.md) |
+| [V6](data/architecture_v6/) | 468 | Replaced preclassified log entries with simulated HTTP requests. | [026](docs/audit-history/iterations/iteration_026.md) |
+| [V7](data/architecture_v7/) | 468 | Added repeated events, competing requests and historical network mappings. | [027](docs/audit-history/iterations/iteration_027.md) |
+
 ## Repository guide
 
 - [Audit history](docs/audit-history/README.md) links all 97 reviews. The [experimental closeout](docs/audit-history/EXPERIMENTAL_CLOSEOUT.md) and [final issue register](docs/audit-history/issue_register_096.json) explain which issues were resolved, which remain open and where the conclusions are limited.

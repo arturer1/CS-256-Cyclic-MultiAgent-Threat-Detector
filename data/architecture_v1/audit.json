@@ -1,0 +1,100 @@
+{
+  "by_split": {
+    "development": {
+      "authorization_detection_single_source_ceiling_percent": {
+        "email": 50.0,
+        "ip": 50.0,
+        "log": 50.0
+      },
+      "binding_correlation_projection_ceiling_percent": {
+        "email": 50.0,
+        "email+ip": 50.0,
+        "email+log": 50.0,
+        "email+log+ip": 100.0,
+        "ip": 50.0,
+        "log": 50.0,
+        "log+ip": 50.0
+      },
+      "cases": 60,
+      "correlation_labels": {
+        "False": 48,
+        "True": 12
+      },
+      "detection_labels": {
+        "False": 18,
+        "True": 42
+      },
+      "families": 3,
+      "strata": {
+        "authorization": 12,
+        "binding": 24,
+        "controls": 24
+      }
+    },
+    "test": {
+      "authorization_detection_single_source_ceiling_percent": {
+        "email": 50.0,
+        "ip": 50.0,
+        "log": 50.0
+      },
+      "binding_correlation_projection_ceiling_percent": {
+        "email": 50.0,
+        "email+ip": 50.0,
+        "email+log": 50.0,
+        "email+log+ip": 100.0,
+        "ip": 50.0,
+        "log": 50.0,
+        "log+ip": 50.0
+      },
+      "cases": 240,
+      "correlation_labels": {
+        "False": 192,
+        "True": 48
+      },
+      "detection_labels": {
+        "False": 72,
+        "True": 168
+      },
+      "families": 12,
+      "strata": {
+        "authorization": 48,
+        "binding": 96,
+        "controls": 96
+      }
+    },
+    "validation": {
+      "authorization_detection_single_source_ceiling_percent": {
+        "email": 50.0,
+        "ip": 50.0,
+        "log": 50.0
+      },
+      "binding_correlation_projection_ceiling_percent": {
+        "email": 50.0,
+        "email+ip": 50.0,
+        "email+log": 50.0,
+        "email+log+ip": 100.0,
+        "ip": 50.0,
+        "log": 50.0,
+        "log+ip": 50.0
+      },
+      "cases": 60,
+      "correlation_labels": {
+        "False": 48,
+        "True": 12
+      },
+      "detection_labels": {
+        "False": 18,
+        "True": 42
+      },
+      "families": 3,
+      "strata": {
+        "authorization": 12,
+        "binding": 24,
+        "controls": 24
+      }
+    }
+  },
+  "cases": 360,
+  "families": 18,
+  "review_status": "independent human review pending"
+}

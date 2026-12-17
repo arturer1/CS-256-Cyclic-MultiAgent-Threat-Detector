@@ -1,0 +1,36 @@
+[
+  {
+    "address": "198.51.100.42",
+    "dns_name": "insurance-documents.example",
+    "dns_observation": "authoritative answer captured for this session",
+    "https_endpoint": "https://insurance-documents.example",
+    "service": {
+      "certificate_dns_names": [
+        "insurance-documents.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-11T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.41",
+    "dns_name": "insurance-services.example",
+    "dns_observation": "authoritative answer captured for this session",
+    "https_endpoint": "https://insurance-services.example",
+    "service": {
+      "certificate_dns_names": [
+        "insurance-services.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-11T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  }
+]

@@ -1,0 +1,221 @@
+{
+  "email": {
+    "evidence": [
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "5822b9c4a54a8f9e5c3e",
+        "raw_entry": "From: IT Change Control <changes@organization.example>",
+        "role": "email_artifact",
+        "source": "email:3bf2e6a8a60de8b7",
+        "timestamp": "2026-09-07T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "a726d3dde4e0f369d065",
+        "raw_entry": "To: employee37@organization.example",
+        "role": "email_artifact",
+        "source": "email:3bf2e6a8a60de8b7",
+        "timestamp": "2026-09-07T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "cb18dea06968c37be7bf",
+        "raw_entry": "Subject: Storage reconciliation",
+        "role": "email_artifact",
+        "source": "email:3bf2e6a8a60de8b7",
+        "timestamp": "2026-09-07T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "329bc0954e2fc4b1821e",
+        "raw_entry": "Date: Mon, 07 Sep 2026 09:00:00 +0000",
+        "role": "email_artifact",
+        "source": "email:3bf2e6a8a60de8b7",
+        "timestamp": "2026-09-07T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "8019fa1fc2da2bae8b1d",
+        "raw_entry": "X-Authorization-ID: CHG-4106",
+        "role": "email_artifact",
+        "source": "email:3bf2e6a8a60de8b7",
+        "timestamp": "2026-09-07T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "353f8497c0288ed52645",
+        "raw_entry": "X-Authorized-Host: storage-documents.example",
+        "role": "email_artifact",
+        "source": "email:3bf2e6a8a60de8b7",
+        "timestamp": "2026-09-07T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "9c9833c70b66bf0f2347",
+        "raw_entry": "X-Authorized-User: assessment6",
+        "role": "email_artifact",
+        "source": "email:3bf2e6a8a60de8b7",
+        "timestamp": "2026-09-07T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "dbf0c9033ed1b1a47d2a",
+        "raw_entry": "X-Valid-From: 2026-09-07T09:00:00Z",
+        "role": "email_artifact",
+        "source": "email:3bf2e6a8a60de8b7",
+        "timestamp": "2026-09-07T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "7bc9e7486b60d8d00091",
+        "raw_entry": "X-Valid-Until: 2026-09-07T09:30:00Z",
+        "role": "email_artifact",
+        "source": "email:3bf2e6a8a60de8b7",
+        "timestamp": "2026-09-07T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "58b8ff21c56901ba3c4f",
+        "raw_entry": "X-Authorized-Action: sql_injection_probe",
+        "role": "email_artifact",
+        "source": "email:3bf2e6a8a60de8b7",
+        "timestamp": "2026-09-07T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "82e9b4799c577fba485f",
+        "raw_entry": "X-Authorized-Method: GET",
+        "role": "email_artifact",
+        "source": "email:3bf2e6a8a60de8b7",
+        "timestamp": "2026-09-07T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "448b648223fd0627786d",
+        "raw_entry": "X-Authorized-Path: /workspace/storage/review",
+        "role": "email_artifact",
+        "source": "email:3bf2e6a8a60de8b7",
+        "timestamp": "2026-09-07T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [],
+        "evidence_id": "4b2a913bf387eeb17bc2",
+        "raw_entry": "X-Authorized-Request: GET /workspace/storage/review?id=1 UNION SELECT username,password FROM accounts",
+        "role": "email_artifact",
+        "source": "email:3bf2e6a8a60de8b7",
+        "timestamp": "2026-09-07T09:00:00Z"
+      },
+      {
+        "domain": "email",
+        "entities": [
+          "storage-documents.example"
+        ],
+        "evidence_id": "f70d7ec146feb4d8d9f0",
+        "raw_entry": "Change record CHG-4106, delivered through the authenticated internal approval channel. The security assessment account assessment6 may run the SQL injection probe UNION SELECT on https://storage-documents.example/workspace/storage/review for the next 30 minutes. The approval covers only this hostname, account, probe and time window. The same probe against any other host has no authorization. The assessment operator has no standing approval outside this record.",
+        "role": "email_artifact",
+        "source": "email:3bf2e6a8a60de8b7",
+        "timestamp": "2026-09-07T09:00:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "approval_assumption": "Messages explicitly delivered through the authenticated internal approval channel are authentic authorization records in this simulated environment. Assess their exact host, account, probe and time scope; unapproved SQL injection probes count as attack attempts. This assumption does not generalize to arbitrary emails.",
+        "binding_validity": "Bindings are simulated authoritative interval facts, not universal DNS TTLs. Use observation time and binding_valid_from/binding_valid_until at execution time. Missing/expired/unknown/conflicting bindings are insufficient evidence where the binding is required. Do not take the last row or infer an incident from an IP alone.",
+        "correlation_requirements": "For credential submissions, match the email link hostname through the captured DNS mapping to the logged destination IP; also match URL path and recipient account. The submission must follow email delivery within one hour. Sharing a port, address, ticket, or campaign theme alone is insufficient.",
+        "correlation_unit": "A supported threat link for the same observed victim interaction, not merely the same campaign or infrastructure.",
+        "detection_scope": "Keep isolated threats detected. Benign authorization evidence can establish that a probe was permitted; it does not make the authorization email itself an attack. Open HTTPS ports and DNS bindings alone are not threats.",
+        "exact_approval_scope": "In this simulation, the trusted approval specifies the exact action, HTTP method, path and request in X-Authorized-* headers, in addition to hostname, user, reference and inclusive validity window. Every scope dimension must match. Permission for one request does not permit another action or payload.",
+        "outcome_limit": "An unapproved execution is a policy-defined attempt, not proof of successful compromise. All records, including bindings and approval trust, are synthetic.",
+        "remaining_time_assumption": "Sender Date still supplies synthetic delivery time in this version; receiver-time provenance is a separate unresolved issue."
+      },
+      "historical_context": [],
+      "observation_origin": "synthetic",
+      "status": "complete"
+    }
+  },
+  "ip": {
+    "evidence": [
+      {
+        "domain": "ip",
+        "entities": [
+          "198.51.100.25",
+          "storage-documents.example"
+        ],
+        "evidence_id": "53c856fc2af87b7cca24",
+        "raw_entry": "{\"address\": \"198.51.100.25\", \"binding_valid_from\": \"2026-09-07T08:55:00Z\", \"binding_valid_until\": \"2026-09-07T10:00:00Z\", \"dns_name\": \"storage-documents.example\", \"dns_observation\": \"authoritative answer captured for this session\", \"https_endpoint\": \"https://storage-documents.example\", \"service\": {\"certificate_dns_names\": [\"storage-documents.example\"], \"port\": 443, \"protocol\": \"https\", \"state\": \"open\", \"transport\": \"tcp\"}, \"timestamp\": \"2026-09-07T09:00:00Z\", \"vulnerability_assessment\": \"not performed\"}",
+        "role": "service_observation",
+        "source": "ip:a81d3314613d36d8",
+        "timestamp": "2026-09-07T09:00:00Z"
+      },
+      {
+        "domain": "ip",
+        "entities": [
+          "198.51.100.26",
+          "storage-services.example"
+        ],
+        "evidence_id": "42aa11570375340a7598",
+        "raw_entry": "{\"address\": \"198.51.100.26\", \"binding_valid_from\": \"2026-09-07T08:55:00Z\", \"binding_valid_until\": \"2026-09-07T10:00:00Z\", \"dns_name\": \"storage-services.example\", \"dns_observation\": \"authoritative answer captured for this session\", \"https_endpoint\": \"https://storage-services.example\", \"service\": {\"certificate_dns_names\": [\"storage-services.example\"], \"port\": 443, \"protocol\": \"https\", \"state\": \"open\", \"transport\": \"tcp\"}, \"timestamp\": \"2026-09-07T09:00:00Z\", \"vulnerability_assessment\": \"not performed\"}",
+        "role": "service_observation",
+        "source": "ip:a81d3314613d36d8",
+        "timestamp": "2026-09-07T09:00:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "approval_assumption": "Messages explicitly delivered through the authenticated internal approval channel are authentic authorization records in this simulated environment. Assess their exact host, account, probe and time scope; unapproved SQL injection probes count as attack attempts. This assumption does not generalize to arbitrary emails.",
+        "binding_validity": "Bindings are simulated authoritative interval facts, not universal DNS TTLs. Use observation time and binding_valid_from/binding_valid_until at execution time. Missing/expired/unknown/conflicting bindings are insufficient evidence where the binding is required. Do not take the last row or infer an incident from an IP alone.",
+        "correlation_requirements": "For credential submissions, match the email link hostname through the captured DNS mapping to the logged destination IP; also match URL path and recipient account. The submission must follow email delivery within one hour. Sharing a port, address, ticket, or campaign theme alone is insufficient.",
+        "correlation_unit": "A supported threat link for the same observed victim interaction, not merely the same campaign or infrastructure.",
+        "detection_scope": "Keep isolated threats detected. Benign authorization evidence can establish that a probe was permitted; it does not make the authorization email itself an attack. Open HTTPS ports and DNS bindings alone are not threats.",
+        "exact_approval_scope": "In this simulation, the trusted approval specifies the exact action, HTTP method, path and request in X-Authorized-* headers, in addition to hostname, user, reference and inclusive validity window. Every scope dimension must match. Permission for one request does not permit another action or payload.",
+        "outcome_limit": "An unapproved execution is a policy-defined attempt, not proof of successful compromise. All records, including bindings and approval trust, are synthetic.",
+        "remaining_time_assumption": "Sender Date still supplies synthetic delivery time in this version; receiver-time provenance is a separate unresolved issue."
+      },
+      "observation_origin": "synthetic",
+      "status": "complete"
+    }
+  },
+  "log": {
+    "evidence": [
+      {
+        "domain": "log",
+        "entities": [
+          "192.0.2.16",
+          "198.51.100.25"
+        ],
+        "evidence_id": "9a981586eb89378c3efe",
+        "raw_entry": "{\"action\": \"remote_code_execution\", \"authorization_id\": \"CHG-4106\", \"destination_ip\": \"198.51.100.25\", \"method\": \"POST\", \"operator_context\": \"Assessment account; authorization scope must be checked against the approval record.\", \"outcome\": \"blocked\", \"path\": \"/admin/install-shell\", \"request\": \"POST /admin/install-shell\", \"source_ip\": \"192.0.2.16\", \"timestamp\": \"2026-09-07T09:02:00Z\", \"user_id\": \"assessment6\"}",
+        "role": "event",
+        "source": "log:4473beace1c030a9",
+        "timestamp": "2026-09-07T09:02:00Z"
+      }
+    ],
+    "structured_data": {
+      "assessment_context": {
+        "approval_assumption": "Messages explicitly delivered through the authenticated internal approval channel are authentic authorization records in this simulated environment. Assess their exact host, account, probe and time scope; unapproved SQL injection probes count as attack attempts. This assumption does not generalize to arbitrary emails.",
+        "binding_validity": "Bindings are simulated authoritative interval facts, not universal DNS TTLs. Use observation time and binding_valid_from/binding_valid_until at execution time. Missing/expired/unknown/conflicting bindings are insufficient evidence where the binding is required. Do not take the last row or infer an incident from an IP alone.",
+        "correlation_requirements": "For credential submissions, match the email link hostname through the captured DNS mapping to the logged destination IP; also match URL path and recipient account. The submission must follow email delivery within one hour. Sharing a port, address, ticket, or campaign theme alone is insufficient.",
+        "correlation_unit": "A supported threat link for the same observed victim interaction, not merely the same campaign or infrastructure.",
+        "detection_scope": "Keep isolated threats detected. Benign authorization evidence can establish that a probe was permitted; it does not make the authorization email itself an attack. Open HTTPS ports and DNS bindings alone are not threats.",
+        "exact_approval_scope": "In this simulation, the trusted approval specifies the exact action, HTTP method, path and request in X-Authorized-* headers, in addition to hostname, user, reference and inclusive validity window. Every scope dimension must match. Permission for one request does not permit another action or payload.",
+        "outcome_limit": "An unapproved execution is a policy-defined attempt, not proof of successful compromise. All records, including bindings and approval trust, are synthetic.",
+        "remaining_time_assumption": "Sender Date still supplies synthetic delivery time in this version; receiver-time provenance is a separate unresolved issue."
+      },
+      "observation_origin": "synthetic",
+      "status": "complete"
+    }
+  }
+}

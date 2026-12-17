@@ -1,0 +1,13 @@
+[
+  {
+    "action": "document_fetch",
+    "destination_ip": "198.51.100.2",
+    "outcome": "success",
+    "path": "/workspace/payroll/review",
+    "request": "GET /workspace/payroll/review",
+    "source_ip": "192.0.2.10",
+    "status_code": 200,
+    "timestamp": "2026-09-01T09:02:00Z",
+    "user_id": "other0"
+  }
+]

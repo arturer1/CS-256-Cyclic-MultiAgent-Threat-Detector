@@ -1,0 +1,24 @@
+{
+  "cases_per_family": 20,
+  "dataset_sha256": "93f4717e1f0e3b31857847fa9a0e95a6ff71e932c686f8c0200cd940baac96e8",
+  "families": 18,
+  "generator": "architecture_v1",
+  "independent_unit": "family_id; counterfactual variants are dependent",
+  "limitations": [
+    "Shared generation mechanisms across splits; not unseen attack classes.",
+    "Synthetic policy-defined truth does not estimate production threat prevalence.",
+    "Dataset alone does not separate communication from extra inference compute.",
+    "Authorization messages are stipulated authentic fixture facts.",
+    "Negative correlation means no supported same-victim interaction within one hour, not proof of unrelated campaigns."
+  ],
+  "primary_endpoint": "correlation balanced accuracy on binding stratum; cyclic minus baseline",
+  "review_status": "programmatically validated; independent human review pending",
+  "schema_version": 6,
+  "seed": 1931,
+  "source_kind": "fully synthetic, including network observations; no live capture claims",
+  "splits": {
+    "development": 60,
+    "test": 240,
+    "validation": 60
+  }
+}

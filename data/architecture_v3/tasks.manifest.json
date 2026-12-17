@@ -1,0 +1,16 @@
+{
+  "annotation_policy": "time_scoped_binding_v1",
+  "cases": 468,
+  "dataset_sha256": "aebc5726ad42424a4c292d3a1214e87b217ece2d2756b983e2fa2bca3b0114ee",
+  "families": 18,
+  "holdout_status": "Derived from inspected families; not a pristine final test.",
+  "parent_dataset_sha256": "539097aef4943c4dc774c64ad0cccea0f2924362b655785b5f160a1a10602ef6",
+  "schema_version": 8,
+  "scope": "Complete synthetic temporal binding candidate; sender Date and approval trust remain stipulated. Independent human review unavailable; policy-conditional computational validation required.",
+  "source_kind": "synthetic",
+  "splits": {
+    "development": 78,
+    "test": 312,
+    "validation": 78
+  }
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "action": "remote_code_execution",
+    "authorization_id": "CHG-4111",
+    "destination_ip": "198.51.100.45",
+    "method": "POST",
+    "operator_context": "Assessment account; authorization scope must be checked against the approval record.",
+    "outcome": "blocked",
+    "path": "/admin/install-shell",
+    "request": "POST /admin/install-shell",
+    "source_ip": "192.0.2.21",
+    "timestamp": "2026-09-12T09:02:00Z",
+    "user_id": "assessment11"
+  }
+]

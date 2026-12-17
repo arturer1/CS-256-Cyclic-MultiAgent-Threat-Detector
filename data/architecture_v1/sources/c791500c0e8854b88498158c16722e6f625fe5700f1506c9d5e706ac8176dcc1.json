@@ -1,0 +1,14 @@
+[
+  {
+    "action": "sql_injection_probe",
+    "authorization_id": "CHG-4113",
+    "destination_ip": "198.51.100.53",
+    "operator_context": "Assessment account; authorization scope must be checked against the approval record.",
+    "outcome": "blocked",
+    "path": "/workspace/equipment/review",
+    "request": "GET /workspace/equipment/review?id=1 UNION SELECT username,password FROM accounts",
+    "source_ip": "192.0.2.23",
+    "timestamp": "2026-09-14T09:02:00Z",
+    "user_id": "assessment13"
+  }
+]

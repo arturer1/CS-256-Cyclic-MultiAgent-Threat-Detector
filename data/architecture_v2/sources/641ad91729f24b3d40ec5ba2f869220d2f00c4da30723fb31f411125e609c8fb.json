@@ -1,0 +1,36 @@
+[
+  {
+    "address": "198.51.100.14",
+    "dns_name": "travel-documents.example",
+    "dns_observation": "authoritative answer captured for this session",
+    "https_endpoint": "https://travel-documents.example",
+    "service": {
+      "certificate_dns_names": [
+        "travel-documents.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-04T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  },
+  {
+    "address": "198.51.100.13",
+    "dns_name": "travel-services.example",
+    "dns_observation": "authoritative answer captured for this session",
+    "https_endpoint": "https://travel-services.example",
+    "service": {
+      "certificate_dns_names": [
+        "travel-services.example"
+      ],
+      "port": 443,
+      "protocol": "https",
+      "state": "open",
+      "transport": "tcp"
+    },
+    "timestamp": "2026-09-04T09:00:00Z",
+    "vulnerability_assessment": "not performed"
+  }
+]

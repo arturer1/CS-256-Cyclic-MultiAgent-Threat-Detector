@@ -1,0 +1,13 @@
+[
+  {
+    "action": "document_fetch",
+    "destination_ip": "198.51.100.22",
+    "outcome": "success",
+    "path": "/workspace/benefits/review",
+    "request": "GET /workspace/benefits/review",
+    "source_ip": "192.0.2.15",
+    "status_code": 200,
+    "timestamp": "2026-09-06T09:02:00Z",
+    "user_id": "other5"
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "action": "document_fetch",
+    "destination_ip": "198.51.100.34",
+    "outcome": "success",
+    "path": "/workspace/training/review",
+    "request": "GET /workspace/training/review",
+    "source_ip": "192.0.2.18",
+    "status_code": 200,
+    "timestamp": "2026-09-07T09:00:00Z",
+    "user_id": "employee39"
+  }
+]
