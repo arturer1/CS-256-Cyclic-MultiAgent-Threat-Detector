@@ -7,7 +7,7 @@ from collections import Counter
 from pathlib import Path
 from unittest.mock import patch
 
-from build_evaluation_tasks import build_rigorous_evaluation_set, read_benign_pool
+from tools.legacy.build_evaluation_tasks import build_rigorous_evaluation_set, read_benign_pool
 from tools.corpus_validation import fingerprint
 from tools.dataset_conversion import convert_email_csv
 from tools.dataset_validation import validate_dataset

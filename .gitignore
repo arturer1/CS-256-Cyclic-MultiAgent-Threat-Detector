@@ -45,6 +45,7 @@ htmlcov/
 # Keep local collections and new datasets private by default. Publish the
 # reviewed synthetic history, the two study panels and regression fixtures.
 /data/*
+!/data/README.md
 !/data/architecture_v[1-5]/
 !/data/architecture_v6/
 !/data/architecture_v7/
@@ -139,6 +140,7 @@ faiss_index_legacy_backup/
 # System logs, private run ledgers, billing records and raw model transcripts.
 logs/
 /reports/*
+!/reports/README.md
 !/reports/iteration_091_two_study_results_001.md
 !/reports/iteration_091_controlled_analysis_001.json
 !/reports/iteration_091_configuration_analysis_001.json
@@ -147,6 +149,7 @@ logs/
 
 # Selected published methods. Retain the full historical audit workspace locally.
 /docs/*
+!/docs/README.md
 !/docs/EVALUATION_PLAN.json
 # Reviewed publication copies only. Original audit records stay local.
 !/docs/audit-history/

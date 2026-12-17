@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
-from build_evaluation_tasks import build_rigorous_evaluation_set
+from tools.legacy.build_evaluation_tasks import build_rigorous_evaluation_set
 from test_ip_property_evaluation import source_cases,Model
 from tools.ip_property_dataset import build_dataset,load_dataset
 from tools.integrated_evaluation import build_integrated,validate_integrated
@@ -14,7 +14,7 @@ from tools.evidence import record
 
 class IntegratedTests(unittest.TestCase):
     def fixture(self,root):
-        with patch('build_evaluation_tasks.validate_holdout'),patch('builtins.print'):
+        with patch('tools.legacy.build_evaluation_tasks.validate_holdout'),patch('builtins.print'):
             scenarios=build_rigorous_evaluation_set(root/'base/tasks.json')
         base=[next(s for s in scenarios if s['scenario_type']==k) for k in ('linked_attack','benign_disjoint')]
         path=root/'base/tasks.json';path.write_text(json.dumps(base))

@@ -54,8 +54,10 @@ def evaluate_log_agent_baseline(sample_limit: int = 40):
     # 1. Benign Samples (Negative Controls)
     benign_log_path = "data/benign_logs.json"
     if not os.path.exists(benign_log_path):
-        from build_evaluation_tasks import create_synthetic_benign_logs
-        create_synthetic_benign_logs(benign_log_path)
+        raise FileNotFoundError(
+            f"The legacy log evaluation requires the original {benign_log_path} fixture. "
+            "Run python -m submission.verify to check the published studies."
+        )
 
     with open(benign_log_path, "r", encoding="utf-8") as f:
         benign_entries = json.load(f)

@@ -4,6 +4,17 @@ CS 256 semester project. Does letting three LLM specialists share evidence befor
 
 The cyclic workflow linked more true matches, but **all three workflows failed to correctly reject even one negative binding case** in either test panel. That distinction matters because an agent that always links the evidence scores 50% on the balanced association metric.
 
+## Project guide
+
+| What to look for | Where to start |
+| --- | --- |
+| Findings and limitations | [Two-study results](reports/iteration_091_two_study_results_001.md) · [Analyses and decision files](reports/README.md) |
+| Data used in the experiments | [Controlled V7](data/architecture_v7/tasks.json) · [Configuration V2](data/architecture_configuration_v2/tasks.json) · [CSV column definitions](submission/README.md) |
+| How the dataset changed | [V1–V7 history](data/README.md#controlled-dataset-history) · [Travel reimbursement example](data/README.md#travel-reimbursement-example) |
+| How the three workflows differ | [Study design](#study-design) · [Source code guide](tools/README.md) · [Methods](docs/README.md) |
+| How to reproduce the scores | [Offline verification](#check-the-results) · [Workflow dry run and tests](#run-the-workflow-checks) |
+| How issues were investigated | [97 audit iterations](docs/audit-history/README.md) · [Final issue register](docs/audit-history/issue_register_096.json) · [Experimental closeout](docs/audit-history/EXPERIMENTAL_CLOSEOUT.md) |
+
 ## Check the results
 
 From the repository root, run either command with Python 3.12 or 3.14. Both use only the standard library and local files. No API key, model download or installation is needed.
@@ -65,25 +76,3 @@ The dry run checks 78 development cases and the tests use mock models. Neither c
 ### Known stress-test failures
 
 With near-maximum mock responses, the optional presentation dataset exceeds the 16,000-token input limit at synthesis. The [evidence-access test](tests/test_evidence_access_runtime.py) reached 16,363 estimated tokens with reversed evidence order. The [presentation test](tests/test_presentation_runtime.py) reached 16,382 in the extra-identity view in each condition. The workflow rejected these requests locally. These tests remain in the suite. Neither final panel uses the presentation dataset.
-
-## Controlled dataset history
-
-The seven versions reuse the same 18 synthetic narrative families. Each directory includes a task list, a manifest, source records and the inputs prepared for the agents. The first audit for each version records the SHA-256 digest of its `tasks.json`. Earlier versions preserve the original limitations and labels. Only the 312 test cases from V7 contributed to the controlled study. The supporting study used [configuration V2](data/architecture_configuration_v2/).
-
-| Version | Cases | Change | First audit |
-| --- | ---: | --- | --- |
-| [V1](data/architecture_v1/) | 360 | Introduced destination binding, authorization and control scenarios. | [000](docs/audit-history/iterations/iteration_000.md) |
-| [V2](data/architecture_v2/) | 468 | Added six authorization scope variations per family. | [007](docs/audit-history/iterations/iteration_007.md) |
-| [V3](data/architecture_v3/) | 468 | Added validity intervals to hostname and address mappings. | [009](docs/audit-history/iterations/iteration_009.md) |
-| [V4](data/architecture_v4/) | 468 | Recorded email delivery time separately from the sender's timestamp. | [010](docs/audit-history/iterations/iteration_010.md) |
-| [V5](data/architecture_v5/) | 468 | Removed a closing sentence that appeared only in malicious emails. | [025](docs/audit-history/iterations/iteration_025.md) |
-| [V6](data/architecture_v6/) | 468 | Replaced preclassified log entries with simulated HTTP requests. | [026](docs/audit-history/iterations/iteration_026.md) |
-| [V7](data/architecture_v7/) | 468 | Added repeated events, competing requests and historical network mappings. | [027](docs/audit-history/iterations/iteration_027.md) |
-
-## Repository guide
-
-- [Audit history](docs/audit-history/README.md) links all 97 reviews. The [experimental closeout](docs/audit-history/EXPERIMENTAL_CLOSEOUT.md) and [final issue register](docs/audit-history/issue_register_096.json) explain which issues were resolved, which remain open and where the conclusions are limited.
-- [Workflow graph](tools/workflow.py), [specialists](agents/), [prompts](tools/prompts.py) and [revision control](tools/revision_control.py) implement the comparison.
-- [Design plan](docs/EVALUATION_PLAN.json), [failure policy](docs/FAILURE_AND_DENOMINATOR_POLICY.md) and [resource accounting](docs/RESOURCE_USAGE.md) document the evaluation. The design plan retains historical references to earlier experiments. The two result exports identify the panels used here.
-- [Study runner](freeze_study.py) and [analysis entry point](analyze_study.py) support new studies. Live inference requires separate configuration and can incur charges. [Example settings](.env.example) contain no credentials.
-- [Data and export guide](submission/README.md) explains the shared columns, local-only artifacts and limits on replay. Other synthetic directories under `data/` support regression tests.

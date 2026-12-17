@@ -119,7 +119,7 @@ def run_evaluation(architectures=("baseline",), json_path=None,
         from judge.config import JudgeConfig
         judge_config = JudgeConfig.from_env()  # fail before detector spending if misconfigured
     if not Path(json_path).is_file():
-        raise ValueError(f"Missing dataset {json_path}. Run `python build_evaluation_tasks.py` first or provide --dataset.")
+        raise ValueError(f"Missing dataset {json_path}. Specify a task file with --dataset, such as data/architecture_v7/tasks.json.")
     source_raw=Path(json_path).read_bytes()
     scenarios = json.loads(source_raw)
     selected_suite=suite_for(scenarios,suite)

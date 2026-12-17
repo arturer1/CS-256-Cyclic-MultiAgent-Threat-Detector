@@ -383,14 +383,9 @@ def run_audit(output, dataset=DEFAULT_DATASET, registry=DEFAULT_REGISTER, previo
     register = json.loads(Path(registry).read_text(encoding='utf-8'))
     validate_register(register)
     facts = collect_facts(dataset)
-    tracked = [Path('llm_factory.py'), Path('audit_evaluation.py'), Path('build_architecture_tasks.py'),
-               Path('build_repaired_tasks.py'),
-               Path('build_temporal_tasks.py'),
-               Path('build_receiver_timed_tasks.py'),
-               Path('build_wording_tasks.py'), Path('build_raw_observation_tasks.py'),
-               Path('build_link_truth.py'),
-               Path('build_generalization_tasks.py'), Path('audit_generalization.py'),
-               Path('evaluate_comparison.py'), Path('evaluate_pipeline.py'), Path('evaluate_cyclic_pipeline.py')]
+    # The recursive tools scan includes dataset builders and legacy entry points.
+    tracked = [Path('llm_factory.py'), Path('audit_evaluation.py'),
+               Path('audit_generalization.py'), Path('evaluate_comparison.py')]
     for folder in ('tools', 'agents', 'judge', 'state', 'cyclic_threat_detector'):
         tracked.extend(sorted(p for p in Path(folder).rglob('*.py') if p.is_file()))
     data_files = ['data/evaluation_v4/tasks.json', 'data/evaluation_v5/tasks.json', 'data/ip_properties_v2/dataset.json', DEFAULT_DATASET, dataset]
