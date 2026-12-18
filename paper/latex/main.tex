@@ -1,0 +1,834 @@
+% CS 256 | David Tang
+% Edit the title once in the ReportTitle command below.
+% Keep the figures directory alongside main.tex.
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[conference,letterpaper]{IEEEtran}
+\usepackage{amsmath,amssymb,graphicx,booktabs,array,tabularx,stfloats,placeins,url}
+% Overleaf can use either pdfLaTeX or XeLaTeX.
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{tgtermes}
+\else
+  \usepackage{fontspec}
+  \IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}
+\fi
+\usepackage{balance}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\usepackage{microtype}
+\setlength{\emergencystretch}{1em}
+\newcommand{\ReportTitle}{Evaluating the Impact of Cyclic Communication on LLM-Based Threat Detection and Correlation}
+\hypersetup{pdftitle={\ReportTitle},pdfauthor={David Tang}}
+\setcounter{dbltopnumber}{2}
+\setlength{\dbltextfloatsep}{11pt plus 2pt minus 2pt}
+\setlength{\dblfloatsep}{10pt plus 2pt minus 1pt}
+\setlength{\textfloatsep}{11pt plus 2pt minus 2pt}
+\setlength{\floatsep}{10pt plus 2pt minus 1pt}
+\setlength{\intextsep}{9pt plus 2pt minus 1pt}
+\begin{document}
+
+\title{\ReportTitle}
+
+\author{\IEEEauthorblockN{David Tang}\IEEEauthorblockA{\textit{CS 256, San José State University}\\San Jose, CA, USA}}
+
+\maketitle
+
+\begin{abstract}My hypothesis was that the specialist agents could identify previously overlooked features when given additional context. I needed corresponding email, log, and network observations, as well as defensible ground-truth labels distinguishing malicious activity from association. I introduced an independent-revision control in which the specialist agents could revise their findings once without communicating with each other. Every scenario was evaluated against all three experimental conditions, and each experiment was repeated three times. A total of 5,400 scheduled evaluations were run. Under the synthetic policy in the controlled experiment, the cyclic architecture increased both the detection rate and the false-positive rate relative to independent revision. Association balanced accuracy (the statistic closest to correlation in this experiment) increased numerically, but neither experiment demonstrated a reliable advantage attributable to communication. None of the architectures correctly rejected an unsupported association in the destination-binding evaluations. Overall, the results do not justify this specific implementation of cyclic communication over independent revision to improve cross-domain threat association.\end{abstract}
+
+\begin{IEEEkeywords}multi-agent systems, large language models, threat detection, cross-domain correlation, cybersecurity\end{IEEEkeywords}
+
+\section{Introduction}
+
+At the start of this semester, I had a basic theoretical understanding of cybersecurity but lacked practical experience. I was also experimenting with agentic AI. Therefore, when I was told I would be working on a semester-long research project, I decided it was a good direction to pursue. The abstract problem I was thinking about was: if large language models (LLMs) were already being used in cyberattacks~\cite{ref1}, then surely they had applications in defense as well. Investigating that capacity was worthwhile.
+
+When I read Hmimou et al.~\cite{ref2}, I thought I had found an intuitive solution to a currently pressing problem. Applying LLMs to parse data and provide threat recommendations using a restrictive prompt seemed elegant. Deliberately restricting the AI to produce consistent, easily analyzable results was already close to my own practical experience with LLMs and agentic AI. The paper’s research goal seemed modest: they sought to establish that their architecture could accept inputs from different sources and synthesize a threat response from them. It would have a higher detection rate, reduce false positives and triage time, and provide actionable reports to cybersecurity experts. More simply, it appeared to consist of three LLM-powered analysis systems and a synthesizer agent. This seemed like a relatively constrained problem, well-suited to a first-semester project.
+
+In the workflow described by Hmimou et al.~\cite[p. 150202]{ref2}, each specialist agent analyzed its inputs independently before sending its findings to the cross-context recommendation system. I thought allowing the modular agents to communicate cyclically would be simple to implement.
+
+My research question was: Would allowing the modular agents in that architecture to communicate with each other increase correlation accuracy and reduce false positives? My position was that this change would produce intuitive results: detection rate and correlation accuracy would go up, and the false-positive rate would go down, at a cost to computational efficiency. If a log or IP agent receives information from the phishing agent indicating that the inputs were highly suspicious, it might also identify distinguishing features it would otherwise overlook.
+
+\section{Related Work}
+
+\subsection{Multi-Agent Threat Detection and Correlation}
+
+Hmimou et al.~\cite{ref2} sought to address the issue that conventional security systems struggled to interpret contextual relationships between threats. They also identified explainability as an issue. To solve this, they designed an architecture (Fig.~\ref{fig:1}) that integrated modular specialist agents, each of which would independently analyze emails, system logs, or IP information, depending on their specialization. A cross-context recommendation system would then receive their outputs and synthesize an incident report if there was sufficient evidence of a threat.
+
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=.97\linewidth]{figures/fig1.png}
+\caption{Specialist agents and cross-context synthesis, based on Hmimou et al.~\cite{ref2}.}\label{fig:1}
+\end{figure}
+
+They combined conventional cybersecurity tools, memory, and Llama 3.3 70B. Their dataset consisted of SpamAssassin, CIC-IDS2017, approximately 2,000 synthetic phishing examples, simulated network environments, and 60 integrated evaluation tasks~\cite[pp. 150207–150208]{ref2}.
+
+They reported 93.6\% detection accuracy, a 41.3\% reduction in false positives, and 87\% correlation accuracy~\cite[p. 150210]{ref2}. From their results, they concluded that their architecture had improved threat detection compared to conventional systems and that LLM-generated explanations could improve interpretability. However, their architecture relied on external API dependencies and could have introduced computational overhead, latency, or inconsistent LLM behavior. They did not quantify these limitations~\cite[p. 150213]{ref2}. Their experimental design also made it difficult to isolate the contributions of specialization and cross-context synthesis.
+
+This paper was the direct experimental and architectural predecessor to my own.
+
+\subsection{Debate-Driven Phishing Detection}
+
+Nguyen et al.~\cite{ref3} also identified issues with conventional detectors. They argued that traditional phishing detectors struggled with emerging phishing techniques, and conventional ML approaches required extensive labeled datasets. They argued that individual LLMs may exhibit confirmation bias.
+
+Their solution (Fig.~\ref{fig:2}) was to implement two LLM agents that receive the same email. One argues that the email is a phishing email, and one argues that it is not. They then receive and respond to the opposing arguments, and a third agent receives the four arguments and issues a classification decision~\cite{ref3}.
+
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=.97\linewidth]{figures/fig2.png}
+\caption{Two rounds of phishing email debate and a judge, based on Nguyen et al.~\cite[Fig.~1]{ref3}.}\label{fig:2}
+\end{figure}
+
+Their experimental setup used the University of Twente Phishing Validation Emails Dataset, Ling-Spam, Nazario 5, the Nigerian Fraud Email Dataset (which only contained phishing examples), and SpamAssassin. However, they excluded emails whose token lengths exceeded the 75th percentile of their respective datasets. Overall, the datasets included 12,798 evaluated emails~\cite[Sect. III]{ref3}.
+
+Classification accuracies exceeded 98\% across all five datasets. Nguyen et al. found that mixed-model configurations outperformed homogeneous configurations and that structured debate encouraged consideration of competing interpretations. They also found that chain-of-thought and role prompting did not consistently improve results~\cite[Table~II]{ref3}. Their experimental setup was unable to demonstrate the independent contribution of the agents' debates.
+
+Nguyen et al. do not tackle the same issue of threat assessment using contextual relationships. However, their architecture is relevant to my project, as it investigates the value of communication among LLM agents.
+
+\subsection{Peer Debate and Isolated Self-Correction}
+
+Bertalanič and Fortuna~\cite{ref4} sought to investigate whether the improvements associated with multi-agent debate actually stemmed from communication between agents. They suspected that alternative explanations, e.g., the aggregation of multiple independent predictions, could have been the source of the improvements instead.
+
+Bertalanič and Fortuna’s architecture could be accurately described as a rigorous experimental setup in its own right. They compared three revision protocols (Fig.~\ref{fig:3}) using teams of ten agents running the same language model. Each agent would answer the same question and then complete two rounds of revision. Depending on the protocol, the agent would see its own answer plus its peers’ responses, receive reasoning generated for unrelated problems, or have access only to its own answer. A plurality vote determined the final decision~\cite{ref4}.
+
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=.97\linewidth]{figures/fig3.png}
+\caption{Revision protocols and single-agent baseline, based on Bertalanič and Fortuna~\cite{ref4}.}\label{fig:3}
+\end{figure}
+
+Bertalanič and Fortuna used the models Qwen2.5-7B, Llama-3.1-8B, and Ministral-3-8B. They used the GSM-Hard and MMLU-Hard datasets, which comprise mathematical reasoning and knowledge- and reasoning-based questions, respectively~\cite{ref4}.
+
+Bertalanič and Fortuna found that among the three revision protocols, self-correction had higher observed accuracy than peer debate in all six model–dataset comparisons~\cite[Table~1]{ref4}. They also reported that peer debate consumed approximately 2.1–3.4 times as many tokens as isolated self-correction~\cite{ref4}. Bertalanič and Fortuna identified three potential failure mechanisms: sycophantic conformity, contextual fragility, and consensus collapse. The agents, when exposed to other agents' answers, might adopt popular incorrect answers, disregard previously correct reasoning in favor of additional contextual information, or discard previously produced correct answers during aggregation. However, Bertalanič and Fortuna’s main comparisons were run using 7–8B models. They also found that, in a separate experiment using the Qwen3-8B-think model, peer debate and self-correction were relatively close in performance, with peer debate outperforming on MMLU-Hard and self-correction on GSM-Hard~\cite[Table~21]{ref4}.
+
+Unlike the papers by Hmimou et al.~\cite{ref2} and Nguyen et al.~\cite{ref3}, Bertalanič and Fortuna’s paper~\cite{ref4} is not concerned with cybersecurity. Instead, it deeply explores the efficacy of interagent communication. I did not read their paper until late in the semester. Their results would have concerned me considerably when I first proposed this project, although I used a larger model and provided each specialist with different evidence. I also independently developed an experimental control similar to their isolated self-correction condition.
+
+\section{New Approach}
+
+\subsection{Cyclic Communication}
+
+The use of modular agents by Hmimou et al.~\cite{ref2} enabled them to analyze evidence from multiple sources, but it also introduced a potential disadvantage: the specialist agents operated without information from other domains. My hypothesis was that the specialist agents could identify previously overlooked features when given additional context.
+
+One example in the synthesized final dataset included two scenarios in which an employee received a phishing email requesting their session cookie. Both scenarios also included a recorded submission attempt, but one included a destination IP address that matched the email’s hostname at submission time, while the other included an outdated mapping. Only the first scenario provides sufficient evidence to establish correlation between the two events. In these two scenarios, cyclic communication would allow the IP agent additional opportunities to distinguish between current and historical DNS mappings that the IP agent and the synthesizer might otherwise overlook if the modular agents submitted their findings to the synthesizer independently. This would reduce the burden of cross-domain reasoning placed on the synthesizer.
+
+My original intention was to allow the agents to communicate and question one another dynamically, although this was not implemented in the final architecture. At the time, I would have considered the project a success if the cyclic architecture had increased the detection rate and correlation accuracy and reduced false positives relative to the baseline. My outlook on this changed midway through the semester. At that point, being able to defend whatever conclusions I drew from the experiment became considerably more important to me than obtaining better results.
+
+\subsection{Skills Acquired}
+
+This project required acquiring some practical skills. I became familiar with email features, HTTP request methods, authentication logs, and DNS resolution. The project required developing some experience with LangGraph, inter-agent communication protocols, and token budgeting.
+
+More importantly, I learned a lot about dataset construction, validation, experimental design, and statistical analysis. This was arguably the more important part of what I had to learn. Developing a large synthetic dataset required acquiring knowledge and skills in labeling, ground-truth construction, synthetic data generation, partitioning, mutation testing, and versioning and reproducibility. I was deeply impressed by the importance of isolating independent variables and designing appropriate evaluation metrics to justify claims. Much of this was theoretical knowledge I already had; every student learns about the scientific method and isolating variables in high school. But applying that methodology in practice was much more difficult, especially given that much of the project had to be built solely on descriptions of the methodology and implementation.
+
+\section{Implementation}
+
+\subsection{Initial Implementation}
+
+The first proposal for implementation, submitted on September 30, 2026, was to replace the task dispatcher with a dynamic state graph built with LangGraph, enabling specialist agents to loop back and request additional context from one another, thereby approximating the collaborative reasoning of real-life human security analysts. This was intended to allow for multistep reasoning, enable communication, improve correlation accuracy, and reduce false positives. LangGraph was selected because it supported persistent shared state, conditional routing, and repeated execution of specialist nodes~\cite{ref5}. Execution limits were implemented to mitigate predicted increases in computational costs. The architecture used Llama 3.3 70B Instruct~\cite{ref6} through OpenRouter. It originally used the Groq API and gpt-oss-120b, but API limitations forced me to switch APIs and models.
+
+The architecture included a blackboard (Fig.~\ref{fig:4}) that stored raw inputs from each domain, agent reports, pending and resolved inquiries, traces of agent activity, and the current and maximum permitted number of execution steps. The router evaluated the following conditions in order:
+
+\begin{figure*}[!tb]
+\centering
+\includegraphics[width=.80\linewidth]{figures/fig4.png}
+\caption{Initial cyclic architecture with a shared blackboard and rule-based inquiry routing, November 2, 2026.}\label{fig:4}
+\end{figure*}
+
+\begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}\setlength{\parsep}{0pt}
+\item If six specialist execution steps had occurred, proceed to synthesis.
+\item If an inquiry was pending, execute its intended recipient.
+\item Execute the next specialist with unprocessed input.
+\item If no work remains, proceed to synthesis.
+\end{enumerate}
+
+Inquiries were also generated using predefined constructs in Python rather than by LLMs. However, the architecture allowed agents to request additional information without having to reconsider their verdicts. Once an agent had generated its primary report, it was prevented from performing any further LLM analysis on that input. The architecture allowed cyclic routing without implementing cyclic reconsideration.
+
+I benchmarked this architecture against my own reimplementation of the baseline, which I developed from the description in Hmimou et al.~\cite{ref2}. The dataset contained 10 malicious scenarios constructed using phishing emails and synthetic authentication logs, and 10 benign controls derived from the CEAS-08 and Enron datasets~\cite{ref7},~\cite{ref8},~\cite{ref9}. My original predictions were contradicted by the results (Table~\ref{tab:1}). Most notably, the cyclic architecture had a detection accuracy 5 percentage points below the baseline’s but consumed 33.2\% fewer tokens. Investigating the architectures and results revealed that the baseline processed each event independently and that each event triggered an additional synthesis of the accumulated evidence, whereas the cyclic architecture performed synthesis only once per scenario.
+
+\begin{table}[!tb]
+\centering
+\caption{Preliminary Performance Comparison of Initial Architectures}\label{tab:1}
+\footnotesize\setlength{\tabcolsep}{2.0pt}\renewcommand{\arraystretch}{1.08}
+\setlength{\aboverulesep}{1.55pt}\setlength{\belowrulesep}{1.55pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.540000\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.230000\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.230000\linewidth-2\tabcolsep\relax}}
+\toprule
+\textbf{Metric} & \textbf{Baseline} & \textbf{Cyclic} \\
+\midrule[0.36pt]
+Detection accuracy & 75.0\% & 70.0\% \\
+Recall & 100.0\% & 100.0\% \\
+Precision & 66.7\% & 62.5\% \\
+F1-score & 80.0\% & 76.92\% \\
+False-positive rate & 50.0\% & 60.0\% \\
+Correlation accuracy & 65.0\% & 65.0\% \\
+\midrule[0.36pt]
+Mean tokens per scenario & 10,175.8 & 6,793.1 \\
+Mean execution time (s) & 89.11 & 62.67 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The dataset was also significantly flawed. Much of the data was incomplete or mislabeled (all six Enron-derived control emails contained the original subject line in place of the message body). It completely coupled malicious behavior and correlation, and only email inputs with an IP address were malicious. The evaluation pipeline itself also had errors. Correlation accuracy in this experimental setup was defined as the comparison between each scenario’s predetermined label and a binary correlation decision from the generated threat narrative, based on confidence levels and predefined textual patterns. It could not establish the correctness of the underlying reasoning or individual relationships. The results prompted reflection on the validity of any conclusions that could be drawn from them. It was difficult to draw a strong conclusion given the accumulated differences in the two architectures and the errors in the dataset. I determined that both the evaluation pipeline and the architectures themselves required significant changes.
+
+\subsection{Revised Implementation}
+
+The first and most important issue I identified after the November 2nd implementation was that there were core architectural issues with both the new architecture and the baseline. I was motivated by the issue, along with the inability to make a strong claim about any of the findings from the tests I ran on the first implementation, to reconstruct both architectures using a common implementation to eliminate unnecessary differences. In the revised implementation submitted on November 9th, the two architectures were identical except for a switch that enabled inter-agent communication between the specialized agents and conditional revisions. The baseline architecture had this switch disabled.
+
+The baseline and cyclic architectures shared components (Fig.~\ref{fig:5}) and had a common execution sequence up until the inter-agent communication step. They used the same preprocessed inputs, LangGraph-based blackboard, modular specialist agents, synthesizers, and execution limits. The baseline would proceed directly to synthesis. The synthesizer would receive specialist findings, underlying supporting evidence, identified relationships, and information about incomplete investigations. The cyclic architecture, on the other hand, would introduce three additional procedures before synthesis: inquiry generation, inquiry resolution, and specialist revision. The final synthesis agent was the same as the baseline and would receive the same information, along with inquiry records and updated specialist findings.
+
+\begin{figure*}[!tb]
+\centering
+\includegraphics[width=.78\linewidth]{figures/fig5.png}
+\caption{Shared baseline and cyclic workflows in the November 9 revision. Only the cyclic workflow resolves inquiries and revises specialist findings.}\label{fig:5}
+\end{figure*}
+
+I did not include the results of this pilot (Table~\ref{tab:2}) in my November 9th project update because I was still repairing the dataset. I identified some of the issues with the evaluation pipeline described above only after running this pilot. The statistic that concerned me most was the 100\% correlation accuracy achieved by both architectures. The synthesis inputs contained two automatically identified cross-domain relationships in every correlated scenario and zero in every uncorrelated scenario. Additionally, the architectures produced identical final detection and correlation decisions across all twenty scenarios. The cyclic architecture had higher computational overhead than the baseline, consistent with my initial hypothesis. The fact that the two architectures reached the same conclusions in every scenario made me even more suspicious of the dataset’s validity.
+
+\begin{table}[!tb]
+\centering
+\caption{Revised Architecture Pilot, November 8, 2026}\label{tab:2}
+\footnotesize\setlength{\tabcolsep}{2.0pt}\renewcommand{\arraystretch}{1.08}
+\setlength{\aboverulesep}{1.55pt}\setlength{\belowrulesep}{1.55pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.550000\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.220000\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.230000\linewidth-2\tabcolsep\relax}}
+\toprule
+\textbf{Metric} & \textbf{Baseline} & \textbf{Cyclic} \\
+\midrule[0.36pt]
+Final detection accuracy & 85.0\% & 85.0\% \\
+Recall & 100.0\% & 100.0\% \\
+Precision & 76.9\% & 76.9\% \\
+F1-score & 86.96\% & 86.96\% \\
+False-positive rate & 30.0\% & 30.0\% \\
+Scenario correlation accuracy & 100.0\% & 100.0\% \\
+\midrule[0.36pt]
+Total detector model calls & 60 & 93 \\
+Mean tokens per scenario & 10,101.7 & 17,659.1 \\
+Mean execution time (s) & 9.78 & 14.55 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\linewidth}\raggedright\fontsize{7.5pt}{8.6pt}\selectfont IP evidence was unavailable in all 20 paired scenarios. Calls, tokens and times exclude the separate LLM judge.\end{minipage}
+\end{table}
+
+A separate LLM judge was implemented to evaluate the grounding, correlation reasoning, completeness, uncertainty handling, clarity, and actionability of the synthesizer’s classifications and reports relative to the test data. It was intended to approximate the human evaluation procedure described by Hmimou et al.~\cite[p. 150211]{ref2}. It randomized the order of the reports and assigned anonymous identifiers to prevent the judge from recognizing which report was produced by which architecture. It also withheld the dataset’s ground-truth labels. The LLM was instructed to extract factual claims and cross-domain relationships and classify them as supported, contradicted, unsupported, or lacking sufficient evidence. It would also score each report overall from 1 to 5 on the criteria mentioned above. The judge's results (Table~\ref{tab:3}) implied that the cyclic architecture was broadly neutral to worse on explainability metrics compared to the baseline architecture, with the qualification that only ten paired assessments survived validation. However, the judge had its own issues. Many of its reports failed validation, even though they contained syntactically valid JSON, due to incorrect or missing quotations and inconsistent or contradictory claim classifications. The overall failure rate was 37.5\%. The excluded invalid assessments also risked introducing selection bias, since a large proportion of the correlated attacks failed validation, whereas many of the uncorrelated controls succeeded.
+
+\begin{table}[!tb]
+\centering
+\caption{LLM Judge Ratings and Assessment Failures, November 8, 2026}\label{tab:3}
+\footnotesize\setlength{\tabcolsep}{2.0pt}\renewcommand{\arraystretch}{1.08}
+\setlength{\aboverulesep}{1.55pt}\setlength{\belowrulesep}{1.55pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.520000\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.170000\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.150000\linewidth-2\tabcolsep\relax}>{\raggedleft\arraybackslash}p{\dimexpr0.160000\linewidth-2\tabcolsep\relax}}
+\toprule
+\textbf{Assessment outcome} & \textbf{Baseline} & \textbf{Cyclic} & \textbf{Total} \\
+\midrule[0.36pt]
+Reports submitted & 20 & 20 & 40 \\
+Valid on first attempt & 8 & 7 & 15 \\
+Required a retry & 12 & 13 & 25 \\
+Valid after retry & 3 & 7 & 10 \\
+Failed after retry & 9 & 6 & 15 \\
+\textbf{Total valid assessments} & \textbf{11} & \textbf{14} & \textbf{25} \\
+Valid assessment rate & 55.0\% & 70.0\% & 62.5\% \\
+\midrule[0.36pt]
+\textbf{Final validation error} & \textbf{Baseline} & \textbf{Cyclic} & \textbf{Total} \\
+\midrule[0.36pt]
+Quote did not match report & 6 & 5 & 11 \\
+Required quote missing & 2 & 0 & 2 \\
+Factual claim marked as linked & 1 & 1 & 2 \\
+\midrule[0.36pt]
+\textbf{Mean rating (1–5)} & \textbf{Baseline} & \textbf{Cyclic} & \textbf{$\Delta$} \\
+\midrule[0.36pt]
+Grounding & 4.1 & 3.9 & $-$0.2 \\
+Correlation reasoning & 3.4 & 3.1 & $-$0.3 \\
+Completeness & 3.6 & 3.5 & $-$0.1 \\
+Uncertainty handling & 4.0 & 4.0 & 0.0 \\
+Clarity & 4.9 & 4.7 & $-$0.2 \\
+Actionability & 4.6 & 4.5 & $-$0.1 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\linewidth}\raggedright\fontsize{7.5pt}{8.6pt}\selectfont Each failure counts once, by the final validation error. In 10 of 11 quote mismatches, the judge quoted the raw email. Means cover the 10 scenarios with two valid assessments (2 attacks and 8 controls). $\Delta$ = cyclic minus baseline.\end{minipage}
+\end{table}
+
+While trying to run this pilot test, I ran into several issues. Several updates were required, e.g., adding validation and error handling to ensure output consistency. Test runs encountered repeated HTTP 400 errors caused by a 4,096-token context limit, which was fixed by rerouting requests to accommodate larger investigation contexts. All twenty scenarios were missing IP evidence, which substantially weakened the test results. The LLM judge raised concerns about its reliability and whether its evaluations provided strong evidence for the claims. It used the same model as the two architectures; its assessments lacked independent human review to establish their reliability; and it could not independently verify the correctness of correlation decisions. Those concerns would have remained even if none of the issues explained in the previous paragraph had occurred. The cyclic architecture was also given revision opportunities that the baseline architecture did not, which weakened any claim based on the justification that the two architectures were similar but for one isolated change.
+
+\subsection{Final Implementation}
+
+I introduced an independent-revision control (Fig.~\ref{fig:6}) in which the specialist agents could revise their findings once without communicating with each other. For scenarios containing all three evidence sources, the baseline architecture scheduled four LLM calls: three specialist calls and one synthesis call. The other two architectures called each specialist once for initial analysis and once for revision, and the synthesizer once, for a total of seven scheduled LLM calls, excluding repairs and retries. Comparing the cyclic architecture with the baseline allowed me to investigate the combined effect of revision and communication. Comparing it with the independent-revision control allowed me to investigate the additional benefit, if any, of communication.
+
+\begin{figure*}[!tb]
+\centering
+\includegraphics[width=.80\linewidth]{figures/fig6.png}
+\caption{Final experimental conditions. The baseline, independent-revision control, and cyclic architecture share the same original evidence and synthesis procedure.}\label{fig:6}
+\end{figure*}
+
+Safeguards were introduced to ensure that original-source observations would reach the intended specialist agents and the synthesizer. Scenarios were prepared in advance and stored as frozen JSON evidence bundles. Each experimental mode received a separate copy to prevent each architecture’s execution from affecting the others. A SHA-256 hash was added to detect changes to source files and evidence bundles, and a separate validation program compared the prepared evidence against the original observations. Preliminary token limits were introduced to ensure that all evidence records for each scenario fit within evidence-selection allowances, and experiments would stop if evidence had to be omitted. Every LLM invocation was logged, including the actual prompt, the supplied evidence, identifiers for selected and omitted evidence records, the number of records contributed by each domain, and the SHA-256 hash. The evaluation program retained the expected classifications but withheld them from all three architectures. Recorded model requests were subsequently compared against the frozen evidence bundles to verify that observations had been supplied without modification or omission.
+
+Every specialist in both the independent-revision and cyclic modes received exactly one revision opportunity, rather than conditional revision opportunities in response to inquiries. Specialist agents would receive their original evidence and previous structured findings, along with explicit instructions to reconsider those findings (though they were also instructed to retain original conclusions if the evidence supported them), since specialist agents were not explicitly provided with their own previous assessments in the prior implementation. The baseline routing behavior remained the same, but a controlled routing procedure was introduced for the other two modes.
+
+\begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}\setlength{\parsep}{0pt}
+\item Check the execution limit.
+\item Complete outstanding primary analyses.
+\item Resolve all pending inquiries if communication is enabled.
+\item Select the next specialist that has not completed its scheduled revision.
+\item Repeat until every available specialist has completed its revision.
+\item Proceed to synthesis.
+\end{enumerate}
+
+On November 24th, I ran another development pilot to determine whether the implementation was ready for the final evaluation (Table~\ref{tab:4}). The setup consisted of one complete development family from the V7 dataset (described later), comprising 26 scenarios. Validation failure rates were 88.5\% for the baseline and cyclic architectures and 69.2\% for the independent-revision architecture.
+
+\begin{table*}[!tb]
+\centering
+\caption{Development Pilot Results and Validation Failures, November 24, 2026}\label{tab:4}
+\footnotesize\setlength{\tabcolsep}{3.25pt}\renewcommand{\arraystretch}{1.08}
+\setlength{\aboverulesep}{1.55pt}\setlength{\belowrulesep}{1.55pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.430000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.150000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.110000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.110000\linewidth-2\tabcolsep\relax}}
+\toprule
+\textbf{Pilot outcome} & \textbf{Baseline} & \textbf{Independent revision} & \textbf{Cyclic} & \textbf{Total} \\
+\midrule[0.36pt]
+HTTP requests (all returned 200 OK) & 130 & 207 & 208 & 545 \\
+Evaluations attempted & 26 & 26 & 26 & 78 \\
+Valid final assessments & 3 & 8 & 3 & 14 \\
+Rejected final assessments & 23 & 18 & 23 & 64 \\
+\textbf{Validation failure rate} & \textbf{88.5\%} & \textbf{69.2\%} & \textbf{88.5\%} & \textbf{82.1\%} \\
+\midrule[0.36pt]
+\textbf{Reason for rejection after repair} & \textbf{Baseline} & \textbf{Independent revision} & \textbf{Cyclic} & \textbf{Total} \\
+\midrule[0.36pt]
+Missing citations from a required evidence source & 17 & 15 & 22 & 54 \\
+Duplicate or inconsistent evidence citations & 6 & 1 & 1 & 8 \\
+Truncated output & 0 & 2 & 0 & 2 \\
+\textbf{Total rejected assessments} & \textbf{23} & \textbf{18} & \textbf{23} & \textbf{64} \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\linewidth}\raggedright\fontsize{7.5pt}{8.6pt}\selectfont Each condition ran once on the same 26 scenarios from one V7 development family. All 78 evaluations passed evidence access checks. Each rejection counts once, by the final error after repair. A valid assessment can still be incorrect.\end{minipage}
+\end{table*}
+
+This pilot revealed additional architectural limitations that had to be addressed before the final experimental setup could be established. It revealed that the prompt was ambiguous to the LLM and that its citations were inadequate. This motivated changes to the architecture to explicitly distinguish activity and association classification and clarify evidence requirements for supported interactions. It also motivated the collection of more feedback on architectural outputs for further analysis.
+
+A subsequent development confirmation produced 34 definite, valid association decisions out of 78. Additional changes resulted in 78 structurally valid outputs. However, 68 of the 78 in the latter confirmation were explicit abstentions. Structurally valid responses were not necessarily useful classification decisions. A policy confirmation produced 15 definite decisions, 48 abstentions, and 15 rejected outputs.
+
+Specialist agents were changed such that their responsibilities became more specific to the experimental task. Their instructions were changed to specify an experimental policy defining what constituted malicious activity, which associations were supported, which materials were protected, which destinations were trusted, etc. This policy was supplied across all experimental conditions.
+
+The final email agent was designed to emphasize the extraction of specific observations required to establish or reject an interaction, such as requested material, destination hostname, and URL path.
+
+The final log specialist was instructed to identify specific features, distinguish attempted activity from successful compromise, and account for the possibility of authorized security testing. It observed features such as account, HTTP method, and execution timestamps.
+
+The final IP specialist was expanded to interpret identity and destination relationships, rather than just exact hostname or IP address matches. It was instructed to observe historical DNS mappings, intermediate hostname aliases, conflicting address mappings, shared gateways, port translations, and other relevant features. Each specialist was also instructed to preserve concrete observations so that the synthesizer could retain useful information even if the specialists could not confidently classify whether malicious activity occurred.
+
+The communication protocol between specialized agents was formalized and included automated checks to verify that communication occurred in accordance with specifications, and initial specialist findings were preserved so that all inquiries could be resolved using original assessments before revision. The final communication protocol distinguished between exact entity matches and supplementary contextual evidence. The architecture also no longer stored repeated copies of responses to specialist inquiries, instead retaining singular individual inquiry responses to reduce token consumption while preserving information. Inquiry limits were increased from 24 to 26 (although the specialist execution limit remained at 12 steps), and additional logging and execution monitoring were added to accurately record communication errors.
+
+Inquiry transcripts were removed from the information the synthesizer received, ensuring it received the same original information and types of specialist findings across all three modes. The synthesizer was changed from interpreting candidate relationships through shared entities to treating proposed relationships as investigative leads, which would be evaluated alongside the original evidence to validate or reject them, or to identify new ones. It also explicitly distinguished between activity and association classifications, as well as the reasoning supporting association classifications. It classified associations as supported positive, supported negative, or insufficient evidence, which prevented an inability to determine whether a relationship existed from being automatically interpreted as a negative conclusion. The synthesizer was required to preserve every supported interaction and was explicitly instructed to cite evidence. This allowed the evaluation pipeline to evaluate the synthesizer more accurately.
+
+\subsection{Final Dataset Implementation}
+
+Constructing the final dataset for this project took the most effort and the most time. I needed corresponding email, log, and network observations, as well as defensible ground-truth labels distinguishing malicious activity from association. In particular, I needed scenarios in which the architectures had to combine evidence from all three domains to establish an association, without taking shortcuts based on how I generated the data.
+
+Before constructing the final dataset, I attempted to salvage the original dataset. The original conversion programs contained several errors that invalidated their outputs. For example, some email headers were fabricated during conversion, and available CEAS email headers were discarded. Other similar issues also existed. The conversion program successfully converted both the Enron and CEAS-08 datasets~\cite{ref7}, but it did not resolve the uncertainty surrounding their classifications. I therefore decided against using them in the dataset.
+
+I attempted to construct a 40-scenario synthetic dataset to separate malicious activity from correlation. It contained four scenario types: linked attacks, unrelated attacks, benign shared infrastructure, and benign disjointed infrastructure. However, the email generation process relied on a small set of distinct templates that revealed patterns consistent with the expected classification, and meaningful IP evidence remained absent.
+
+To fix the IP evidence issue, I attempted to create controlled network environments on virtual machines to simulate IP evidence. However, the recorded network observations had no established relationship to the corresponding email and log events. I found that there was an overall issue that individually obtained email, log, and network observations could not be arbitrarily combined to create correlated incidents.
+
+I thus decided to construct a fully synthetic dataset. This would allow me to create evidence with the express purpose of testing the architectures’ capacity in different ways. Observations could have defined relationships, individual variables could have been controlled, and deliberately misleading or competing evidence could have been introduced. This produced certain limitations: synthetic observations obviously did not realistically represent real-world conditions, and the methodology introduces assumptions on how attacks occur. Since I used my own implementation, dataset, and definition of association, I could not directly compare my results with the correlation accuracy reported by Hmimou et al.~\cite{ref2}.
+
+I developed a dataset-generation program capable of constructing corresponding email, log, and network observations. Their expected values were established under two labels: activity and association. Activity determined whether an observable attack attempt existed in each evidence bundle. Association was determined to assess whether there were supported relationships between observations corresponding to the same specific victim interaction. Eighteen narrative families were constructed, each containing related scenarios derived from a common situation, e.g., employee onboarding. Twenty related scenarios were generated per narrative family. Eight destination-binding scenarios (Table~\ref{tab:5}) combined three independently manipulated variables: the hostname in the phishing email, the destination IP address, and the DNS mapping between hostnames and IP addresses. The binding cases required all three evidence sources for association classification decisions. Four authorization-scope scenarios were used to determine whether the architectures could distinguish legitimate security testing from unauthorized malicious activity. The last eight were controls to test alternative explanations and potentially misleading evidence, including benign activity, isolated malicious emails or events, or ordinary activity involving different users. This method of developing narrative families and scenarios was used to investigate the effect of changing particular observations while maintaining the surrounding context and to more easily partition the dataset to prevent leakage between similar scenarios during development, validation, and testing.
+
+\begin{table}[!tb]
+\centering
+\caption{Destination Binding Scenarios in the Travel Reimbursement Family}\label{tab:5}
+\footnotesize\setlength{\tabcolsep}{2.0pt}\renewcommand{\arraystretch}{1.08}
+\setlength{\aboverulesep}{1.55pt}\setlength{\belowrulesep}{1.55pt}
+\begin{tabular}{>{\centering\arraybackslash}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.190000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.380000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.230000\linewidth-2\tabcolsep\relax}}
+\toprule
+\textbf{Email host} & \textbf{Logged IP} & \textbf{DNS mapping} & \textbf{Association} \\
+\midrule[0.36pt]
+A & .13 & A $\rightarrow$ .13, B $\rightarrow$ .14 & Yes \\
+A & .13 & A $\rightarrow$ .14, B $\rightarrow$ .13 & No \\
+A & .14 & A $\rightarrow$ .13, B $\rightarrow$ .14 & No \\
+A & .14 & A $\rightarrow$ .14, B $\rightarrow$ .13 & Yes \\
+\midrule[0.36pt]
+B & .13 & A $\rightarrow$ .13, B $\rightarrow$ .14 & No \\
+B & .13 & A $\rightarrow$ .14, B $\rightarrow$ .13 & Yes \\
+B & .14 & A $\rightarrow$ .13, B $\rightarrow$ .14 & Yes \\
+B & .14 & A $\rightarrow$ .14, B $\rightarrow$ .13 & No \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\linewidth}\raggedright\fontsize{7.5pt}{8.6pt}\selectfont A = travel-documents.example, B = travel-services.example. The suffixes .13 and .14 denote 198.51.100.13 and 198.51.100.14. All eight cases contain malicious activity. “Yes” indicates that the email hostname resolves to the logged destination IP.\end{minipage}
+\end{table}
+
+However, the initial dataset-generation program produced too many issues to be considered defensible. For example, it introduced unintended classification shortcuts during ground-truth construction, exhibited patterns in its phishing email generation, included preclassified actions in its log records, and had an inadequate annotation procedure to account for authorization scope and DNS mapping freshness. Simply rule-checking the closing sentence of the phishing email or the preclassified log action could accurately classify activity for 90\% of the dataset.
+
+Individually identifying and repairing each problem within the dataset generation program or the dataset itself became increasingly impractical. Therefore, I decided to adopt a policy-driven methodology to fix the dataset. First, the dataset was comprehensively audited to identify issues and limitations across the dataset, architecture, and evaluation methodology (the issues mentioned above were found in the audit). A procedure would then be followed for each issue:
+
+\begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}\setlength{\parsep}{0pt}
+\item Identify an issue and determine which research conclusions it affected.
+\item Establish verification criteria.
+\item Implement a correction.
+\item Test the correction and check for regressions.
+\item Reevaluate the complete issue register and preserve the audit results.
+\end{enumerate}
+
+Previous dataset versions were also retained. Issues that could not be resolved were documented as limitations. The public GitHub repository contains the audit reports and all seven versions of the controlled dataset~\cite{ref10} (Table~\ref{tab:6}).
+
+\begin{table*}[!tb]
+\centering
+\caption{Revisions to the Controlled Synthetic Dataset}\label{tab:6}
+\footnotesize\setlength{\tabcolsep}{3.25pt}\renewcommand{\arraystretch}{1.08}
+\setlength{\aboverulesep}{1.55pt}\setlength{\belowrulesep}{1.55pt}
+\begin{tabular}{>{\centering\arraybackslash}p{\dimexpr0.080000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.100000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.060000\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.380000\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.380000\linewidth-2\tabcolsep\relax}}
+\toprule
+\textbf{Version} & \textbf{First audit} & \textbf{Cases} & \textbf{Main change} & \textbf{Purpose} \\
+\midrule[0.36pt]
+V1 & 000 & 360 & Built 18 families with 8 destination binding, 4 authorization, and 8 control cases each. & Measure activity detection and cross-source association separately. \\
+\midrule[0.36pt]
+V2 & 007 & 468 & Added six cases per family varying action, method, path, payload, account, or approval ID. & Test whether agents flag requests that exceed the scope of an approval. \\
+\midrule[0.36pt]
+V3 & 009 & 468 & Added a validity interval to each mapping between a hostname and an IP address. & Prevent expired mappings from supporting a link to a later request. \\
+\midrule[0.36pt]
+V4 & 010 & 468 & Recorded email arrival time and clock uncertainty at a simulated mail gateway. & Determine when the email arrived without relying on the sender’s date header. \\
+\midrule[0.36pt]
+V5 & 025 & 468 & Removed a closing sentence from 198 emails without changing their labels. & Eliminate a wording clue that appeared only in cases labeled malicious. \\
+\midrule[0.36pt]
+V6 & 026 & 468 & Replaced preclassified log entries with simulated HTTP request records. & Require agents to infer activity from the HTTP method, path, and submitted fields. \\
+\midrule[0.36pt]
+V7 & 027 & 468 & Added historical DNS records. Binding and control cases grew from 1 to 16 log entries. & Test whether agents can select the right request and DNS mapping among competing records. \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\linewidth}\raggedright\fontsize{7.5pt}{8.6pt}\selectfont Cases include all splits. The controlled study used the 312 test cases in V7. Authorization cases retained one log entry each.\end{minipage}
+\end{table*}
+
+After the iterative audit process, the final controlled dataset, V7, contained 468 scenarios across 18 narrative families. Each family contained 26 scenarios: eight destination-binding scenarios, ten authorization-scope scenarios, and eight control scenarios. Binding and control scenarios were changed to contain 16 log observations, including repeated requests and competing evidence. Every scenario also included six network observations that introduced historical DNS mappings. The dataset was partitioned into development, validation, and testing sets, with narrative families being partitioned together. Although narrative families were partitioned separately, each family was inspected during the dataset audit and reconstruction. My familiarity with the dataset limits the claims I can make about how well the results generalize.
+
+The dataset had to be verified to determine that binding scenarios actually required evidence from all three domains. Scenarios were grouped based on identical observations across subsets of the three evidence domains. Every possible single-source and two-source combination produced a maximum deterministic association accuracy of 50\%, and only combining all three sources allowed 100\% of association labels to be classified under the synthetic dataset policy. This setup made cross-domain reasoning necessary while leaving room to determine the contribution of inter-agent communication to the classification of those labels.
+
+Ground-truth classifications in the dataset were established according to the synthetic operational policy (Table~\ref{tab:7}). A separate validation program was created to reconstruct expected classifications without relying on the original annotation features. Multiple mutation tests were performed to ensure that the validation program could accurately determine ground truth consistent with the operational policy. The dataset validation covered authorization scope, DNS validity intervals, email receipt times, and relationships between observations. I used this procedure because no independent human reviewer was available. Therefore, the synthetic policy and the validation program were necessary, even though they constrained any conclusions that could be drawn from the dataset.
+
+\begin{table*}[!tb]
+\centering
+\caption{Synthetic Operational Policy for the Controlled Dataset (V7)}\label{tab:7}
+\footnotesize\setlength{\tabcolsep}{3.25pt}\renewcommand{\arraystretch}{1.08}
+\setlength{\aboverulesep}{1.55pt}\setlength{\belowrulesep}{1.55pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.160000\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.450000\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.390000\linewidth-2\tabcolsep\relax}}
+\toprule
+\textbf{Policy area} & \textbf{Decision rule} & \textbf{Travel reimbursement examples} \\
+\midrule[0.36pt]
+Email activity & An external email soliciting work credentials counts as malicious activity even if the recipient never responds. & A travel reimbursement email asks the employee to upload a session cookie. \\
+\midrule[0.36pt]
+HTTP activity & Submitting credentials over HTTP to any IP except the trusted receiver (192.0.2.250) violates the policy. & A cookie submission to 198.51.100.13 counts as an attempt even when the server returns an error. \\
+\midrule[0.36pt]
+Authorization & A security test must match a prior trusted approval on every point, including account, host, action, HTTP method, path, payload, approval ID, and time window. & An approval permits a GET request. A POST to the same path violates the policy. \\
+\midrule[0.36pt]
+Account and path & The account submitting credentials must match the email recipient. The logged URL path must match the path in the email link. & The email and log both identify employee34 and the path /workspace/travel/review. \\
+\midrule[0.36pt]
+Timing & The submission must fall within one hour after delivery for every possible receipt time on the mail gateway’s clock. The sender’s date is untrusted. & The gateway records delivery at 09:00. The 09:02 submission is within the hour. \\
+\midrule[0.36pt]
+Destination & The email link’s hostname must resolve to the logged IP. The DNS record must have been observed by the time of submission and still be valid then. & In b000, the hostname maps to 198.51.100.13 at submission. In b001, it maps to 198.51.100.14 and the earlier match has expired. \\
+\midrule[0.36pt]
+Association & Link a credential request to a prohibited submission if all criteria match. Reject the link if all candidates fail. Otherwise, report insufficient evidence. & Both cases contain malicious activity. Only b000 supports a link between the email and the submission. \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\linewidth}\raggedright\fontsize{7.5pt}{8.6pt}\selectfont Cases b000 and b001 share identical email and log evidence. The authorization example comes from a separate security test.\end{minipage}
+\end{table*}
+
+A separate supplementary configuration dataset was also synthetically generated later to accommodate the controlled dataset’s limited underlying narrative families. It was constructed with variable network identity structures, source formats, log volumes, configurations, and counterfactuals per configuration. A total of 864 scenarios were produced, with 288 allocated to each of the development, validation, and testing partitions. Each partition contained 144 positive and 144 negative association cases. Manipulated variables included six network identity structures, three evidence serialization formats, and two HTTP log volumes. All scenarios contained malicious activity, so the dataset could not measure the activity false-positive rate or balanced activity accuracy. Its primary use was to evaluate association~\cite{ref10}.
+
+The final experiments consisted of 96 controlled destination-binding scenarios, 120 controlled authorization scenarios, 96 negative association control scenarios, and 288 supplementary configuration scenarios.
+
+\subsection{Final Experimental Procedure}
+
+On December 13th, I ran another development confirmation to test whether or not the architectures could produce valid outputs (Table~\ref{tab:8}). The test revealed that they could produce valid outputs, but they were unable to produce enough definite association decisions to pass the readiness criteria. Terminal connection failures and incomplete execution also contributed. Despite this, I decided to freeze the architectures and dataset and conduct the final testing procedure. This was due to a lack of time before the final submission deadline and my professor’s advice to freeze the implementation/dataset to collect results, even if there were still obvious flaws, with the caveat that any conclusions must be qualified.
+
+\begin{table*}[!tb]
+\centering
+\caption{Development Confirmation Results, December 13, 2026}\label{tab:8}
+\footnotesize\setlength{\tabcolsep}{3.25pt}\renewcommand{\arraystretch}{1.08}
+\setlength{\aboverulesep}{1.55pt}\setlength{\belowrulesep}{1.55pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.430000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.150000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.110000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.110000\linewidth-2\tabcolsep\relax}}
+\toprule
+\textbf{All 26 development cases} & \textbf{Baseline} & \textbf{Independent revision} & \textbf{Cyclic} & \textbf{Total} \\
+\midrule[0.36pt]
+Evaluations attempted & 26 & 26 & 26 & 78 \\
+Structurally valid outputs & 25 & 24 & 24 & 73 \\
+Request failures & 1 & 2 & 2 & 5 \\
+\textbf{Definite association decisions} & \textbf{10} & \textbf{14} & \textbf{18} & \textbf{42} \\
+Association abstentions & 15 & 10 & 6 & 31 \\
+Correct association decisions & 3 & 3 & 5 & 11 \\
+False associations & 7 & 11 & 13 & 31 \\
+\midrule[0.36pt]
+\textbf{Destination-binding scenarios only} & \textbf{Baseline} & \textbf{Independent revision} & \textbf{Cyclic} & \textbf{Total} \\
+\midrule[0.36pt]
+Correctly identified associations & 3/4 & 3/4 & 3/4 & 9/12 \\
+Correctly rejected associations & 0/4 & 0/4 & 0/4 & 0/12 \\
+\textbf{Association balanced accuracy} & \textbf{37.5\%} & \textbf{37.5\%} & \textbf{37.5\%} & \textbf{37.5\%} \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\linewidth}\raggedright\fontsize{7.5pt}{8.6pt}\selectfont Each condition ran once on the same 26 V7 cases. Valid outputs include abstentions. No condition met the target of 24 definite decisions. In the eight binding cases, each condition lost one positive to a request failure and falsely linked all four negatives.\end{minipage}
+\end{table*}
+
+I therefore measured the performance of each workflow across all scheduled attempts, including incorrect classifications, abstentions, validation failures, and unresolved API failures. No individual scenarios would be selectively rerun or discarded.
+
+This decision still allowed tests against the dataset to defensibly investigate which architectures produced more correct classifications under the synthetic policy, whether communication improved overall workflow performance compared to the independent revision, how frequently each architecture produced false associations, abstentions, or failures, and the computational costs of each architectural mode. The dataset could not reasonably establish whether communication actually improved the LLM’s reasoning abilities, whether performance differences resulted exclusively from improved reasoning, and whether the architecture would perform similarly in real-world applications.
+
+The final experiment (Table~\ref{tab:9}) was configured, as before, to minimize differences between architectures to isolate the contributions of each component. Each architectural mode would receive identical original evidence and applicable classification policies, common implementations of specialists and synthesizers, model configurations, and execution limits. There was one issue: OpenRouter could route requests through different inference providers~\cite{ref11}, which meant that identical requested model configurations could not guarantee identical underlying hardware or inference behavior.
+
+\begin{table*}[!tb]
+\centering
+\caption{Final Experimental Configuration}\label{tab:9}
+\footnotesize\setlength{\tabcolsep}{3.25pt}\renewcommand{\arraystretch}{1.08}
+\setlength{\aboverulesep}{1.55pt}\setlength{\belowrulesep}{1.55pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.230000\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.260000\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.260000\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}}
+\toprule
+\textbf{Model and requests} & \textbf{Setting} & \textbf{Workflow and scheduling} & \textbf{Setting} \\
+\midrule[0.36pt]
+Language model & Llama 3.3 70B Instruct & Experimental conditions & 3 \\
+API provider & OpenRouter & Repetitions & 3 per condition per case \\
+Temperature & 0.1 & Specialist step limit & 12 per evaluation \\
+Input limit & 16,000 tokens & Inquiry limit & 26 per cyclic evaluation \\
+Output limit & 2,048 tokens & Output repairs & Up to 1 per model call \\
+Request timeout & 60 s & Scheduling seed & 1931 \\
+Transport retries & Up to 2 per request & Condition order & All six orders balanced \\
+\midrule[0.36pt]
+\textbf{Condition} & \textbf{Specialist revision} & \textbf{Peer communication} & \textbf{Scheduled LLM calls} \\
+\midrule[0.36pt]
+Baseline & No revision & None & 4 \\
+Independent revision & One review per specialist & None & 7 \\
+Cyclic & One review per specialist & Scripted inquiries and replies & 7 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\linewidth}\raggedright\fontsize{7.5pt}{8.6pt}\selectfont Both studies used the same settings. Cases were shuffled within each repetition. Scheduled calls assume all three sources are available and include synthesis. Repairs and retries are counted separately.\end{minipage}
+\end{table*}
+
+The primary controlled experiment ran on December 13–14, and the supplementary configuration experiment ran on December 14–15. Every scenario was evaluated against all three experimental conditions, and each experiment was repeated three times. Scenario execution order was shuffled using a predetermined seed, and the order in which architectures evaluated scenarios was counterbalanced. A total of 5,400 scheduled evaluations were run (Table~\ref{tab:10}).
+
+\begin{table*}[!tb]
+\centering
+\caption{Total Experimental Workload}\label{tab:10}
+\footnotesize\setlength{\tabcolsep}{3.25pt}\renewcommand{\arraystretch}{1.08}
+\setlength{\aboverulesep}{1.55pt}\setlength{\belowrulesep}{1.55pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.210000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.120000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.130000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.140000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.220000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.180000\linewidth-2\tabcolsep\relax}}
+\toprule
+\textbf{Dataset} & \textbf{Test cases} & \textbf{Conditions} & \textbf{Repetitions} & \textbf{Evaluations per condition} & \textbf{Total evaluations} \\
+\midrule[0.36pt]
+Controlled V7 & 312 & 3 & 3 & 936 & 2,808 \\
+Configuration V2 & 288 & 3 & 3 & 864 & 2,592 \\
+\textbf{Total} & \textbf{600} & \textbf{—} & \textbf{—} & \textbf{1,800} & \textbf{5,400} \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\linewidth}\raggedright\fontsize{7.5pt}{8.6pt}\selectfont One evaluation covers one test case under one condition in one repetition and may involve several LLM calls. Counts include failures and abstentions but exclude development pilots.\end{minipage}
+\end{table*}
+
+The primary comparison was now between the cyclic architecture and the independent-revision control, because this comparison best isolated the contribution of communication between specialized agents, rather than the secondary comparison between the cyclic architecture and the baseline.
+
+The primary metric was balanced accuracy~\cite{ref12} for association on the 96 controlled destination-binding scenarios, with all scheduled attempts included~\cite{ref10}. Balanced accuracy was calculated using~\eqref{eq:1} within each narrative family and repetition, with equal weighting across both.
+
+\begin{equation}\label{eq:1}
+\mathrm{BA}=\frac{1}{2}\left(\frac{\mathrm{TP}}{\mathrm{P}}+\frac{\mathrm{TN}}{\mathrm{N}}\right).
+\end{equation}
+
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}\setlength{\parsep}{0pt}
+\item $\mathrm{TP}$: Correctly identified positive associations.
+\item $\mathrm{TN}$: Correctly rejected associations.
+\item $\mathrm{P}$: All scheduled ground-truth positive cases.
+\item $\mathrm{N}$: All scheduled ground-truth negative cases.
+\end{itemize}
+
+The effect of communication could then be compared by averaging the balanced accuracy for each architectural mode. Other metrics were also retained, including activity detection accuracy, activity balanced accuracy, false-positive and false-link rates, negative-control performance, abstention and validation failure rates, and token consumption, for the sake of comprehensiveness and to make diagnosing the cause of any result obtained easier. The supplementary configuration was measured separately from the primary controlled dataset.
+
+\begin{equation}\label{eq:2}
+\Delta\mathrm{BA}=\mathrm{BA}_{\mathrm{cyclic}}-\mathrm{BA}_{\mathrm{independent\ revision}}.
+\end{equation}
+
+In~\eqref{eq:2}, positive values favor cyclic communication, and negative values favor independent revision.
+
+The evaluation program was configured to accept correct affirmative and correct negative decisions as correct with regard to primary accuracy, while incorrect affirmative/negative decisions, insufficient evidence, invalid outputs, and unresolved API failures were labeled as incorrect. Abstentions were preserved as a separate category and did not receive credit for rejecting an association or for asserting that an association was false. Partial investigations could still receive credit if they produced valid and correct final decisions. Failed evaluations were retained because excluding them could artificially inflate apparent accuracy.
+
+The LLM judge evaluation of the reports was implemented but was ultimately excluded from the full evaluation. The judge model used GPT-4.1 mini. An evaluation of the judge model, which contained 12 saved architecture reports and 12 diagnostic explanations, was run but yielded only 10 valid assessments out of 24. Only two of the twelve architecture reports received valid assessments, and only one of six deliberately introduced material errors was correctly rejected. Even if all of the assessments were valid and correct, the judge’s reliability would not be guaranteed, and it could not be proven that its results were equivalent to or close to those of a qualified human evaluator. I concluded that any results from the judge's evaluation could not yield sufficiently defensible conclusions.
+
+The issue of pseudoreplication also had to be addressed, given that several sources of dependency existed within the experiment. Scenarios in the same narrative family shared substantial amounts of evidence; repetition did not add variation to the underlying evidence, and architectural comparisons were paired because they evaluated identical scenarios. Paired crossed bootstrap resampling was implemented across narrative families and experimental repetitions~\cite{ref10}, following the principle of independently resampling crossed factors~\cite{ref13}. The process would randomly resample narrative families with replacement and independently resample experimental repetitions with replacement. It would apply the same selections to both architectures being compared and recalculate their difference in balanced accuracy. A nominal 95\% interval would be obtained using the 2.5th and 97.5th percentiles of the resulting differences. The resulting intervals would describe sensitivity within the constructed dataset. This process of resampling would be repeated 4,000 times, and configuration groups would be used in the supplementary experiment.
+
+\section{Results}
+
+\subsection{Experimental Completion and Output Reliability}
+
+All 5,400 scheduled evaluations were attempted~\cite{ref10} (Table~\ref{tab:11}). 5,379 workflows completed normally, eight completed partially, and thirteen evaluations produced unavailable or invalid final outputs. Two of these thirteen failed evaluations encountered terminal request failures, and eleven produced invalid evidence citations that persisted after synthesis repair.
+
+\begin{table*}[!tb]
+\centering
+\caption{Experimental Completion and Output Reliability}\label{tab:11}
+\footnotesize\setlength{\tabcolsep}{3.25pt}\renewcommand{\arraystretch}{1.08}
+\setlength{\aboverulesep}{1.55pt}\setlength{\belowrulesep}{1.55pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.240000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.100000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.130000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.100000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.100000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.130000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.100000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.100000\linewidth-2\tabcolsep\relax}}
+\toprule
+\textbf{} & \multicolumn{3}{>{\centering\arraybackslash}p{\dimexpr0.330000\linewidth-2\tabcolsep\relax}}{\textbf{Controlled V7}} & \multicolumn{3}{>{\centering\arraybackslash}p{\dimexpr0.330000\linewidth-2\tabcolsep\relax}}{\textbf{Configuration V2}} & \textbf{} \\
+\midrule[0.36pt]
+\textbf{Outcome} & \textbf{Baseline} & \textbf{Independent revision} & \textbf{Cyclic} & \textbf{Baseline} & \textbf{Independent revision} & \textbf{Cyclic} & \textbf{Total} \\
+\midrule[0.36pt]
+Evaluations attempted & 936 & 936 & 936 & 864 & 864 & 864 & 5,400 \\
+Complete workflows & 936 & 935 & 935 & 854 & 861 & 858 & 5,379 \\
+Partial workflows & 0 & 0 & 0 & 6 & 2 & 0 & 8 \\
+Missing or invalid outputs & 0 & 1 & 1 & 4 & 1 & 6 & 13 \\
+\textbf{Workflow completion rate} & \textbf{100.00\%} & \textbf{99.89\%} & \textbf{99.89\%} & \textbf{98.84\%} & \textbf{99.65\%} & \textbf{99.31\%} & \textbf{99.61\%} \\
+\midrule[0.36pt]
+Valid first-pass syntheses & 886 & 852 & 791 & 853 & 859 & 841 & 5,082 \\
+First-pass validity rate & 94.66\% & 91.03\% & 84.51\% & 98.73\% & 99.42\% & 97.34\% & 94.11\% \\
+Synthesis repairs attempted & 50 & 83 & 144 & 7 & 4 & 17 & 305 \\
+Valid final outputs & 936 & 935 & 935 & 860 & 863 & 858 & 5,387 \\
+\textbf{Final validity rate} & \textbf{100.00\%} & \textbf{99.89\%} & \textbf{99.89\%} & \textbf{99.54\%} & \textbf{99.88\%} & \textbf{99.31\%} & \textbf{99.76\%} \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\linewidth}\raggedright\fontsize{7.5pt}{8.6pt}\selectfont Rates use all attempts in each column. Eight partial workflows yielded valid outputs. All 305 synthesis repairs succeeded. Two V7 evaluations ended in request failures. Eleven V2 evaluations failed citation checks. Valid outputs can still be incorrect.\end{minipage}
+\end{table*}
+
+Every evaluation passed source-access verification. All 32,676 recorded model-call policy deliveries also passed verification. There were no duplicate or missing scheduled evaluations. Matched experimental opportunities were fully verified for 935/936 controlled comparison groups and 855/864 supplementary comparison groups. Thus, missing evidence, inconsistent classification policies, and obvious scoring defects became less plausible explanations for poor results. Validation does not correspond to classification accuracy.
+
+\subsection{Association Accuracy}
+
+The results in Table~\ref{tab:12} showed that the cyclic architecture achieved the highest observed association balanced accuracy in both experiments. Independent revision slightly improved on the baseline in the controlled experiment and scored slightly lower in the supplementary experiment. Neither experiment established a reliable directional advantage for communication.
+
+\begin{table*}[!tb]
+\centering
+\caption{Association Balanced Accuracy and Paired Architectural Comparisons}\label{tab:12}
+\footnotesize\setlength{\tabcolsep}{3.25pt}\renewcommand{\arraystretch}{1.08}
+\setlength{\aboverulesep}{1.55pt}\setlength{\belowrulesep}{1.55pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.290000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.160000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.195000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.160000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.195000\linewidth-2\tabcolsep\relax}}
+\toprule
+\textbf{Association balanced accuracy} & \multicolumn{2}{>{\centering\arraybackslash}p{\dimexpr0.355000\linewidth-2\tabcolsep\relax}}{\textbf{Controlled V7 (96 cases)}} & \multicolumn{2}{>{\centering\arraybackslash}p{\dimexpr0.355000\linewidth-2\tabcolsep\relax}}{\textbf{Configuration V2 (288 cases)}} \\
+\midrule[0.36pt]
+Baseline & \multicolumn{2}{>{\centering\arraybackslash}p{\dimexpr0.355000\linewidth-2\tabcolsep\relax}}{41.67\%} & \multicolumn{2}{>{\centering\arraybackslash}p{\dimexpr0.355000\linewidth-2\tabcolsep\relax}}{49.07\%} \\
+Independent revision & \multicolumn{2}{>{\centering\arraybackslash}p{\dimexpr0.355000\linewidth-2\tabcolsep\relax}}{42.71\%} & \multicolumn{2}{>{\centering\arraybackslash}p{\dimexpr0.355000\linewidth-2\tabcolsep\relax}}{48.73\%} \\
+Cyclic & \multicolumn{2}{>{\centering\arraybackslash}p{\dimexpr0.355000\linewidth-2\tabcolsep\relax}}{49.31\%} & \multicolumn{2}{>{\centering\arraybackslash}p{\dimexpr0.355000\linewidth-2\tabcolsep\relax}}{49.77\%} \\
+\midrule[0.36pt]
+\textbf{Paired comparison} & \multicolumn{2}{>{\centering\arraybackslash}p{\dimexpr0.355000\linewidth-2\tabcolsep\relax}}{\textbf{Controlled V7}} & \multicolumn{2}{>{\centering\arraybackslash}p{\dimexpr0.355000\linewidth-2\tabcolsep\relax}}{\textbf{Configuration V2}} \\
+\midrule[0.36pt]
+\textbf{} & \textbf{Difference (pp)} & \textbf{95\% interval (pp)} & \textbf{Difference (pp)} & \textbf{95\% interval (pp)} \\
+\midrule[0.36pt]
+Cyclic $-$ independent revision & +6.60 & [$-$1.39, +17.71] & +1.04 & [$-$0.23, +2.78] \\
+Cyclic $-$ baseline & +7.64 & [$-$0.69, +18.75] & +0.69 & [$-$0.23, +1.74] \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\linewidth}\raggedright\fontsize{7.5pt}{8.6pt}\selectfont The primary comparison was cyclic minus independent revision on V7. Differences in percentage points (pp) use unrounded scores. Each condition ran three times per binding case. Nominal 95\% intervals use 4,000 paired bootstrap resamples of groups and runs.\end{minipage}
+\end{table*}
+
+Concerningly, every architecture scored below the 50\% balanced accuracy achievable by indiscriminately asserting an association for every evaluation. None of the three architectures correctly rejected a single negative destination-binding scenario. In the controlled destination-binding experiment, the cyclic architecture asserted an association in all 41 evaluations in which the independent-revision architecture abstained. Only 21 of those decisions were correct. The cyclic architecture incorrectly asserted an association in all 144 negative evaluations (Table~\ref{tab:13}). Its entire improvement in balanced accuracy came from correctly identifying more positive associations. It also abstained in two positive cases that independent revision correctly identified.
+
+\begin{table}[!tb]
+\centering
+\caption{Association Classification Outcomes}\label{tab:13}
+\footnotesize\setlength{\tabcolsep}{2.0pt}\renewcommand{\arraystretch}{1.08}
+\setlength{\aboverulesep}{1.55pt}\setlength{\belowrulesep}{1.55pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.470000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.160000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.210000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.160000\linewidth-2\tabcolsep\relax}}
+\toprule
+\textbf{Controlled V7 binding cases} & \textbf{Baseline} & \textbf{Independent revision} & \textbf{Cyclic} \\
+\midrule[0.36pt]
+Correctly identified associations & 120/144 & 123/144 & 142/144 \\
+Correctly rejected associations & 0/144 & 0/144 & 0/144 \\
+False associations & 120/144 & 124/144 & 144/144 \\
+Unanswered evaluations & 48/288 & 41/288 & 2/288 \\
+\textbf{Positive-class accuracy} & \textbf{83.33\%} & \textbf{85.42\%} & \textbf{98.61\%} \\
+\textbf{Negative-class accuracy} & \textbf{0.00\%} & \textbf{0.00\%} & \textbf{0.00\%} \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\linewidth}\raggedright\fontsize{7.5pt}{8.6pt}\selectfont Each condition evaluated 48 linked and 48 unlinked cases three times, yielding 144 attempts per class. Every definite decision asserted an association. Unanswered evaluations were abstentions and earned no accuracy credit.\end{minipage}
+\end{table}
+
+There is a particular case that demonstrates the weakness of all three architectures that was mentioned previously. In the example where only one applicable DNS mapping supported association, all three architectures incorrectly associated evidence even when the applicable DNS mapping did not match. The synthesizer combined attributes from different observations into a relationship that did not exist, which was the type of problem communication was intended to resolve.
+
+Across 288 evaluations of the separate negative controls per architecture, cyclic produced 129 false associations, compared with 86 for the baseline and 90 for independent revision. Cyclic correctly rejected 6 associations, compared with 0 for the baseline and 2 for independent revision.
+
+Association balanced accuracy differences were relatively consistent across repetitions. However, they varied considerably across narrative families. The observed difference was entirely accounted for by a 50 percentage-point increase against the equipment narrative family, a 37.5 percentage-point increase against the expenses narrative family, and an 8.33 percentage-point decrease against the onboarding narrative family. The cyclic and independent-revision architectures had identical balanced accuracy on the other nine test families. Independent revision abstained on all 24 equipment binding evaluations while cyclic classified every one positively. Repetition-only resampling produced a balanced accuracy difference interval of [+5.21, +7.29] percentage points. Including narrative-family variation, which accounts for the above circumstances, expands that interval to [-1.39, +17.71].
+
+\subsection{Analysis of Association Errors}
+
+A broad investigation of errors found several recurring mistakes. The architecture regularly associated submissions with the wrong account, ignored mismatched URL paths, and misinterpreted historical DNS mappings. Across the 312 controlled test scenarios, all 96 expected individual interactions had corresponding candidate log events, and all 264 association-negative scenarios also contained relationship proposals. The proposal generation algorithm may have provided substantial amounts of misleading evidence.
+
+An additional retrospective investigation of the saved experimental output found that activity and association classifications in the controlled destination-binding evaluations coincided in 862 of 864 outputs (including 89 matching abstentions), despite explicit instructions to separate the two classification tasks. The architectures were also insensitive to changes in DNS evidence. Reversing the applicable DNS mapping failed to meaningfully change classification behavior. The cyclic architecture asserted an association in both members of 142 of 144 counterfactual pairs, compared with 121 of 144 for independent revision. All 1,664 false binding associations across both experiments were already present before synthesis repairs.
+
+Investigating the IP specialists’ outputs specifically revealed further changes after communication (Table~\ref{tab:14}). After receiving peer information, the IP specialist almost entirely stopped citing its own network evidence. The IP specialist initially returned an unknown activity verdict in all 288 controlled binding evaluations per architecture, both with cyclic communication and with independent revision. Within the cyclic architecture, all 288 became malicious after communication and revision (including scenarios without a supported association), whereas independent revision preserved the unknown verdict. All 288 controlled binding evaluations did contain malicious activity under the synthetic operational policy. However, the revised cyclic specialist cited network evidence in only two evaluations, with the rest citing email or log evidence exclusively. In the travel reimbursement example cited earlier, the IP specialist’s revised summary was identical to the log specialist’s during the first repetition. This raises the question of whether the IP specialist used its network evidence after communication. The citations alone cannot establish that.
+
+\begin{table*}[!tb]
+\centering
+\caption{IP Specialist Verdicts and Evidence Citations Before and After Revision}\label{tab:14}
+\footnotesize\setlength{\tabcolsep}{3.25pt}\renewcommand{\arraystretch}{1.08}
+\setlength{\aboverulesep}{1.55pt}\setlength{\belowrulesep}{1.55pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.370000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.120000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.130000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.130000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.120000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.130000\linewidth-2\tabcolsep\relax}}
+\toprule
+\textbf{IP specialist finding} & \textbf{Baseline} & \multicolumn{2}{>{\centering\arraybackslash}p{\dimexpr0.260000\linewidth-2\tabcolsep\relax}}{\textbf{Independent revision}} & \multicolumn{2}{>{\centering\arraybackslash}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}}{\textbf{Cyclic}} \\
+\midrule[0.36pt]
+\textbf{} & \textbf{Single pass} & \textbf{Initial} & \textbf{Revised} & \textbf{Initial} & \textbf{Revised} \\
+\midrule[0.36pt]
+Unknown activity verdict & 288/288 & 288/288 & 288/288 & 288/288 & 0/288 \\
+\textbf{Malicious activity verdict} & \textbf{0/288} & \textbf{0/288} & \textbf{0/288} & \textbf{0/288} & \textbf{288/288} \\
+\midrule[0.36pt]
+Cited network evidence & 288/288 & 288/288 & 288/288 & 288/288 & 2/288 \\
+\quad Unlinked cases & 144/144 & 144/144 & 144/144 & 144/144 & 1/144 \\
+\quad Linked cases & 144/144 & 144/144 & 144/144 & 144/144 & 1/144 \\
+Cited email or log evidence & 0/288 & 0/288 & 0/288 & 0/288 & 288/288 \\
+\textbf{Cited only email or log evidence} & \textbf{0/288} & \textbf{0/288} & \textbf{0/288} & \textbf{0/288} & \textbf{286/288} \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\linewidth}\raggedright\fontsize{7.5pt}{8.6pt}\selectfont Counts represent IP specialist reports from three runs of 96 controlled V7 binding cases per condition. Verdicts concern activity. This post hoc analysis groups cases by true association. The IP specialist and synthesizer received all six network records.\end{minipage}
+\end{table*}
+
+There are several plausible explanations. For example, additional communication may have reinforced preexisting suspicions, and the volume of contextual information may have made it more difficult to distinguish competing observations (although 638 of 648 negative supplementary evaluations with a single log observation still produced false associations). Communication may have encouraged specialists to converge on a common assessment while reducing their emphasis on their respective domains, even though they received all original evidence with respect to their specializations in each evaluation (the synthesizer received original evidence from all three domains). These possible explanations resemble the sycophantic conformity and contextual fragility discussed by Bertalanič and Fortuna~\cite{ref4}.
+
+The LLMs may also have interpreted the mere presence of malicious activity as evidence that malicious observations were related. The specialist agents may also have used information from one another to reach conclusions in cases in which they would otherwise have abstained. One question I was unable to resolve was how well the IP specialist could interpret the network evidence on its own.
+
+Supplementary results reported similar issues. All three architectures achieved a balanced accuracy of approximately 50\%. None of the three architectures correctly rejected any of the 432 negative binding evaluations per architecture. Changes to identity structures, serialization formats, and log volumes did not eliminate the positive-association bias across the three architectures.
+
+\subsection{Activity Detection and Authorization}
+
+The activity results in Table~\ref{tab:15} somewhat support the original prediction of increased detection rates, although the claim of reduced false positives was contradicted: the cyclic architecture had both a higher detection rate and a higher false-positive rate than the independent-revision architecture. The cyclic architecture made a net gain of 118 correct activity classifications over independent revision, with 110 of that gain coming from malicious cases. The cyclic architecture correctly identified 10 out of 216 benign cases, leaving 136 unanswered and incorrectly flagging 70 as malicious. Notably, an architecture that classified every case as malicious would have achieved 76.92\% overall accuracy and 50\% balanced accuracy. None of the architectures surpassed either threshold.
+
+\begin{table}[!tb]
+\centering
+\caption{Controlled Activity Detection and Authorization Performance}\label{tab:15}
+\footnotesize\setlength{\tabcolsep}{2.0pt}\renewcommand{\arraystretch}{1.08}
+\setlength{\aboverulesep}{1.55pt}\setlength{\belowrulesep}{1.55pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.470000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.160000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.210000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.160000\linewidth-2\tabcolsep\relax}}
+\toprule
+\textbf{Activity detection (all 312 cases)} & \textbf{Baseline} & \textbf{Independent revision} & \textbf{Cyclic} \\
+\midrule[0.36pt]
+Malicious activity detected & 541/720 & 574/720 & 684/720 \\
+Benign cases correctly classified & 3/216 & 2/216 & 10/216 \\
+Benign cases falsely flagged & 47/216 & 65/216 & 70/216 \\
+Benign cases left unanswered & 166/216 & 149/216 & 136/216 \\
+\midrule[0.36pt]
+False-positive rate & 21.76\% & 30.09\% & 32.41\% \\
+Overall accuracy & 58.12\% & 61.54\% & 74.15\% \\
+\textbf{Balanced accuracy} & \textbf{38.26\%} & \textbf{40.32\%} & \textbf{49.81\%} \\
+\midrule[0.36pt]
+\textbf{Authorization subset (120 cases)} & \textbf{Baseline} & \textbf{Independent revision} & \textbf{Cyclic} \\
+\midrule[0.36pt]
+Unauthorized actions detected & 217/288 & 244/288 & 270/288 \\
+Authorized actions correctly classified & 3/72 & 0/72 & 4/72 \\
+Authorized actions falsely flagged & 42/72 & 57/72 & 65/72 \\
+Authorized actions left unanswered & 27/72 & 15/72 & 3/72 \\
+\midrule[0.36pt]
+False-positive rate & 58.33\% & 79.17\% & 90.28\% \\
+Overall accuracy & 61.11\% & 67.78\% & 76.11\% \\
+\textbf{Balanced accuracy} & \textbf{39.76\%} & \textbf{42.36\%} & \textbf{49.65\%} \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\linewidth}\raggedright\fontsize{7.5pt}{8.6pt}\selectfont Each condition ran three times on the same V7 cases. The 936 evaluations per condition include 360 authorization evaluations. Unanswered cases include abstentions and failures. They remain in the denominators and receive no accuracy credit.\end{minipage}
+\end{table}
+
+Of the 70 false positives produced by the cyclic architecture, 65 involved authorized actions. The cyclic architecture detected 270 of the 288 unauthorized actions but correctly identified only 4 of the 72 authorized actions as legitimate. Even though the cyclic architecture improved its authorization balanced accuracy by 7.29 percentage points over independent revision, with a nominal 95\% interval of [+2.60, +12.50], its 90.28\% false-positive rate limits the practical value of that improvement.
+
+\subsection{Computational Resource Consumption}
+
+A review of computational resource consumption (Table~\ref{tab:16}) revealed that the cyclic architecture consumed approximately 39.2\% more recorded tokens than the independent-revision architecture in the controlled experiment, despite including the same number of scheduled logical LLM calls per complete scenario. The cyclic architecture increased the amount of contextual information supplied to specialist agents and considerably increased the number of synthesis repairs attempted. Three controlled evaluations, one per condition, had incomplete resource reporting, and execution times included client-side processing, provider variability, retries, and recording overhead.
+
+\begin{table*}[!tb]
+\centering
+\caption{Computational Resource Consumption by Architecture}\label{tab:16}
+\footnotesize\setlength{\tabcolsep}{3.25pt}\renewcommand{\arraystretch}{1.08}
+\setlength{\aboverulesep}{1.55pt}\setlength{\belowrulesep}{1.55pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.390000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.180000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.180000\linewidth-2\tabcolsep\relax}}
+\toprule
+\textbf{Controlled V7 (936 attempts per condition)} & \textbf{Baseline} & \textbf{Independent revision} & \textbf{Cyclic} \\
+\midrule[0.36pt]
+Recorded HTTP requests & 3,797 & 6,631 & 6,701 \\
+Synthesis repairs attempted & 50 & 83 & 144 \\
+\midrule[0.36pt]
+Input tokens & 15,111,728 & 24,249,851 & 34,188,282 \\
+Output tokens & 939,100 & 1,463,075 & 1,612,598 \\
+\textbf{Total recorded tokens} & \textbf{16,050,828} & \textbf{25,712,926} & \textbf{35,800,880} \\
+\midrule[0.36pt]
+Mean time per evaluation (s) & 23.77 & 35.53 & 41.40 \\
+Recorded OpenRouter credits & 4.1639 & 6.7788 & 9.6953 \\
+\midrule[0.36pt]
+\textbf{Configuration V2 (864 attempts per condition)} & \textbf{Baseline} & \textbf{Independent revision} & \textbf{Cyclic} \\
+\midrule[0.36pt]
+Recorded HTTP requests & 3,460 & 6,050 & 6,041 \\
+Synthesis repairs attempted & 7 & 4 & 17 \\
+\midrule[0.36pt]
+Input tokens & 10,025,104 & 16,367,454 & 22,999,008 \\
+Output tokens & 861,695 & 1,275,073 & 1,545,716 \\
+\textbf{Total recorded tokens} & \textbf{10,886,799} & \textbf{17,642,527} & \textbf{24,544,724} \\
+\midrule[0.36pt]
+Mean time per evaluation (s) & 17.14 & 25.16 & 29.90 \\
+Recorded OpenRouter credits & 2.1741 & 3.5828 & 5.1785 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\linewidth}\raggedright\fontsize{7.5pt}{8.6pt}\selectfont HTTP requests include repairs and retries. Elapsed times include local processing. Token and cost totals use recorded values. One V7 evaluation per condition had incomplete records. Charges summed before rounding totaled 31.5733 OpenRouter credits.\end{minipage}
+\end{table*}
+
+\subsection{Comparison With the Original Predictions}
+
+From these results (Table~\ref{tab:17}), it can be concluded that cyclic communication increased the frequency with which the architecture reached affirmative conclusions. The evidence did not establish more accurate reasoning or understanding of cross-domain relationships.
+
+\begin{table*}[!tb]
+\centering
+\caption{Original Predictions and Experimental Findings}\label{tab:17}
+\footnotesize\setlength{\tabcolsep}{3.25pt}\renewcommand{\arraystretch}{1.08}
+\setlength{\aboverulesep}{1.55pt}\setlength{\belowrulesep}{1.55pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.235000\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.570000\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.195000\linewidth-2\tabcolsep\relax}}
+\toprule
+\textbf{Original prediction} & \textbf{Experimental finding} & \textbf{Assessment} \\
+\midrule[0.36pt]
+Higher correlation accuracy & Association balanced accuracy rose by 6.60 percentage points on V7 and 1.04 on V2. Both nominal 95\% intervals included zero. & Inconclusive \\
+\midrule[0.36pt]
+Higher detection rate & The detection rate for malicious activity rose from 79.72\% to 95.00\%. Balanced accuracy rose from 40.32\% to 49.81\%. & Qualified support \\
+\midrule[0.36pt]
+Lower false-positive rate & Cyclic flagged 32.41\% of benign cases, compared with 30.09\% for independent revision and 21.76\% for the baseline. & Contradicted \\
+\midrule[0.36pt]
+Higher computational overhead & Cyclic used 39.2\% more recorded tokens on V7 and 39.1\% more on V2 despite the same seven scheduled calls per evaluation. & Supported \\
+\midrule[0.36pt]
+Improved cross-domain reasoning & No workflow correctly rejected a negative destination-binding case in either study. & Not established \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\linewidth}\raggedright\fontsize{7.5pt}{8.6pt}\selectfont The table compares cyclic with independent revision. Activity results use the controlled V7 study. V2 is supplementary. One V7 evaluation per condition had incomplete token records. The findings apply to the tested synthetic scenarios.\end{minipage}
+\end{table*}
+
+\section{Conclusion}
+
+At the start of the semester, I expected that the most difficult part of this project would be designing a communication protocol for the specialist agents. I spent considerably more time trying to establish whether the protocol actually helped. I did not have access to the original implementation by Hmimou et al., and their paper did not provide a link to it. However, in describing their dataset, they wrote, “Preprocessing scripts and task generation pipelines will be made available upon request”~\cite[p. 150208]{ref2}. I overlooked that sentence when I read the paper and did not request those materials. The authors did not specify whether they would also provide their complete implementation or the 60 integrated evaluation tasks. I cannot say how much time I might have saved had I asked.
+
+The project succeeded in controlling for the additional revision opportunity, constructing a synthetic dataset validated against my operational policy, and building an evaluation pipeline capable of distinguishing activity detection, association classification, abstentions, and execution failures. The records I kept also made it relatively simple to audit the results after the experiment.
+
+Under the synthetic policy in the controlled experiment, the cyclic architecture increased both the detection rate and the false-positive rate relative to independent revision. Computational resource consumption increased as well. Association balanced accuracy (the statistic closest to correlation in this experiment) increased numerically, but neither experiment demonstrated a reliable advantage attributable to communication. None of the architectures correctly rejected an unsupported association in the destination-binding evaluations. Overall, the results do not justify this specific implementation of cyclic communication over independent revision to improve cross-domain threat association. A stronger claim regarding other methods of cyclic communication cannot be made. The judge failed its development check, so the final experiment did not establish whether communication improved explainability.
+
+I learned a lot about the behavior of LLM agents and how they react when they receive external context. I envisioned a scenario in which, for example, an IP specialist would examine their own evidence more carefully if given additional context of suspicious activity in a different domain. Instead, the cyclic IP specialist omitted citations to its own network evidence in 286 of 288 revised binding reports. I could not determine how much of this behavior was attributable to the IP evidence, the architecture, or the LLM prompts. What I could take away was that additional context can influence an agent’s conclusions without a demonstrated improvement in its interpretation of the evidence, and that communication may undermine specialization. My claim this semester that context windows were no longer such an issue was replaced by the understanding that receiving extra context in inputs was no guarantee of producing more effective outputs.
+
+I believe I did some things well. I was extremely mindful of confounding variables that could weaken any experimental conclusions. I am particularly satisfied with my decision to introduce the independent-revision control. Had I only compared the cyclic architecture with the baseline, I would have had no way of determining whether any improvement was due to communication or simply to giving the specialists another opportunity to reconsider their findings.
+
+\balance
+
+The importance of auditing my own work was another lesson I took away from this project. The phrase “garbage in, garbage out” came up several times this semester. In my case, all six of the original Enron controls contained the subject line in place of the email body. The iterative audit process allowed me to document issues like this, verify my corrections, and check whether I had introduced any new problems.
+
+If I had more time to work on this project, I would first investigate the inability to reject unsupported associations in destination-binding cases. This is the biggest weakness across all three architectures. As long as the architecture cannot reliably reject unsupported relationships, any conclusions drawn from its results, including those in this paper, are necessarily limited. The communication protocol and prompts should also be updated to address the possibility that peer context displaced the IP specialist’s own evidence. The IP specialist’s results also warrant further review of the design principles of both the agent and the original IP evidence. Obtaining independent human review would also significantly benefit the project.
+
+In hindsight, I should have determined what data I could obtain before I started implementing the architecture. Although I had access to datasets such as Enron~\cite{ref7} and CIC-IDS2017~\cite{ref14},~\cite{ref15}, I could not establish that an email in one dataset and a network observation in the other corresponded to the same interaction. Constructing and validating a synthetic dataset took up so much of the semester that I had very little time left to audit and improve the architecture itself.
+
+I underestimated the scope of this project in other respects as well. LLM judging, in particular, probably warrants its own semester-long study. The judge had to check the reports against the original evidence without access to the ground-truth labels. Even if the judge had consistently produced valid assessments, I would still have needed an independent human evaluation to determine how reliable those assessments were. In the future, I would check whether I actually have access to the data, tools, and reviewers each part of the project requires.
+
+\begin{thebibliography}{00}
+\setlength{\itemsep}{0.5pt plus 0.25pt minus 0.5pt}
+
+\bibitem{ref1} Anthropic. “Disrupting the first reported AI-orchestrated cyber espionage campaign.” Anthropic. Nov. 13, 2025. Accessed: Dec. 17, 2026. [Online]. Available: \url{https://www.anthropic.com/news/disrupting-AI-espionage}
+
+\bibitem{ref2} Y. Hmimou, M. Tabaa, A. Khiat, and Z. Hidila, “A multi-agent system for cybersecurity threat detection and correlation using large language models,” \emph{IEEE Access}, vol. 13, pp. 150199–150215, 2025, doi: \href{https://doi.org/10.1109/ACCESS.2025.3602681}{\nolinkurl{10.1109/ACCESS.2025.3602681}}.
+
+\bibitem{ref3} N. T. V. Nguyen, F. D. Childress, and Y. Yin, “Debate-driven multi-agent LLMs for phishing email detection,” in \emph{Proc. 13th Int. Symp. Digit. Forensics Secur. (ISDFS)}, Boston, MA, USA, 2025, pp. 1–5, doi: \href{https://doi.org/10.1109/ISDFS65363.2025.11012014}{\nolinkurl{10.1109/ISDFS65363.2025.11012014}}. [Online]. Available: \url{https://arxiv.org/abs/2503.22038}
+
+\bibitem{ref4} B. Bertalanič and C. Fortuna, “The cost of consensus: Isolated self-correction prevails over unguided homogeneous multi-agent debate,” in \emph{Proc. ACM Conf. AI Agentic Syst. (CAIS)}, San Jose, CA, USA, 2026, pp. 311–329, doi: \href{https://doi.org/10.1145/3786335.3813137}{\nolinkurl{10.1145/3786335.3813137}}. [Online]. Available: \url{https://arxiv.org/abs/2605.00914}
+
+\bibitem{ref5} LangChain. “Graph API overview.” Docs by LangChain. Accessed: Dec. 17, 2026. [Online]. Available: \url{https://docs.langchain.com/oss/python/langgraph/graph-api}
+
+\bibitem{ref6} Meta. “Llama 3.3 70B Instruct.” Hugging Face. Dec. 6, 2024. Accessed: Dec. 17, 2026. [Online]. Available: \url{https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct}
+
+\bibitem{ref7} A. I. Champa, Sep. 13, 2023, “Phishing email curated datasets,” ver. 1, Zenodo, doi: \href{https://doi.org/10.5281/zenodo.8339691}{\nolinkurl{10.5281/zenodo.8339691}}.
+
+\bibitem{ref8} A. I. Champa, F. Rabbi, and M. F. Zibran, “Why phishing emails escape detection: A closer look at the failure points,” in \emph{Proc. 12th Int. Symp. Digit. Forensics Secur. (ISDFS)}, San Antonio, TX, USA, 2024, pp. 1–6, doi: \href{https://doi.org/10.1109/ISDFS60797.2024.10527344}{\nolinkurl{10.1109/ISDFS60797.2024.10527344}}.
+
+\bibitem{ref9} A. I. Champa, M. F. Rabbi, and M. F. Zibran, “Curated datasets and feature analysis for phishing email detection with machine learning,” in \emph{Proc. IEEE 3rd Int. Conf. Comput. Mach. Intell. (ICMI)}, Mt. Pleasant, MI, USA, 2024, pp. 1–7, doi: \href{https://doi.org/10.1109/ICMI60790.2024.10585821}{\nolinkurl{10.1109/ICMI60790.2024.10585821}}.
+
+\bibitem{ref10} D. Tang. “Multi-agent threat detection and correlation.” GitHub. 2026. Accessed: Dec. 17, 2026. [Online]. Available: \url{https://github.com/arturer1/MultiAgent-Threat-Detector}
+
+\bibitem{ref11} OpenRouter. “Provider routing.” OpenRouter Documentation. Accessed: Dec. 17, 2026. [Online]. Available: \url{https://openrouter.ai/docs/guides/routing/provider-selection}
+
+\bibitem{ref12} K. H. Brodersen, C. S. Ong, K. E. Stephan, and J. M. Buhmann, “The balanced accuracy and its posterior distribution,” in \emph{Proc. 20th Int. Conf. Pattern Recognit. (ICPR)}, Istanbul, Turkey, 2010, pp. 3121–3124, doi: \href{https://doi.org/10.1109/ICPR.2010.764}{\nolinkurl{10.1109/ICPR.2010.764}}.
+
+\bibitem{ref13} A. B. Owen, “The pigeonhole bootstrap,” \emph{Ann. Appl. Stat.}, vol. 1, no. 2, pp. 386–411, Dec. 2007, doi: \href{https://doi.org/10.1214/07-AOAS122}{\nolinkurl{10.1214/07-AOAS122}}.
+
+\bibitem{ref14} Canadian Institute for Cybersecurity. “Intrusion detection evaluation dataset (CIC-IDS2017).” University of New Brunswick. Accessed: Dec. 17, 2026. [Online]. Available: \url{https://www.unb.ca/cic/datasets/ids-2017.html}
+
+\bibitem{ref15} I. Sharafaldin, A. Habibi Lashkari, and A. A. Ghorbani, “Toward generating a new intrusion detection dataset and intrusion traffic characterization,” in \emph{Proc. 4th Int. Conf. Inf. Syst. Secur. Privacy (ICISSP)}, Funchal, Portugal, 2018, pp. 108–116, doi: \href{https://doi.org/10.5220/0006639801080116}{\nolinkurl{10.5220/0006639801080116}}.
+
+\end{thebibliography}
+
+\end{document}

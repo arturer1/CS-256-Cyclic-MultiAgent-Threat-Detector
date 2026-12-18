@@ -4,6 +4,12 @@ CS 256 semester project. Does letting three LLM specialists share evidence befor
 
 The cyclic workflow linked more true matches, but **all three workflows failed to correctly reject even one negative binding case** in either test panel. That distinction matters because an agent that always links the evidence scores 50% on the balanced association metric.
 
+## Final report
+
+**Evaluating the Impact of Cyclic Communication on LLM-Based Threat Detection and Correlation**
+
+[Read the PDF](paper/final-report.pdf) · [View the LaTeX source](paper/latex/main.tex) · [Browse the figures](paper/latex/figures) · [Download the Overleaf project (ZIP)](paper/overleaf.zip?raw=true)
+
 ## Project guide
 
 | What to look for | Where to start |

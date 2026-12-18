@@ -174,15 +174,24 @@ logs/
 !/docs/EVIDENCE_ACCESS_POLICY.md
 !/docs/RESOURCE_USAGE.md
 
-# Working notes, writing aids and submission review. Keep paper/final-report.pdf trackable.
+# Working notes, writing aids and submission review.
 /README.local.md
 /GITHUB_REVIEW.local.md
 /CS256_RELATED_WORK_REFERENCES.txt
 /CS256_Related_Work.*
 /FINAL_REPORT_OUTLINE*
 /figures/
+# Only publish the final paper, Overleaf archive and reviewed source files.
 /paper/*
 !/paper/final-report.pdf
+!/paper/overleaf.zip
+!/paper/latex/
+/paper/latex/*
+!/paper/latex/main.tex
+!/paper/latex/README.txt
+!/paper/latex/figures/
+/paper/latex/figures/*
+!/paper/latex/figures/fig[1-6].png
 /submission/results/*
 !/submission/results/controlled.csv
 !/submission/results/configuration.csv
